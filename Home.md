@@ -11,3 +11,8 @@
 * Thu, Mar 18, 2021 : [3D modelling](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/CH9-3D-Modelling), including Blender tutorial (Vasiliki Lagari, Chiara Piccoli, Alicia Walsh)
 * *Thurs Oct 10: [3D Imaging and Photogrammetry](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DCH-Session-2-3D-Imaging) (Gabriel Bodard, Emma Payne, Valeria Vitale, Alicia Walsh)
 * Thurs Oct 24: [3D Modelling for Cultural Heritage](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DCH-Session-4-3D-Modelling), including Sketchup Make tutorial (Chiara Piccoli, Martina Polig, Valeria Vitale)
+
+### Other activities
+
+* [ICS 3D Lab](https://ics.sas.ac.uk/about-us/ics-digital/ics-3d-lab)
+* [SAS 3D Centre](https://www.sas.ac.uk/projects-and-initiatives/3d-centre)
