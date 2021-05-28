@@ -1,0 +1,13 @@
+## 3D training activities at the School of Advanced Study, University of London
+
+### Summer Schools and Workshops
+
+* [3D Imaging and Modelling for Classics and Cultural Heritage](3D-Summer-School-2021), July 5–9, 2021
+
+### Sunoikisis Digital Classics seminars
+
+* Thu, Jan 21, 2021 : [3D imaging and scanning](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/CH1-3D-Imaging) (Gabriel Bodard, Kelly McClinton, Alicia Walsh)
+* Thu, Mar 4, 2021 : [Publishing 3D models and intellectual property](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/CH7-Publishing-3D) (Tom Flynn, Dinusha Mendis)
+* Thu, Mar 18, 2021 : [3D modelling](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/CH9-3D-Modelling) (Vasiliki Lagari, Chiara Piccoli, Alicia Walsh)
+* *Thurs Oct 10: [3D Imaging and Photogrammetry](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DCH-Session-2-3D-Imaging) (Gabriel Bodard, Emma Payne, Valeria Vitale, Alicia Walsh)
+* Thurs Oct 24: [3D Modelling for Cultural Heritage](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DCH-Session-4-3D-Modelling) (Chiara Piccoli, Martina Polig, Valeria Vitale)
