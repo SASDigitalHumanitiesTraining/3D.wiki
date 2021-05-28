@@ -1,6 +1,6 @@
-## 3D training activities at the School of Advanced Study, University of London
+## 3D training activities at the School of Advanced Study, University of London
 
-### Summer Schools and Workshops
+### Summer Schools and Workshops
 
 * [3D Imaging and Modelling for Classics and Cultural Heritage](3D-Summer-School-2021), July 5–9, 2021
 
