@@ -17,3 +17,7 @@
 
 * [ICS 3D Lab](https://ics.sas.ac.uk/about-us/ics-digital/ics-3d-lab)
 * [SAS 3D Centre](https://www.sas.ac.uk/projects-and-initiatives/3d-centre)
+
+### Other resources and companies
+
+* [Recollection Heritage](http://recollectionheritage.com/)
