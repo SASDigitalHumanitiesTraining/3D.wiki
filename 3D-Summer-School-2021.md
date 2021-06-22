@@ -34,3 +34,15 @@ Thursday July 8
 
 Friday July 9
 - 14:00 Live session: summary and feedback
+
+**Readings**
+
+* A. Bentkowska-Kafel & L. MacDonald, 2017. Digital Techniques for Documenting and Preserving Cultural Heritage. Arc Humanities Press.
+* Denard, Hugh (2012). “A New Introduction to the London Charter.” In A. Bentkowska-Kafel, D. Baker & H. Denard (eds.) Paradata and Transparency in Virtual Heritage, Digital Research in the Arts and Humanities Series (Ashgate). Pp. 57-71. Available: <http://www.londoncharter.org/introduction.html>
+* Historic England: Photogrammetric Applications for Cultural Heritage Guidance for Good Practice. Available: <https://historicengland.org.uk/images-books/publications/photogrammetric-applications-for-cultural-heritage/heag066-photogrammetric-applications-cultural-heritage/>
+* M. Lo Brutto, D. Ebolese, and G. Dardanelli. 2018. 3d Modelling of a Historical Building Using Close-Range Photogrammetry and Remotely Piloted Aircraft System (RPAS). Available: <http://dx.doi.org/10.5194/isprs-archives-XLII-2-599-2018>
+* Mendis D., Nordemann J., et al. 2020. Intellectual Property Implications of the Development of Industrial 3D Printing. European Commission. Available: <https://op.europa.eu/en/publication-detail/-/publication/e193a586-7f8c-11ea-aea8-01aa75ed71a1>
+* Chiara Piccoli. 2018. “3.2.2 Procedural Modelling” (pp. 55–50) & “3.4 The scientific value of 3D reconstructions” (pp. 67-87). Visualizing Cityscapes of Classical Antiquity: From Early Modern Reconstruction Drawings to Digital 3D Models. Oxford: Archaeopress. Open Access at <https://bit.ly/2mmSkg4>
+* Davide Tanasi. 2019. "Best Practices for 3D Digital Recording and Global Sharing of Catacombs from Late Roman Sicily." Studies in Digital Heritage 3.1. Pp. 60.82. Available: <http://dx.doi.org/10.14434/sdh.v3i1.25290>
+* Valeria Vitale. 2016. “Transparent, Multivocal, Cross-disciplinary: The Use of Linked Open Data and a Community-developed RDF Ontology to Document and Enrich 3D Visualisation for Cultural Heritage.” In: Bodard/Romanello, Digital Classics Outside the Echo-Chamber: Teaching, Knowledge Exchange & Public Engagement. London: Ubiquity Press. Pp. 147–168. Available: <http://dx.doi.org/10.5334/bat.i>
+* Valeria Vitale. 2018. "The Monster in Your Pocket." In ed. Bridges/al-Ayad, Making Monsters: An anthology of classical monsters. Futurefire.net Publishing. Pp. 107–120. Available: <https://sas-space.sas.ac.uk/9287/>
