@@ -27,12 +27,12 @@ Tuesday July 6
 - Exercise #2 (to carry out in own time by tomorrow): outdoor photogrammetry practice
 
 Wednesday July 7
-- 14:00 Live session: discussion, intellectual property and ethics
+- 14:00 Live session: discussion, intellectual property and ethics (read Sarr-Savoy 2018 & Pavis-Wallace 2019)
 - 17:00 Keynote lecture: Valeria Vitale (Alan Turing Institute), Missing, incomplete, biased. Priceless. The key role of documentation in the representation of historical buildings, from drawings to 3D models. ([Book now](https://ics.sas.ac.uk/events/event/24497))
 - Exercise #3 (to carry out in own time by tomorrow): Sketchfab and 3D print
 
 Thursday July 8
-- 14:00 Live session: discussion, documentation
+- 14:00 Live session: discussion, documentation (read Denard 2012 & Vitale 2016)
 - 17:00 Keynote lecture: Chiara Piccoli (University of Amsterdam), Visualizing and experiencing past cities in 3D: Methods, opportunities and challenges. ([Book now](https://ics.sas.ac.uk/events/event/24501))
 - Exercise #4 (to carry out in own time by tomorrow): Sketchup Make 2017 practice
 
@@ -43,7 +43,7 @@ Friday July 9
 
 * …
 
-**Readings**
+**Further reading**
 
 * A. Bentkowska-Kafel & L. MacDonald, 2017. Digital Techniques for Documenting and Preserving Cultural Heritage. Arc Humanities Press.
 * Denard, Hugh (2012). “A New Introduction to the London Charter.” In A. Bentkowska-Kafel, D. Baker & H. Denard (eds.) Paradata and Transparency in Virtual Heritage, Digital Research in the Arts and Humanities Series (Ashgate). Pp. 57-71. Available: <http://www.londoncharter.org/introduction.html>
