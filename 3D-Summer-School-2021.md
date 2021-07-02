@@ -2,7 +2,9 @@
 
 Institute of Classical Studies, University of London
 
-**Tutors**: Gabriel Bodard (ICS, London) & Alicia Walsh (Recollection Heritage)
+**Tutors**: Gabriel Bodard (University of London) & Alicia Walsh (Recollection Heritage)
+
+This online course will introduce participants to a range of 3D technologies, from photogrammetry to 3D design software, for the imaging and modelling of ancient artefacts and buildings. We offer a mix of practical and theoretical sessions, including advice on imaging both portable objects and outdoor monuments. Drawing on the expertise of the Institute of Classical Studies and nearby museums, this course is suitable for students, archaeologists, teachers and anyone with an interest. No previous technical experience is required.
 
 **Preparation**
 
@@ -41,7 +43,41 @@ Friday July 9
 
 **Video tutorials**
 
-* …
+### Overview
+* [3D approaches and methods](https://youtu.be/pSJ11xjSbw4) (10 min) ([slides]())
+### Photogrammetry:
+* [Types of 3D scanning and imaging](https://youtu.be/S19IxyCDOQ8) (10 min) ([slides]())
+* [Non-3D imaging methods](https://youtu.be/TQDae_5B3Bk) (15 min) ([slides]())
+* [Types of 3D object](https://youtu.be/_i_dxiDnWNU) (20 min) ([slides](https://docs.google.com/presentation/d/1c9bzs3khI2ORxMHuBxKeu8XdWfDLhmbGkH3SSH4tD9c/present)) 
+* [Theory of photogrammetry](https://youtu.be/FomQoU6wDwE) (12 min) ([slides]())
+* [Photogrammetry software options](https://youtu.be/yWQ306iscD8) (14 min) ([slides](https://docs.google.com/presentation/d/1T6xsxp9-4Oxx7PRx2nGvxopQ6twEMx2c7uhu9cu4P-E/present))
+* [Photography for photogrammetry](https://youtu.be/E31SS_mB1X8) (3 min)
+* [Walkthrough of photogrammetry with Metashape](https://youtu.be/G-il2Neh928) (11 min)
+* [Overview of Metashape interface](https://youtu.be/onPOBaS5fCA) (5 min)
+### Outdoor and building photogrammetry:
+* [Introduction to outdoor photogrammetry](https://youtu.be/itSrx8HOUgI) (10 min)  ([slides](https://docs.google.com/presentation/d/1fQBgX64GwZ035BwBxytvHRwMZu-H0Dww3uKr0nxzTM0/present))
+* [Outdoor photogrammetry field demo](https://youtu.be/EKcnPNSStNA) (3 min)
+### Postprocessing:
+* [Youtube tutorial by Samantha Porter on stitching together two halves of a model](https://www.youtube.com/watch?v=pYE0KOa5oGk) (20 min)
+* [Editing your model in Meshmixer](https://youtu.be/GcllXGPU8_M) (11 min)
+* [Making Monsters in Meshmixer](https://youtu.be/IPwEnNXYE68?t=3596) (Presentation by Valeria Vitale 2017; start at 0:59:56)
+(cf. Valeria Vitale (2018), "The Monster in Your Pocket." In ed. Bridges/al-Ayad, Making Monsters: An anthology of classical monsters. Futurefire.net Publishing. Pp. 107–120. Available: https://sas-space.sas.ac.uk/9287/ )
+### 3D printing:
+* [Introduction to 3D printing](https://youtu.be/o9wL1jdRk-U) (18 min) ([slides](https://docs.google.com/presentation/d/1noZjNr4IpAL_iEIU7uIkVYgEaO0wuNhaF78rSvkRcRw/present)) 
+* [Timelapse video of 3D printing Nefertiti bust (from Youtube)](https://youtu.be/B1DOjAYvdJQ)
+More cute timelapse 3D printing videos: [Dragon](https://youtu.be/BguwZ5DvNmo); [Morgantina](https://youtu.be/tbFhyf71eiY) and [chocolate vase](https://youtu.be/Tr2obbNdCCw) 
+* [Preparing model for printing in Craftware 1.14](https://youtu.be/YOJ_kwSW_5U) (21 min)
+### 3D Modelling:
+* [3D modelling and visualisation](https://youtu.be/v-TCMtqiGVc) (22 min) ([slides](https://docs.google.com/presentation/d/1S43VqmEGYvxA08IB57ZVN6xMoAWXC-i74_cUHHQ8ZRA/present))
+* [Introduction to Sketchup and some simple actions](https://youtu.be/7qOW0JCEto8) (19 min)
+* [Sketchup walkthrough of building](https://youtu.be/9nUNZGgL2Wk) (9 min)
+   * [Longer tutorial from SunoikisisDC](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DCH-Session-4-3D-Modelling) (by Valeria Vitale)
+   * [Full handout](https://github.com/SASDigitalHumanitiesTraining/3D/raw/main/Handouts/Sketchup-Tutorial-VVitale.pdf)
+   * [PDF with photographic and other documentation for the Ekklesiasterion](https://github.com/SunoikisisDC/SunoikisisDC-2016/blob/master/SunoikisisDC2016_SummerSemester_Slides/08_handout2_documentation.pdf)
+   * [Textures for the Ekklesiasterion exercise (zip format)](https://github.com/valeriavitale/Sunoikisis3D/blob/master/EkklesiasterionTextures%20COMPLETE.zip)
+* [Sketchup walkthrough of building roof](https://youtu.be/cObddY_UrXc) (4 min)
+* [Sketchup walkthrough of texturing](https://youtu.be/I_pR4FhkveM) (4 min)
+* [Sketchup walkthrough of importing objects](https://youtu.be/woiXq3H1cHc) (4 min)
 
 **Further reading**
 
