@@ -24,7 +24,7 @@ In advance of the workshop, (1) Make a free “Basic” account on the [Sketchfa
 
 **Tuesday July 6**
 - 14:00 Live session: exercises and student introductions
-- 16:00 Guest presentation from Tom Flynn (Sketchfab)
+- 16:00 Guest presentation from Tom Flynn (Sketchfab) ([slidedeck](http://bit.ly/UOL_JULY21))
 - 17:00 Digital Classicist Wiki editing event (optional, all welcome!)
 - Exercise #2 (to carry out in own time by tomorrow): outdoor photogrammetry practice
 
@@ -82,6 +82,14 @@ More cute timelapse 3D printing videos: [Dragon](https://youtu.be/BguwZ5DvNmo); 
 * [Sketchup walkthrough of building roof](https://youtu.be/cObddY_UrXc) (4 min)
 * [Sketchup walkthrough of texturing](https://youtu.be/I_pR4FhkveM) (4 min)
 * [Sketchup walkthrough of importing objects](https://youtu.be/woiXq3H1cHc) (4 min)
+
+### Resources
+
+* [3D printing and intellectual property session in SunoikisisDC](https://youtu.be/wJivJmiOuME)
+* [Dan Pett’s photogrammetry drive folder](https://drive.google.com/drive/folders/1LgHMXdZYsyGWj-Q-Qm4LmuSnfrcSghNE) (includes a lot of images and a few other resources, for playing around with photogrammetry)
+* [Youtube channel: Archaeological Documentation](https://www.youtube.com/channel/UCWuap4GftKqfCSnA6kQ6QwQ)
+* [Meshroom tutorial](https://www.youtube.com/watch?v=NqwMNa7kG1w&t=11s)
+* [Blender tutorial in SunoikisisDC](https://youtu.be/eO90Qjfff2Y)
 
 ### Further reading
 
