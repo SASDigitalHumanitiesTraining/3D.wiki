@@ -57,12 +57,9 @@ In advance of the workshop, (1) Make a free “Basic” account on the [Sketchfa
 * [Walkthrough of photogrammetry with Metashape](https://youtu.be/G-il2Neh928) (11 min)
 * [Overview of Metashape interface](https://youtu.be/onPOBaS5fCA) (5 min)
 
-**Exercise #2: Outdoor and building photogrammetry**
+**Exercise #2: Outdoor and building photogrammetry and Postprocessing**
 * [Introduction to outdoor photogrammetry](https://youtu.be/itSrx8HOUgI) (10 min)  ([slides](https://docs.google.com/presentation/d/1fQBgX64GwZ035BwBxytvHRwMZu-H0Dww3uKr0nxzTM0/present))
 * [Outdoor photogrammetry field demo](https://youtu.be/EKcnPNSStNA) (3 min)
-
-**Postprocessing**
-
 * [Youtube tutorial by Samantha Porter on stitching together two halves of a model](https://www.youtube.com/watch?v=pYE0KOa5oGk) (20 min)
 * [Editing your model in Meshmixer](https://youtu.be/GcllXGPU8_M) (11 min)
 * [Making Monsters in Meshmixer](https://youtu.be/IPwEnNXYE68?t=3596) (Presentation by Valeria Vitale 2017; start at 0:59:56)
