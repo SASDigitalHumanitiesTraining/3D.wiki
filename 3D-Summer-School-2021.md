@@ -45,13 +45,13 @@ In advance of the workshop, (1) Make a free “Basic” account on the [Sketchfa
 
 **Overview**
 
-* [3D approaches and methods](https://youtu.be/pSJ11xjSbw4) (10 min) ([slides]())
+* [3D approaches and methods](https://youtu.be/pSJ11xjSbw4) (10 min) ([slides](https://docs.google.com/presentation/d/1gNUGx7iHSRtskTeYZ1QafxnKditchvMUU6VkdhFMT2Q/present))
 
 **Exercise #1: Photogrammetry**
-* [Types of 3D scanning and imaging](https://youtu.be/S19IxyCDOQ8) (10 min) ([slides]())
-* [Non-3D imaging methods](https://youtu.be/TQDae_5B3Bk) (15 min) ([slides]())
+* [Types of 3D scanning and imaging](https://youtu.be/S19IxyCDOQ8) (10 min) ([slides](https://docs.google.com/presentation/d/1Ca1Yaqdgl-dN6zT8Gs6UWq7pzPMEdKp4Z5o4BJ11Cvg/present))
+* [Non-3D imaging methods](https://youtu.be/TQDae_5B3Bk) (15 min) ([slides](https://docs.google.com/presentation/d/183skt9VjdHHTwSxw0phKts38z9s3Pkfos2r_S6bnziw/present))
 * [Types of 3D object](https://youtu.be/_i_dxiDnWNU) (20 min) ([slides](https://docs.google.com/presentation/d/1c9bzs3khI2ORxMHuBxKeu8XdWfDLhmbGkH3SSH4tD9c/present)) 
-* [Theory of photogrammetry](https://youtu.be/FomQoU6wDwE) (12 min) ([slides]())
+* [Theory of photogrammetry](https://youtu.be/FomQoU6wDwE) (12 min) ([slides](https://docs.google.com/presentation/d/1CrU3weHWAnBRJ3zHIKSCRR24jzjB4nPYPwKSlVmRaLE/present))
 * [Photogrammetry software options](https://youtu.be/yWQ306iscD8) (14 min) ([slides](https://docs.google.com/presentation/d/1T6xsxp9-4Oxx7PRx2nGvxopQ6twEMx2c7uhu9cu4P-E/present))
 * [Photography for photogrammetry](https://youtu.be/E31SS_mB1X8) (3 min)
 * [Walkthrough of photogrammetry with Metashape](https://youtu.be/G-il2Neh928) (11 min)
