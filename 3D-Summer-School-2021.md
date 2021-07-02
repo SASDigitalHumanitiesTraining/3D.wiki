@@ -18,22 +18,30 @@ In advance of the workshop, (1) Make a free “Basic” account on the [Sketchfa
 Monday July 5
 - 14:00 Live session: Introductions and overview
 - 16:00 Guest presentation from Dan O'Flynn (British Museum)
+- Exercise #1 (to carry out in own time by tomorrow): photogrammetry practice
 
 Tuesday July 6
 - 14:00 Live session: exercises and student introductions
 - 16:00 Guest presentation from Tom Flynn (Sketchfab)
 - 17:00 Digital Classicist Wiki editing event (optional, all welcome!)
+- Exercise #2 (to carry out in own time by tomorrow): outdoor photogrammetry practice
 
 Wednesday July 7
-- 14:00 Live session: discussion
+- 14:00 Live session: discussion, intellectual property and ethics
 - 17:00 Keynote lecture: Valeria Vitale (Alan Turing Institute), Missing, incomplete, biased. Priceless. The key role of documentation in the representation of historical buildings, from drawings to 3D models. ([Book now](https://ics.sas.ac.uk/events/event/24497))
+- Exercise #3 (to carry out in own time by tomorrow): Sketchfab and 3D print
 
 Thursday July 8
-- 14:00 Live session: discussion
+- 14:00 Live session: discussion, documentation
 - 17:00 Keynote lecture: Chiara Piccoli (University of Amsterdam), Visualizing and experiencing past cities in 3D: Methods, opportunities and challenges. ([Book now](https://ics.sas.ac.uk/events/event/24501))
+- Exercise #4 (to carry out in own time by tomorrow): Sketchup Make 2017 practice
 
 Friday July 9
 - 14:00 Live session: summary and feedback
+
+**Video tutorials**
+
+* …
 
 **Readings**
 
