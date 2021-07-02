@@ -31,7 +31,7 @@ In advance of the workshop, (1) Make a free “Basic” account on the [Sketchfa
 **Wednesday July 7**
 - 14:00 Live session: discussion, intellectual property and ethics (read Sarr-Savoy 2018 & Pavis-Wallace 2019)
 - 17:00 Keynote lecture: Valeria Vitale (Alan Turing Institute), Missing, incomplete, biased. Priceless. The key role of documentation in the representation of historical buildings, from drawings to 3D models. ([Book now](https://ics.sas.ac.uk/events/event/24497))
-- Exercise #3 (to carry out in own time by tomorrow): Sketchfab and 3D print
+- Exercise #3 (to carry out in own time by tomorrow): Sketchfab and 3D printing
 
 **Thursday July 8**
 - 14:00 Live session: discussion, documentation (read Denard 2012 & Vitale 2016)
@@ -65,13 +65,13 @@ In advance of the workshop, (1) Make a free “Basic” account on the [Sketchfa
 * [Making Monsters in Meshmixer](https://youtu.be/IPwEnNXYE68?t=3596) (EXTERNAL: presentation by Valeria Vitale 2017; start at 0:59:56)
 (cf. Vitale 2018, below)
 
-**Exercise #3: 3D printing**
+**Exercise #3: 3D printing and Sketchfab**
 * [Introduction to 3D printing](https://youtu.be/o9wL1jdRk-U) (18 min) ([slides](https://docs.google.com/presentation/d/1noZjNr4IpAL_iEIU7uIkVYgEaO0wuNhaF78rSvkRcRw/present)) 
 * [Timelapse video of 3D printing Nefertiti bust (from Youtube)](https://youtu.be/B1DOjAYvdJQ) (EXTERNAL)
-More cute timelapse 3D printing videos: [Dragon](https://youtu.be/BguwZ5DvNmo); [Morgantina](https://youtu.be/tbFhyf71eiY) and [chocolate vase](https://youtu.be/Tr2obbNdCCw) 
+   * More cute timelapse 3D printing videos: [Dragon](https://youtu.be/BguwZ5DvNmo); [Morgantina](https://youtu.be/tbFhyf71eiY) and [chocolate vase](https://youtu.be/Tr2obbNdCCw) 
 * [Preparing model for printing in Craftware 1.14](https://youtu.be/YOJ_kwSW_5U) (21 min)
 
-**Exercise #4: 3D Modelling**
+**Exercise #4: 3D Modelling with Sketchup Make 2017**
 * [3D modelling and visualisation](https://youtu.be/v-TCMtqiGVc) (22 min) ([slides](https://docs.google.com/presentation/d/1S43VqmEGYvxA08IB57ZVN6xMoAWXC-i74_cUHHQ8ZRA/present))
 * [Introduction to Sketchup and some simple actions](https://youtu.be/7qOW0JCEto8) (19 min)
 * [Sketchup walkthrough of building](https://youtu.be/9nUNZGgL2Wk) (9 min)
