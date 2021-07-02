@@ -6,7 +6,7 @@ Institute of Classical Studies, University of London
 
 This online course will introduce participants to a range of 3D technologies, from photogrammetry to 3D design software, for the imaging and modelling of ancient artefacts and buildings. We offer a mix of practical and theoretical sessions, including advice on imaging both portable objects and outdoor monuments. Drawing on the expertise of the Institute of Classical Studies and nearby museums, this course is suitable for students, archaeologists, teachers and anyone with an interest. No previous technical experience is required.
 
-**Preparation**
+### Preparation
 
 In advance of the workshop, (1) Make a free “Basic” account on the [Sketchfab](http://sketchfab.com/) 3D hosting platform; (2) please install the following software on your computer:
 1. [Agisoft Metashape](https://www.agisoft.com/downloads/installer/) - you can run the fully functional trial version for 30 days after installing it, so you may want to wait until the last minute before requesting and activating the license.
@@ -14,38 +14,40 @@ In advance of the workshop, (1) Make a free “Basic” account on the [Sketchfa
 1. [Sketchup Make 2017](https://help.sketchup.com/en/downloading-older-versions) - older, totally free version of the tool. NB: make sure you install exactly this version only! (Not the “Pro” or more recent versions.)
 1. [Craftware Legacy 1.23](https://craftbot.com/software#craftware-legacy) - free software (there is a more recent version for Windows, but so we’re all using the same version please stick to the older version 1.23 whether you’re using PC or Mac).
 
-**Programme**
+### Programme
 (All times UK/BST/UTC+1)
 
-Monday July 5
+**Monday July 5**
 - 14:00 Live session: Introductions and overview
 - 16:00 Guest presentation from Dan O'Flynn (British Museum)
 - Exercise #1 (to carry out in own time by tomorrow): photogrammetry practice
 
-Tuesday July 6
+**Tuesday July 6**
 - 14:00 Live session: exercises and student introductions
 - 16:00 Guest presentation from Tom Flynn (Sketchfab)
 - 17:00 Digital Classicist Wiki editing event (optional, all welcome!)
 - Exercise #2 (to carry out in own time by tomorrow): outdoor photogrammetry practice
 
-Wednesday July 7
+**Wednesday July 7**
 - 14:00 Live session: discussion, intellectual property and ethics (read Sarr-Savoy 2018 & Pavis-Wallace 2019)
 - 17:00 Keynote lecture: Valeria Vitale (Alan Turing Institute), Missing, incomplete, biased. Priceless. The key role of documentation in the representation of historical buildings, from drawings to 3D models. ([Book now](https://ics.sas.ac.uk/events/event/24497))
 - Exercise #3 (to carry out in own time by tomorrow): Sketchfab and 3D print
 
-Thursday July 8
+**Thursday July 8**
 - 14:00 Live session: discussion, documentation (read Denard 2012 & Vitale 2016)
 - 17:00 Keynote lecture: Chiara Piccoli (University of Amsterdam), Visualizing and experiencing past cities in 3D: Methods, opportunities and challenges. ([Book now](https://ics.sas.ac.uk/events/event/24501))
 - Exercise #4 (to carry out in own time by tomorrow): Sketchup Make 2017 practice
 
-Friday July 9
+**Friday July 9**
 - 14:00 Live session: summary and feedback
 
-**Video tutorials**
+### Video tutorials
 
-### Overview
+**Overview**
+
 * [3D approaches and methods](https://youtu.be/pSJ11xjSbw4) (10 min) ([slides]())
-### Photogrammetry:
+
+**Exercise #1: Photogrammetry**
 * [Types of 3D scanning and imaging](https://youtu.be/S19IxyCDOQ8) (10 min) ([slides]())
 * [Non-3D imaging methods](https://youtu.be/TQDae_5B3Bk) (15 min) ([slides]())
 * [Types of 3D object](https://youtu.be/_i_dxiDnWNU) (20 min) ([slides](https://docs.google.com/presentation/d/1c9bzs3khI2ORxMHuBxKeu8XdWfDLhmbGkH3SSH4tD9c/present)) 
@@ -54,20 +56,25 @@ Friday July 9
 * [Photography for photogrammetry](https://youtu.be/E31SS_mB1X8) (3 min)
 * [Walkthrough of photogrammetry with Metashape](https://youtu.be/G-il2Neh928) (11 min)
 * [Overview of Metashape interface](https://youtu.be/onPOBaS5fCA) (5 min)
-### Outdoor and building photogrammetry:
+
+**Exercise #2: Outdoor and building photogrammetry**
 * [Introduction to outdoor photogrammetry](https://youtu.be/itSrx8HOUgI) (10 min)  ([slides](https://docs.google.com/presentation/d/1fQBgX64GwZ035BwBxytvHRwMZu-H0Dww3uKr0nxzTM0/present))
 * [Outdoor photogrammetry field demo](https://youtu.be/EKcnPNSStNA) (3 min)
-### Postprocessing:
+
+**Postprocessing**
+
 * [Youtube tutorial by Samantha Porter on stitching together two halves of a model](https://www.youtube.com/watch?v=pYE0KOa5oGk) (20 min)
 * [Editing your model in Meshmixer](https://youtu.be/GcllXGPU8_M) (11 min)
 * [Making Monsters in Meshmixer](https://youtu.be/IPwEnNXYE68?t=3596) (Presentation by Valeria Vitale 2017; start at 0:59:56)
-(cf. Valeria Vitale (2018), "The Monster in Your Pocket." In ed. Bridges/al-Ayad, Making Monsters: An anthology of classical monsters. Futurefire.net Publishing. Pp. 107–120. Available: https://sas-space.sas.ac.uk/9287/ )
-### 3D printing:
+(cf. Vitale 2018, below)
+
+**Exercise #3: 3D printing**
 * [Introduction to 3D printing](https://youtu.be/o9wL1jdRk-U) (18 min) ([slides](https://docs.google.com/presentation/d/1noZjNr4IpAL_iEIU7uIkVYgEaO0wuNhaF78rSvkRcRw/present)) 
 * [Timelapse video of 3D printing Nefertiti bust (from Youtube)](https://youtu.be/B1DOjAYvdJQ)
 More cute timelapse 3D printing videos: [Dragon](https://youtu.be/BguwZ5DvNmo); [Morgantina](https://youtu.be/tbFhyf71eiY) and [chocolate vase](https://youtu.be/Tr2obbNdCCw) 
 * [Preparing model for printing in Craftware 1.14](https://youtu.be/YOJ_kwSW_5U) (21 min)
-### 3D Modelling:
+
+**Exercise #4: 3D Modelling**
 * [3D modelling and visualisation](https://youtu.be/v-TCMtqiGVc) (22 min) ([slides](https://docs.google.com/presentation/d/1S43VqmEGYvxA08IB57ZVN6xMoAWXC-i74_cUHHQ8ZRA/present))
 * [Introduction to Sketchup and some simple actions](https://youtu.be/7qOW0JCEto8) (19 min)
 * [Sketchup walkthrough of building](https://youtu.be/9nUNZGgL2Wk) (9 min)
@@ -79,7 +86,7 @@ More cute timelapse 3D printing videos: [Dragon](https://youtu.be/BguwZ5DvNmo); 
 * [Sketchup walkthrough of texturing](https://youtu.be/I_pR4FhkveM) (4 min)
 * [Sketchup walkthrough of importing objects](https://youtu.be/woiXq3H1cHc) (4 min)
 
-**Further reading**
+### Further reading
 
 * A. Bentkowska-Kafel & L. MacDonald, 2017. Digital Techniques for Documenting and Preserving Cultural Heritage. Arc Humanities Press.
 * Denard, Hugh (2012). “A New Introduction to the London Charter.” In A. Bentkowska-Kafel, D. Baker & H. Denard (eds.) Paradata and Transparency in Virtual Heritage, Digital Research in the Arts and Humanities Series (Ashgate). Pp. 57-71. Available: <http://www.londoncharter.org/introduction.html>
