@@ -29,7 +29,7 @@ In advance of the workshop, (1) Make a free “Basic” account on the [Sketchfa
 - Exercise #2 (to carry out in own time by tomorrow): outdoor photogrammetry practice
 
 **Wednesday July 7**
-- 14:00 Live session: discussion, intellectual property and ethics (read Sarr-Savoy 2018 & Pavis-Wallace 2019)
+- 14:00 Live session: discussion, intellectual property and ethics (read Sarr-Savoy 2018 & Pavis-Wallace 2019; see also [Wallace keynote](https://youtu.be/0R7ZwnY-k9I))
 - 17:00 Keynote lecture: Valeria Vitale (Alan Turing Institute), Missing, incomplete, biased. Priceless. The key role of documentation in the representation of historical buildings, from drawings to 3D models. ([Book now](https://ics.sas.ac.uk/events/event/24497))
 - Exercise #3 (to carry out in own time by tomorrow): Sketchfab and 3D printing
 
