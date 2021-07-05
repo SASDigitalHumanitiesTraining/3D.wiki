@@ -83,13 +83,18 @@ In advance of the workshop, (1) Make a free “Basic” account on the [Sketchfa
 * [Sketchup walkthrough of texturing](https://youtu.be/I_pR4FhkveM) (4 min)
 * [Sketchup walkthrough of importing objects](https://youtu.be/woiXq3H1cHc) (4 min)
 
-### Resources
+### Other resources
 
 * [3D printing and intellectual property session in SunoikisisDC](https://youtu.be/wJivJmiOuME)
 * [Dan Pett’s photogrammetry drive folder](https://drive.google.com/drive/folders/1LgHMXdZYsyGWj-Q-Qm4LmuSnfrcSghNE) (includes a lot of images and a few other resources, for playing around with photogrammetry)
 * [Youtube channel: Archaeological Documentation](https://www.youtube.com/channel/UCWuap4GftKqfCSnA6kQ6QwQ)
 * [Meshroom tutorial](https://www.youtube.com/watch?v=NqwMNa7kG1w&t=11s)
 * [Blender tutorial in SunoikisisDC](https://youtu.be/eO90Qjfff2Y)
+* Links from Dan O'Flynn's presentation:
+   * [VolumeGraphics](https://www.volumegraphics.com/) and VGStudio Max
+   * [ImageJ](https://imagej.nih.gov/ij/) free software
+   * Emily Frank et al (2021). Available: http://hdl.handle.net/2333.1/0cfxq0c3
+   * Jana Dambrogio et al (2021). Available: https://www.nature.com/articles/s41467-021-21326-w
 
 ### Further reading
 
