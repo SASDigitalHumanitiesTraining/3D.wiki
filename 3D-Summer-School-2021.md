@@ -25,7 +25,7 @@ In advance of the workshop, (1) Make a free “Basic” account on the [Sketchfa
 **Tuesday July 6**
 - 14:00 Live session: exercises and student introductions
 - 16:00 Guest presentation from Tom Flynn (Sketchfab) ([slidedeck](http://bit.ly/UOL_JULY21))
-- 17:00 Digital Classicist Wiki editing event (optional, all welcome!)
+- 17:00 Digital Classicist Wiki editing event (optional, all welcome!) ([joining info](https://wiki.digitalclassicist.org/Wiki_editing#Wiki_editing_sprints))
 - Exercise #2 (to carry out in own time by tomorrow): outdoor photogrammetry practice
 
 **Wednesday July 7**
