@@ -83,6 +83,11 @@ In advance of the workshop, (1) Make a free “Basic” account on the [Sketchfa
 * [Sketchup walkthrough of texturing](https://youtu.be/I_pR4FhkveM) (4 min)
 * [Sketchup walkthrough of importing objects](https://youtu.be/woiXq3H1cHc) (4 min)
 
+#### 3D modelling exercises:
+
+1. [Mycaenean Tomb beneath the Middle Stoa](https://www.ascsa.edu.gr/uploads/media/hesperia/147313.pdf); see especially Figure 1 and Plate 1a as the basis for your model.
+1. [Roman Villa Gardens](https://www.cambridge.org/core/books/gardens-of-the-roman-empire/archaeology-of-gardens-in-the-roman-villa/50B1C861F1D148B9DB39056C4AC44A5E/core-reader) pick any of the figures, depending on how ambitious you want to be! (3.2, 3.5, 3.11 may be at the more manageable end of the scale.)
+
 ### Other resources
 
 * [3D printing and intellectual property session in SunoikisisDC](https://youtu.be/wJivJmiOuME)
