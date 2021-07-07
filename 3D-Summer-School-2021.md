@@ -101,6 +101,9 @@ In advance of the workshop, (1) Make a free “Basic” account on the [Sketchfa
    * Emily Frank et al (2021). Available: http://hdl.handle.net/2333.1/0cfxq0c3
    * Jana Dambrogio et al (2021). Available: https://www.nature.com/articles/s41467-021-21326-w
 * [Pure3D - An Infrastructure for the Publication and Preservation of 3D Scholarship](https://pure3d.eu/)
+* [Rethinking 3D Visualisation: From illustration to research tool](https://youtu.be/w0f_a3Dk-wo) (Valeria Vitale 2016)
+* [Digital Tools for Classical Archaeology & Architecture: Combining Total Station Drawing & Photogrammetry in Fieldwork Documentation](https://youtu.be/QjJuYEKnCUo) (Jari Pakkanen 2019)
+* [The Application of Photogrammetric 3D Modeling to Roman Domestic Space](https://youtu.be/IlS_SY_lbUo) (Kelly McClinton 2019)
 
 ### Further reading
 
