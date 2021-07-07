@@ -100,6 +100,7 @@ In advance of the workshop, (1) Make a free “Basic” account on the [Sketchfa
    * [ImageJ](https://imagej.nih.gov/ij/) free software
    * Emily Frank et al (2021). Available: http://hdl.handle.net/2333.1/0cfxq0c3
    * Jana Dambrogio et al (2021). Available: https://www.nature.com/articles/s41467-021-21326-w
+* [Pure3D - An Infrastructure for the Publication and Preservation of 3D Scholarship](https://pure3d.eu/)
 
 ### Further reading
 
