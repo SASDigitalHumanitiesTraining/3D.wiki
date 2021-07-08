@@ -104,6 +104,13 @@ In advance of the workshop, (1) Make a free “Basic” account on the [Sketchfa
 * [Rethinking 3D Visualisation: From illustration to research tool](https://youtu.be/w0f_a3Dk-wo) (Valeria Vitale 2016)
 * [Digital Tools for Classical Archaeology & Architecture: Combining Total Station Drawing & Photogrammetry in Fieldwork Documentation](https://youtu.be/QjJuYEKnCUo) (Jari Pakkanen 2019)
 * [The Application of Photogrammetric 3D Modeling to Roman Domestic Space](https://youtu.be/IlS_SY_lbUo) (Kelly McClinton 2019)
+* Links from Chiara Piccoli's keynote:
+   * [Koroneia 3D](https://bit.ly/2JCDE7t) in CityEngine
+   * [CityEngine ruleset for Classical Greek architecture](https://github.com/cpiccoli/rules)
+   * [Procedurally modelled classical Greek House](https://sketchfab.com/3d-models/procedurally-modelled-classical-greek-house-796866cb0bd541c083ff82c61b0cff56) in Sketchfab
+   * De Graaf House: [Virtual Interiors Research Environment screencast](https://dx.doi.org/10.21942/uva.14424218)
+   * H. Huurdeman e C. Piccoli. 2021. ‘3D reconstructions as research hubs: Geospatial interfaces for real-time data exploration of 17th century Amsterdam domestic interiors.’ _Open Archaeology_ 7: 1-23. Available: https://doi.org/10.1515/opar-2020-0142 
+   * H. Huurdeman, C. Piccoli and L. van Wissen. 2021. ‘Linked Data in a 3D context: Experiential interfaces for exploring the interconnections of 17th-Century historical data.’ Paper presented at the DH Benelux conference (Leiden, 2-4 June 2021) Available: https://doi.org/10.5281/zenodo.4889856
 
 ### Further reading
 
