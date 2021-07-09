@@ -111,6 +111,8 @@ In advance of the workshop, (1) Make a free “Basic” account on the [Sketchfa
    * De Graaf House: [Virtual Interiors Research Environment screencast](https://dx.doi.org/10.21942/uva.14424218)
    * H. Huurdeman e C. Piccoli. 2021. ‘3D reconstructions as research hubs: Geospatial interfaces for real-time data exploration of 17th century Amsterdam domestic interiors.’ _Open Archaeology_ 7: 1-23. Available: https://doi.org/10.1515/opar-2020-0142 
    * H. Huurdeman, C. Piccoli and L. van Wissen. 2021. ‘Linked Data in a 3D context: Experiential interfaces for exploring the interconnections of 17th-Century historical data.’ Paper presented at the DH Benelux conference (Leiden, 2-4 June 2021) Available: https://doi.org/10.5281/zenodo.4889856
+* [Principles and visualisation standards from 4D Labs](https://4dresearchlab.nl/3d-visualization/principles-and-visualisation-standards/)
+* [Journal of Open Humanities Data](https://openhumanitiesdata.metajnl.com/)
 
 ### Further reading
 
