@@ -72,16 +72,16 @@ In advance of the workshop, (1) Make a free “Basic” account on the [Sketchfa
 * [Preparing model for printing in Craftware 1.14](https://youtu.be/YOJ_kwSW_5U) (21 min) (Gabriel Bodard)
 
 ##### Exercise #4: 3D Modelling with Sketchup Make 2017
-* [3D modelling and visualisation](https://youtu.be/v-TCMtqiGVc) (22 min) ([slides](https://docs.google.com/presentation/d/1S43VqmEGYvxA08IB57ZVN6xMoAWXC-i74_cUHHQ8ZRA/present))
-* [Introduction to Sketchup and some simple actions](https://youtu.be/7qOW0JCEto8) (19 min)
-* [Sketchup walkthrough of building](https://youtu.be/9nUNZGgL2Wk) (9 min)
+* [3D modelling and visualisation](https://youtu.be/v-TCMtqiGVc) (22 min) ([slides](https://docs.google.com/presentation/d/1S43VqmEGYvxA08IB57ZVN6xMoAWXC-i74_cUHHQ8ZRA/present)) (Gabriel Bodard & Alicia Walsh)
+* [Introduction to Sketchup and some simple actions](https://youtu.be/7qOW0JCEto8) (19 min) (Gabriel Bodard)
+* [Sketchup walkthrough of building](https://youtu.be/9nUNZGgL2Wk) (9 min) (Alicia Walsh)
    * **[Full handout](https://github.com/SASDigitalHumanitiesTraining/3D/raw/main/Handouts/Sketchup-Tutorial-VVitale.pdf) (by Valeria Vitale)**
    * [Longer tutorial at SunoikisisDC](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DCH-Session-4-3D-Modelling)
    * [PDF with photographic and other documentation for the Ekklesiasterion](https://github.com/SunoikisisDC/SunoikisisDC-2016/blob/master/SunoikisisDC2016_SummerSemester_Slides/08_handout2_documentation.pdf)
    * [Textures for the Ekklesiasterion exercise (zip format)](https://github.com/valeriavitale/Sunoikisis3D/blob/master/EkklesiasterionTextures%20COMPLETE.zip)
-* [Sketchup walkthrough of building roof](https://youtu.be/cObddY_UrXc) (4 min)
-* [Sketchup walkthrough of texturing](https://youtu.be/I_pR4FhkveM) (4 min)
-* [Sketchup walkthrough of importing objects](https://youtu.be/woiXq3H1cHc) (4 min)
+* [Sketchup walkthrough of building roof](https://youtu.be/cObddY_UrXc) (4 min) (Alicia Walsh)
+* [Sketchup walkthrough of texturing](https://youtu.be/I_pR4FhkveM) (4 min) (Alicia Walsh)
+* [Sketchup walkthrough of importing objects](https://youtu.be/woiXq3H1cHc) (4 min) (Alicia Walsh)
 
 #### 3D modelling exercises:
 
