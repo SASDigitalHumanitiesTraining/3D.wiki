@@ -17,37 +17,37 @@ In advance of the workshop, (1) Make a free “Basic” account on the [Sketchfa
 ### Programme
 (All times UK/BST/UTC+1)
 
-**Monday July 5**
+##### Monday July 5
 - 14:00 Live session: Introductions and overview
 - 16:00 Guest presentation from Dan O'Flynn (British Museum)
 - Exercise #1 (to carry out in own time by tomorrow): photogrammetry practice
 
-**Tuesday July 6**
+##### Tuesday July 6
 - 14:00 Live session: exercises and student introductions
 - 16:00 Guest presentation from Tom Flynn (Sketchfab) ([slidedeck](http://bit.ly/UOL_JULY21))
 - 17:00 Digital Classicist Wiki editing event (optional, all welcome!) ([joining info](https://wiki.digitalclassicist.org/Wiki_editing#Wiki_editing_sprints))
 - Exercise #2 (to carry out in own time by tomorrow): outdoor photogrammetry practice
 
-**Wednesday July 7**
+##### Wednesday July 7
 - 14:00 Live session: discussion, intellectual property and ethics (read Sarr-Savoy 2018 & Pavis-Wallace 2019; see also [Wallace keynote](https://youtu.be/0R7ZwnY-k9I))
 - 17:00 Keynote lecture: Valeria Vitale (Alan Turing Institute), Missing, incomplete, biased. Priceless. The key role of documentation in the representation of historical buildings, from drawings to 3D models. ([Book now](https://ics.sas.ac.uk/events/event/24497))
 - Exercise #3 (to carry out in own time by tomorrow): Sketchfab and 3D printing
 
-**Thursday July 8**
+##### Thursday July 8
 - 14:00 Live session: discussion, documentation (read Denard 2012 & Vitale 2016)
 - 17:00 Keynote lecture: Chiara Piccoli (University of Amsterdam), Visualizing and experiencing past cities in 3D: Methods, opportunities and challenges. ([Book now](https://ics.sas.ac.uk/events/event/24501))
 - Exercise #4 (to carry out in own time by tomorrow): Sketchup Make 2017 practice
 
-**Friday July 9**
+##### Friday July 9
 - 14:00 Live session: summary and feedback
 
 ### Video tutorials
 
-**Overview**
+##### Overview
 
 * [3D approaches and methods](https://youtu.be/pSJ11xjSbw4) (10 min) ([slides](https://docs.google.com/presentation/d/1gNUGx7iHSRtskTeYZ1QafxnKditchvMUU6VkdhFMT2Q/present))
 
-**Exercise #1: Photogrammetry**
+##### Exercise #1: Photogrammetry
 * [Types of 3D scanning and imaging](https://youtu.be/S19IxyCDOQ8) (10 min) ([slides](https://docs.google.com/presentation/d/1Ca1Yaqdgl-dN6zT8Gs6UWq7pzPMEdKp4Z5o4BJ11Cvg/present))
 * [Non-3D imaging methods](https://youtu.be/TQDae_5B3Bk) (15 min) ([slides](https://docs.google.com/presentation/d/183skt9VjdHHTwSxw0phKts38z9s3Pkfos2r_S6bnziw/present))
 * [Types of 3D object](https://youtu.be/_i_dxiDnWNU) (20 min) ([slides](https://docs.google.com/presentation/d/1c9bzs3khI2ORxMHuBxKeu8XdWfDLhmbGkH3SSH4tD9c/present)) 
@@ -57,7 +57,7 @@ In advance of the workshop, (1) Make a free “Basic” account on the [Sketchfa
 * [Walkthrough of photogrammetry with Metashape](https://youtu.be/G-il2Neh928) (11 min)
 * [Overview of Metashape interface](https://youtu.be/onPOBaS5fCA) (5 min)
 
-**Exercise #2: Outdoor and building photogrammetry and Postprocessing**
+##### Exercise #2: Outdoor and building photogrammetry and Postprocessing
 * [Introduction to outdoor photogrammetry](https://youtu.be/itSrx8HOUgI) (10 min)  ([slides](https://docs.google.com/presentation/d/1fQBgX64GwZ035BwBxytvHRwMZu-H0Dww3uKr0nxzTM0/present))
 * [Outdoor photogrammetry field demo](https://youtu.be/EKcnPNSStNA) (3 min)
 * [Youtube tutorial by Samantha Porter on stitching together two halves of a model](https://www.youtube.com/watch?v=pYE0KOa5oGk) (EXTERNAL: 20 min)
@@ -65,13 +65,13 @@ In advance of the workshop, (1) Make a free “Basic” account on the [Sketchfa
 * [Making Monsters in Meshmixer](https://youtu.be/IPwEnNXYE68?t=3596) (EXTERNAL: presentation by Valeria Vitale 2017; start at 0:59:56)
 (cf. Vitale 2018, below)
 
-**Exercise #3: 3D printing and Sketchfab**
+##### Exercise #3: 3D printing and Sketchfab
 * [Introduction to 3D printing](https://youtu.be/o9wL1jdRk-U) (18 min) ([slides](https://docs.google.com/presentation/d/1noZjNr4IpAL_iEIU7uIkVYgEaO0wuNhaF78rSvkRcRw/present)) 
 * [Timelapse video of 3D printing Nefertiti bust (from Youtube)](https://youtu.be/B1DOjAYvdJQ) (EXTERNAL)
    * More cute timelapse 3D printing videos: [Dragon](https://youtu.be/BguwZ5DvNmo); [Morgantina](https://youtu.be/tbFhyf71eiY) and [chocolate vase](https://youtu.be/Tr2obbNdCCw) 
 * [Preparing model for printing in Craftware 1.14](https://youtu.be/YOJ_kwSW_5U) (21 min)
 
-**Exercise #4: 3D Modelling with Sketchup Make 2017**
+##### Exercise #4: 3D Modelling with Sketchup Make 2017
 * [3D modelling and visualisation](https://youtu.be/v-TCMtqiGVc) (22 min) ([slides](https://docs.google.com/presentation/d/1S43VqmEGYvxA08IB57ZVN6xMoAWXC-i74_cUHHQ8ZRA/present))
 * [Introduction to Sketchup and some simple actions](https://youtu.be/7qOW0JCEto8) (19 min)
 * [Sketchup walkthrough of building](https://youtu.be/9nUNZGgL2Wk) (9 min)
