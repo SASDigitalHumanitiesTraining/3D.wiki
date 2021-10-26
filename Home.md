@@ -2,6 +2,7 @@
 
 ### Summer Schools and Workshops
 
+* [3D Imaging the Ehrenberg Collection](Ehrenberg-2021), Institute of Classical Studies/Hellenic and Roman Library, November 29, 2021
 * [3D Imaging and Modelling for Classics and Cultural Heritage](3D-Summer-School-2021), July 5–9, 2021
 * 2020 3D Imaging and Modelling Summer School cancelled. Guest lectures: [Andrea Wallace](https://youtu.be/0R7ZwnY-k9I) & [Matthew Nicholls](https://youtu.be/b9M89RnZ6hs).
 
