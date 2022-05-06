@@ -8,6 +8,9 @@
 
 ### Sunoikisis Digital Classics seminars
 
+* Thu, Jan 27, 2022 : [3D imaging in museum research](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/wiki/3-3D-imaging), with photogrammetry tutorial (Gabriel Bodard, Daniel O'Flynn, Daniel Pett)
+* Thu, Feb 10, 2022 : [3D modelling and reconstruction](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/wiki/5-3D-modelling), with Sketchup exercise (Orly Lewis, Tosca Lynch, Gabriel Bodard)
+* Thu, Mar 10, 2022 : [Archaeology, VR and other gaming technologies](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/wiki/9-VR-and-archaeology) (Coré Ferrer-Alcantud, Andrew Reinhard)
 * Thu, Jan 21, 2021 : [3D imaging and scanning](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/CH1-3D-Imaging), including photogrammetry tutorial (Gabriel Bodard, Kelly McClinton, Alicia Walsh)
 * Thu, Mar 4, 2021 : [Publishing 3D models and intellectual property](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/CH7-Publishing-3D), including Sketchfab introduction (Tom Flynn, Dinusha Mendis)
 * Thu, Mar 18, 2021 : [3D modelling](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/CH9-3D-Modelling), including Blender tutorial (Vasiliki Lagari, Chiara Piccoli, Alicia Walsh)
