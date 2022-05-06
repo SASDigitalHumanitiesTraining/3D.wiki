@@ -2,6 +2,7 @@
 
 ### Summer Schools and Workshops
 
+* [3D Imaging and Modelling for Classics and Cultural Heritage](https://ics.sas.ac.uk/events/3d-imaging-and-modelling-classics-and-cultural-heritage), Institute of Classical Studies, July 11–15, 2022
 * [Gentle introduction to 3D modelling for classicists](3D-modelling-2022), Institute of Classical Studies, May 10–12, 2022
 * [3D Imaging the Ehrenberg Collection](Ehrenberg-2021), Institute of Classical Studies/Hellenic and Roman Library, November 29, 2021
 * [3D Imaging and Modelling for Classics and Cultural Heritage](3D-Summer-School-2021), July 5–9, 2021 (online)
