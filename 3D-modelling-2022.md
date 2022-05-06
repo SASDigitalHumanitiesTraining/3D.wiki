@@ -13,15 +13,33 @@ In this short, online workshop, we will introduce you to Sketchup Make, an easy-
 #### Before the workshop
 
 * Install on your laptop **[Sketchup Make 2017](https://help.sketchup.com/en/downloading-older-versions)** - older, totally free version of the tool. NB: make sure you install exactly this version only! (Not the “Pro” or more recent versions.)
+* Create an account on [Github](https://github.com/signup) so that you can use the [issuetracker](https://github.com/SASDigitalHumanitiesTraining/3D/issues) for support between sessions.
 * Watch the following preparatory video tutorials:
-   * (Optional) [3D approaches and methods](https://youtu.be/pSJ11xjSbw4) (10 min) ([slides](https://docs.google.com/presentation/d/1gNUGx7iHSRtskTeYZ1QafxnKditchvMUU6VkdhFMT2Q/present)) (Gabriel Bodard) **(Optional)**
+   * (Optional) [3D approaches and methods](https://youtu.be/pSJ11xjSbw4) (10 min) ([slides](https://docs.google.com/presentation/d/1gNUGx7iHSRtskTeYZ1QafxnKditchvMUU6VkdhFMT2Q/present)) (Gabriel Bodard)
    * [3D modelling and visualisation](https://youtu.be/v-TCMtqiGVc) (22 min) ([slides](https://docs.google.com/presentation/d/1S43VqmEGYvxA08IB57ZVN6xMoAWXC-i74_cUHHQ8ZRA/present)) (Gabriel Bodard & Alicia Walsh)
    * [Introduction to Sketchup and some simple actions](https://youtu.be/7qOW0JCEto8) (19 min) (Gabriel Bodard)
 
 #### Live session 1, Tuesday May 10, 15:30-17:00
 
-… 
+* Welcome, introduction to the workshop
+* Discussion of 3D modelling and documentation
+* Sketchup Make exercise
+
+In preparation for the section session:
+* Work through as much as you can of the Ekklesiasterion exercise, using the following materials (all courtesy of Valeria Vitale):
+   * **[Full step-by-step handout](https://github.com/SASDigitalHumanitiesTraining/3D/raw/main/Handouts/Sketchup-Tutorial-VVitale.pdf)**
+   * [PDF with photographic and other documentation for the Ekklesiasterion](https://github.com/SASDigitalHumanitiesTraining/3D/raw/main/Handouts/Ekklesiasterion_handout2_documentation.pdf)
+   * [Textures for the Ekklesiasterion exercise (zip format)](https://github.com/SASDigitalHumanitiesTraining/3D/raw/main/Handouts/EkklesiasterionTextures%20COMPLETE.zip)
+* Watch as many of these following videos as you need to work through the step-by-step handout:
+   * [Sketchup walkthrough of building](https://youtu.be/9nUNZGgL2Wk) (9 min) (Alicia Walsh)
+   * [Longer tutorial at SunoikisisDC](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DCH-Session-4-3D-Modelling)
+   * [Sketchup walkthrough of building roof](https://youtu.be/cObddY_UrXc) (4 min) (Alicia Walsh)
+   * [Sketchup walkthrough of texturing](https://youtu.be/I_pR4FhkveM) (4 min) (Alicia Walsh)
+   * [Sketchup walkthrough of importing objects](https://youtu.be/woiXq3H1cHc) (4 min) (Alicia Walsh)
+   * [Longer tutorial at SunoikisisDC](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DCH-Session-4-3D-Modelling)
 
 #### Live session 2, Thursday May 12, 15:30-17:00
 
-… 
+* Reports on practice and projects
+* Questions and help
+* Discussion of documentation, publication, other resources
