@@ -18,6 +18,7 @@ In this short, online workshop, we will introduce you to Sketchup Make, an easy-
    * (Optional) [3D approaches and methods](https://youtu.be/pSJ11xjSbw4) (10 min) ([slides](https://docs.google.com/presentation/d/1gNUGx7iHSRtskTeYZ1QafxnKditchvMUU6VkdhFMT2Q/present)) (Gabriel Bodard)
    * [3D modelling and visualisation](https://youtu.be/v-TCMtqiGVc) (22 min) ([slides](https://docs.google.com/presentation/d/1S43VqmEGYvxA08IB57ZVN6xMoAWXC-i74_cUHHQ8ZRA/present)) (Gabriel Bodard & Alicia Walsh)
    * [Introduction to Sketchup and some simple actions](https://youtu.be/7qOW0JCEto8) (19 min) (Gabriel Bodard)
+* (Optional) read: [Valeria Vitale. 2016. “Transparent, Multivocal, Cross-disciplinary: The Use of Linked Open Data and a Community-developed RDF Ontology to Document and Enrich 3D Visualisation for Cultural Heritage.” _Digital Classics Outside the Echo-Chamber_. 147–168.](http://dx.doi.org/10.5334/bat.i)
 
 #### Live session 1, Tuesday May 10, 15:30-17:00
 
