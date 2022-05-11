@@ -26,7 +26,7 @@ In this short, online workshop, we will introduce you to Sketchup Make, an easy-
 * Discussion of 3D modelling and documentation
 * Sketchup Make exercise
 
-In preparation for the section session:
+In preparation for the second session:
 * Work through as much as you can of the Ekklesiasterion exercise, using the following materials (all courtesy of Valeria Vitale):
    * **[Full step-by-step handout](https://github.com/SASDigitalHumanitiesTraining/3D/raw/main/Handouts/Sketchup-Tutorial-VVitale.pdf)**
    * [PDF with photographic and other documentation for the Ekklesiasterion](https://github.com/SASDigitalHumanitiesTraining/3D/raw/main/Handouts/Ekklesiasterion_handout2_documentation.pdf)
@@ -39,6 +39,7 @@ In preparation for the section session:
    * [Sketchup walkthrough of importing objects](https://youtu.be/woiXq3H1cHc) (4 min) (Alicia Walsh)
    * [Longer tutorial at SunoikisisDC](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DCH-Session-4-3D-Modelling) (20 min, starting at [51:29](https://youtu.be/eEmTyIj38mo?t=3089)) (Valeria Vitale)
    * [Full walkthrough of Ekklesiasterion model in Sketchup](https://youtu.be/l9BsjNGmxwI) (30 min) (Coré Ferrer-Alcantud)
+* [Sketchup Make shortcuts (Mac)](https://user-images.githubusercontent.com/72233466/167675932-80e36ccd-d58a-4965-aa1e-2f92f35af77a.jpg); [Sketchup Make shortcuts (Windows)](https://user-images.githubusercontent.com/72233466/167675400-f294c753-b36c-4edb-8e96-bec40cd1bf28.jpg)
 * If you complete the exercise and feel like a bit more of a challenge, you may start a new 3D model of an ancient building of your choice. Here are some suggestions to get you started (but even better, find your own!):
    * [Mycaenean Tomb beneath the Middle Stoa](https://www.ascsa.edu.gr/uploads/media/hesperia/147313.pdf); see especially Figure 1 and Plate 1a as the basis for your model.
    * [Roman Villa Gardens](https://www.cambridge.org/core/books/gardens-of-the-roman-empire/archaeology-of-gardens-in-the-roman-villa/50B1C861F1D148B9DB39056C4AC44A5E/core-reader) pick any of the figures, depending on how ambitious you want to be! (3.2, 3.5, 3.11 may be at the more manageable end of the scale.)
