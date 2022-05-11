@@ -21,7 +21,7 @@
 * [Outdoor photogrammetry field demo](https://youtu.be/EKcnPNSStNA) (3 min) (Valeria Vitale & Gabriel Bodard)
 * [Editing your model in Meshmixer](https://youtu.be/GcllXGPU8_M) (11 min) (Alicia Walsh)
 * [Making Monsters in Meshmixer](https://youtu.be/IPwEnNXYE68?t=3596) (EXTERNAL: presentation by Valeria Vitale 2017; start at 0:59:56)
-(cf. Vitale 2018, below)
+   * cf. Valeria Vitale. 2018. "The Monster in Your Pocket." In ed. Bridges/al-Ayad, _Making Monsters: An anthology of classical monsters_. Futurefire.net Publishing. Pp. 107–120. Available: <https://sas-space.sas.ac.uk/9287/>
 
 #### External videos and resources
 
