@@ -43,7 +43,7 @@
 * [Sketchup walkthrough of texturing](https://youtu.be/I_pR4FhkveM) (4 min) (Alicia Walsh)
 * [Sketchup walkthrough of importing objects](https://youtu.be/woiXq3H1cHc) (4 min) (Alicia Walsh)
 * [Longer tutorial at SunoikisisDC](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DCH-Session-4-3D-Modelling) (20 min, starting at [51:29](https://youtu.be/eEmTyIj38mo?t=3089)) (Valeria Vitale)
-* [Full walkthrough of Ekklesiasterion model in Sketchup](https://youtu.be/l9BsjNGmxwI) (30 min) (Coré Ferrer-Alcantud)
+* [Full walkthrough of Ekklesiasterion model in Sketchup](https://youtu.be/l9BsjNGmxwI) (42 min) (Coré Ferrer-Alcantud)
 
 #### External videos and resources
 
