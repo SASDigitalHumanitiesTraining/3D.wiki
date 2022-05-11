@@ -27,11 +27,14 @@
 
 * [Youtube tutorial by Samantha Porter on stitching together two halves of a model](https://www.youtube.com/watch?v=pYE0KOa5oGk) (20 min)
 
-### Dissemination: 3D printing and Sketchfab
+### Dissemination: 3D printing
 * [Introduction to 3D printing](https://youtu.be/o9wL1jdRk-U) (18 min) ([slides](https://docs.google.com/presentation/d/1noZjNr4IpAL_iEIU7uIkVYgEaO0wuNhaF78rSvkRcRw/present)) (Gabriel Bodard)
-* [Timelapse video of 3D printing Nefertiti bust (from Youtube)](https://youtu.be/B1DOjAYvdJQ) (EXTERNAL)
-   * More cute timelapse 3D printing videos: [Dragon](https://youtu.be/BguwZ5DvNmo); [Morgantina](https://youtu.be/tbFhyf71eiY) and [chocolate vase](https://youtu.be/Tr2obbNdCCw) 
 * [Preparing model for printing in Craftware 1.14](https://youtu.be/YOJ_kwSW_5U) (21 min) (Gabriel Bodard)
+
+#### External videos and resources
+
+* [Timelapse video of 3D printing Nefertiti bust (from Youtube)](https://youtu.be/B1DOjAYvdJQ)
+   * More cute timelapse 3D printing videos: [Dragon](https://youtu.be/BguwZ5DvNmo); [Morgantina](https://youtu.be/tbFhyf71eiY) and [chocolate vase](https://youtu.be/Tr2obbNdCCw)
 
 ### 3D Modelling with Sketchup Make 2017
 * [Introduction to Sketchup and some simple actions](https://youtu.be/7qOW0JCEto8) (19 min) (Gabriel Bodard)
