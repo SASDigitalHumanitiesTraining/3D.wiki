@@ -38,7 +38,7 @@ In preparation for the second session:
    * [Sketchup walkthrough of texturing](https://youtu.be/I_pR4FhkveM) (4 min) (Alicia Walsh)
    * [Sketchup walkthrough of importing objects](https://youtu.be/woiXq3H1cHc) (4 min) (Alicia Walsh)
    * [Longer tutorial at SunoikisisDC](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DCH-Session-4-3D-Modelling) (20 min, starting at [51:29](https://youtu.be/eEmTyIj38mo?t=3089)) (Valeria Vitale)
-   * [Full walkthrough of Ekklesiasterion model in Sketchup](https://youtu.be/l9BsjNGmxwI) (30 min) (Coré Ferrer-Alcantud)
+   * [Full walkthrough of Ekklesiasterion model in Sketchup](https://youtu.be/l9BsjNGmxwI) (42 min) (Coré Ferrer-Alcantud)
 * [Sketchup Make shortcuts (Mac)](https://user-images.githubusercontent.com/72233466/167675932-80e36ccd-d58a-4965-aa1e-2f92f35af77a.jpg); [Sketchup Make shortcuts (Windows)](https://user-images.githubusercontent.com/72233466/167675400-f294c753-b36c-4edb-8e96-bec40cd1bf28.jpg)
 * If you complete the exercise and feel like a bit more of a challenge, you may start a new 3D model of an ancient building of your choice. Here are some suggestions to get you started (but even better, find your own!):
    * [Mycaenean Tomb beneath the Middle Stoa](https://www.ascsa.edu.gr/uploads/media/hesperia/147313.pdf); see especially Figure 1 and Plate 1a as the basis for your model.
