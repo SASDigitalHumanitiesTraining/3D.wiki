@@ -41,6 +41,7 @@
 * [Sketchup walkthrough of building roof](https://youtu.be/cObddY_UrXc) (4 min) (Alicia Walsh)
 * [Sketchup walkthrough of texturing](https://youtu.be/I_pR4FhkveM) (4 min) (Alicia Walsh)
 * [Sketchup walkthrough of importing objects](https://youtu.be/woiXq3H1cHc) (4 min) (Alicia Walsh)
+* [Full walkthrough of Ekklesiasterion model in Sketchup (for reference only)](https://youtu.be/l9BsjNGmxwI) (42 min) (Coré Ferrer-Alcantud)
 
 #### 3D modelling exercises:
 
