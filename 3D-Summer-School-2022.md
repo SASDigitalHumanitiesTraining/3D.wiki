@@ -118,27 +118,21 @@ This in-person course will introduce participants to a range of 3D technologies,
 
 ### Other resources
 
-* [3D printing and intellectual property session in SunoikisisDC](https://youtu.be/wJivJmiOuME)
+#### Previous keynotes
+
+* [Andrea Wallace, Digitisation, Intellectual Property, and Restitution: Exploring (more) equitable approaches to -digital- cultural heritage management](https://youtu.be/0R7ZwnY-k9I) (2020)
+* [Matthew Nicholls](https://youtu.be/b9M89RnZ6hs) (2020)
+
+#### Other presentations and resources
 * [Dan Pett’s photogrammetry drive folder](https://drive.google.com/drive/folders/1LgHMXdZYsyGWj-Q-Qm4LmuSnfrcSghNE) (includes a lot of images and a few other resources, for playing around with photogrammetry)
+* [3D printing and intellectual property session in SunoikisisDC](https://youtu.be/wJivJmiOuME)
 * [Youtube channel: Archaeological Documentation](https://www.youtube.com/channel/UCWuap4GftKqfCSnA6kQ6QwQ)
 * [Meshroom tutorial](https://www.youtube.com/watch?v=NqwMNa7kG1w&t=11s)
 * [Blender tutorial in SunoikisisDC](https://youtu.be/eO90Qjfff2Y)
-* Links from Dan O'Flynn's presentation:
-   * [VolumeGraphics](https://www.volumegraphics.com/) and VGStudio Max
-   * [ImageJ](https://imagej.nih.gov/ij/) free software
-   * Emily Frank et al (2021). Available: http://hdl.handle.net/2333.1/0cfxq0c3
-   * Jana Dambrogio et al (2021). Available: https://www.nature.com/articles/s41467-021-21326-w
 * [Pure3D - An Infrastructure for the Publication and Preservation of 3D Scholarship](https://pure3d.eu/)
 * [Rethinking 3D Visualisation: From illustration to research tool](https://youtu.be/w0f_a3Dk-wo) (Valeria Vitale 2016)
 * [Digital Tools for Classical Archaeology & Architecture: Combining Total Station Drawing & Photogrammetry in Fieldwork Documentation](https://youtu.be/QjJuYEKnCUo) (Jari Pakkanen 2019)
 * [The Application of Photogrammetric 3D Modeling to Roman Domestic Space](https://youtu.be/IlS_SY_lbUo) (Kelly McClinton 2019)
-* Links from Chiara Piccoli's keynote:
-   * [Koroneia 3D](https://bit.ly/2JCDE7t) in CityEngine
-   * [CityEngine ruleset for Classical Greek architecture](https://github.com/cpiccoli/rules)
-   * [Procedurally modelled classical Greek House](https://sketchfab.com/3d-models/procedurally-modelled-classical-greek-house-796866cb0bd541c083ff82c61b0cff56) in Sketchfab
-   * De Graaf House: [Virtual Interiors Research Environment screencast](https://dx.doi.org/10.21942/uva.14424218)
-   * H. Huurdeman e C. Piccoli. 2021. ‘3D reconstructions as research hubs: Geospatial interfaces for real-time data exploration of 17th century Amsterdam domestic interiors.’ _Open Archaeology_ 7: 1-23. Available: https://doi.org/10.1515/opar-2020-0142 
-   * H. Huurdeman, C. Piccoli and L. van Wissen. 2021. ‘Linked Data in a 3D context: Experiential interfaces for exploring the interconnections of 17th-Century historical data.’ Paper presented at the DH Benelux conference (Leiden, 2-4 June 2021) Available: https://doi.org/10.5281/zenodo.4889856
 * [Principles and visualisation standards from 4D Labs](https://4dresearchlab.nl/3d-visualization/principles-and-visualisation-standards/)
 * [Journal of Open Humanities Data](https://openhumanitiesdata.metajnl.com/)
 
