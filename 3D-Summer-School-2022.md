@@ -1,3 +1,71 @@
+## 3D Imaging and Modelling for Classics and Cultural Heritage
+
+**July 11–15, 2022 **
+
+Institute of Classical Studies, Senate House, University of London
+
+**Tutors**: Alicia Walsh (Recollection Heritage) & Gabriel Bodard (ICS/DH, London)
+
+This in-person course will introduce participants to a range of 3D technologies, from photogrammetry to 3D design software, for the imaging and modelling of ancient artefacts and buildings. We offer a mix of practical and theoretical sessions, including advice on imaging both portable objects and outdoor monuments. Drawing on the expertise of the Institute of Classical Studies and nearby museums, this course is suitable for students, archaeologists, teachers and anyone with an interest. No previous technical experience is required.
+
+### Before the workshop:
+
+1. Bring your laptop, ideally with a mouse (which is better than trackpad for 3D editing)
+1. Bring a camera or other photographic device (phone, tablet), and a USB cable to download photos to your computer
+   1. (NB if iPhone, save->jpg)
+1. Download and install the free trial version of [Agisoft Metashape](https://www.agisoft.com/downloads/installer/)
+1. Download and install [Autodesk Meshmixer](https://www.meshmixer.com/download.html)
+1. Make a free account on [Sketchfab.com](https://sketchfab.com/signup)
+1. Download Sketchup Make 2017 installer (OneDrive link sent in email) 
+
+### Programme
+
+#### Monday July 11
+
+* 11:00 Welcome and introductions
+   * 11:30 Coffee
+* 11:45 Ehrenberg collection; photography practice
+   * 12:30 Lunch
+* 14:00 Metashape and photogrammetry practice
+   * 15:30 coffee
+* 16:00–17:00	Meshmixer and postprocessing practice
+
+#### Tuesday July 12
+
+* 10:30 Sketchfab.com
+   * 11:30 Coffee
+* 11:45–12:30 Photogrammetry and Sketchfab practice
+   * _No lunch, head to St Pancras_
+14:00-16:00 Field trip: outdoor photogrammetry in [St Pancras Old Church graveyard](https://goo.gl/maps/J2eXSWUmfzp7p2Ds8): meet there at 14:00
+
+#### Wednesday July 13
+
+* 10:30 3D Printing
+   * 11:30 Coffee
+* 11:45–12:30 Photogrammetry, postprocessing, and print processing
+   * _No lunch; head to V&A_
+* 15:00–16:00 Visit to [Victorian and Albert Museum](https://goo.gl/maps/U5aa193wiGZgRU3u5): meet outside V&A at 14:50.
+
+#### Thursday July 14
+
+* 10:30	Sketchup Make Ekklesiasterion model exercise
+   * 11:30 Coffee
+* Sketchup exercise cont’d
+   * 12:30 Lunch
+* 14:00 Sketchup build your own model
+   * 15:30 Coffee
+* 16:00 Keynote lecture: **Loes Opgenhaffen**, _Innovating a fundamentally tactile archaeological specialism with digital 3D technology: Challenges and considerations_
+
+#### Friday July 15
+
+* 10:30 Sketchup 3D modelling practice (consolidating week’s work)
+   * 11:30 Coffee
+* Sketchup exercise cont’d
+   * 12:30 Lunch
+* 14:00 Discussion, what next, feedback, short presentations
+   * 15:30 Coffee
+* 17:00 Digital Classicist seminar: **Alice Clinch** (Cornell) & **Jari Pakkanen** (Royal Holloway), _Documenting ancient plasters in 3D: comparing standard and focus-stacking macro photogrammetry_ ([details](https://ics.sas.ac.uk/events/documenting-ancient-plasters-3d-comparing-standard-and-focus-stacking-macro-photogrammetry))
+
 ### Video tutorials
 
 ##### Overview
