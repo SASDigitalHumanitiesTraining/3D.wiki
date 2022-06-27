@@ -17,11 +17,12 @@
 * [Outdoor photogrammetry field demo](https://youtu.be/EKcnPNSStNA) (3 min) (Valeria Vitale & Gabriel Bodard)
 
 ##### Postprocessing
-* [Youtube tutorial by Samantha Porter on stitching together two halves of a model](https://www.youtube.com/watch?v=pYE0KOa5oGk) (EXTERNAL: 20 min)
-
 * [Editing your model in Meshmixer](https://youtu.be/GcllXGPU8_M) (11 min) (Alicia Walsh)
 * [Making Monsters in Meshmixer](https://youtu.be/IPwEnNXYE68?t=3596) (EXTERNAL: presentation by Valeria Vitale 2017; start at 0:59:56)
 (cf. Vitale 2018, below)
+* [Samantha Porter, Creating Artifact Models in Agisoft Photoscan: Aligning chunks](https://www.youtube.com/watch?v=pYE0KOa5oGk) (EXTERNAL: 20 min)
+* [Sven Dännert, How to Align Chunks in Metashape](https://youtu.be/PYEBND8eTZY) (EXTERNAL: 10 min)
+* [Alex Elvis Badillo, Marker based alignment in Agisoft Metashape](https://youtu.be/Xz27IA-BCcA) (EXTERNAL: 10 min)
 
 ##### 3D printing
 * [Introduction to 3D printing](https://youtu.be/o9wL1jdRk-U) (18 min) ([slides](https://docs.google.com/presentation/d/1noZjNr4IpAL_iEIU7uIkVYgEaO0wuNhaF78rSvkRcRw/present)) (Gabriel Bodard)
