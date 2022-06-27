@@ -120,8 +120,10 @@ This in-person course will introduce participants to a range of 3D technologies,
 
 #### Previous keynotes
 
-* [Andrea Wallace, Digitisation, Intellectual Property, and Restitution: Exploring (more) equitable approaches to -digital- cultural heritage management](https://youtu.be/0R7ZwnY-k9I) (2020)
-* [Matthew Nicholls](https://youtu.be/b9M89RnZ6hs) (2020)
+* [Valeria Vitale, Missing, incomplete, biased. Priceless. The key role of documentation in the representation of historical buildings, from drawings to 3D models](https://youtu.be/DoR4v9v0_ts) (2021)
+* [Chiara Piccoli, Visualizing and experiencing past cities in 3D: Methods, opportunities and challenges](https://youtu.be/rxREyuGYJkc) (2021)
+* [Andrea Wallace, Digitisation, Intellectual Property, and Restitution: Exploring (more) equitable approaches to <s>digital</s> cultural heritage management](https://youtu.be/0R7ZwnY-k9I) (2020)
+* [Matthew Nicholls, Virtual Rome - a digital model of the ancient city](https://youtu.be/b9M89RnZ6hs) (2020)
 
 #### Other presentations and resources
 * [Dan Pett’s photogrammetry drive folder](https://drive.google.com/drive/folders/1LgHMXdZYsyGWj-Q-Qm4LmuSnfrcSghNE) (includes a lot of images and a few other resources, for playing around with photogrammetry)
