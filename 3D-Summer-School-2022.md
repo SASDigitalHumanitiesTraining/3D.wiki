@@ -1,6 +1,6 @@
 ## 3D Imaging and Modelling for Classics and Cultural Heritage
 
-**July 11–15, 2022 **
+**July 11–15, 2022**
 
 Institute of Classical Studies, Senate House, University of London
 
