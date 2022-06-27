@@ -60,7 +60,7 @@ This in-person course will introduce participants to a range of 3D technologies,
 
 * 10:30 Sketchup 3D modelling practice (consolidating week’s work)
    * 11:30 Coffee
-* Sketchup exercise cont’d
+* Practice cont’d
    * 12:30 Lunch
 * 14:00 Discussion, what next, feedback, short presentations
    * 15:30 Coffee
