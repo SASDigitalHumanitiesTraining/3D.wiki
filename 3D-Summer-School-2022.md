@@ -44,8 +44,8 @@ This in-person course will introduce participants to a range of 3D technologies,
    * 11:30 Coffee
 * 11:45–12:30 Photogrammetry, postprocessing, and print processing
    * _No lunch; head to V&A_
-* 15:00 Visit to [Victorian and Albert Museum imaging department](https://goo.gl/maps/U5aa193wiGZgRU3u5): meet outside V&A at 14:50.
-* 16:00 Visit to Natural History Museum imaging department
+* 15:00 Visit to [Victorian and Albert Museum imaging](https://goo.gl/maps/U5aa193wiGZgRU3u5): meet outside V&A at 14:50.
+* 16:00 Visit to Natural History Museum labs
 
 #### Thursday July 14
 
