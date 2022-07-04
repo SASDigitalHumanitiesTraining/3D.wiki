@@ -12,7 +12,7 @@ This in-person course will introduce participants to a range of 3D technologies,
 
 1. Bring your laptop, ideally with a mouse (which is better than trackpad for 3D editing)
 1. Bring a camera or other photographic device (phone, tablet), and a USB cable to download photos to your computer
-   1. (NB if iPhone, save->jpg)
+   1. (NB if you use an iPhone or iPad, make sure you know how to save photographs in JPG format)
 1. Download and install the free trial version of [Agisoft Metashape](https://www.agisoft.com/downloads/installer/)
 1. Download and install [Autodesk Meshmixer](https://www.meshmixer.com/download.html)
 1. Make a free account on [Sketchfab.com](https://sketchfab.com/signup)
