@@ -25,7 +25,7 @@ This in-person course will introduce participants to a range of 3D technologies,
 * 11:00 Welcome and introductions
    * 11:30 Coffee
 * 11:45 Ehrenberg collection; photography practice
-   * 12:30 Lunch
+   * 12:30 Lunch (provided)
 * 14:00 Metashape and photogrammetry practice
    * 15:30 coffee
 * 16:00–17:00	Meshmixer and postprocessing practice
@@ -35,7 +35,7 @@ This in-person course will introduce participants to a range of 3D technologies,
 * 10:30 Sketchfab.com
    * 11:30 Coffee
 * 11:45–12:30 Photogrammetry and Sketchfab practice
-   * _No lunch, head to St Pancras_
+   * _No lunch provided, head to St Pancras_
 14:00-16:00 Field trip: outdoor photogrammetry in [St Pancras Old Church graveyard](https://goo.gl/maps/J2eXSWUmfzp7p2Ds8): meet there at 14:00
 
 #### Wednesday July 13
@@ -43,7 +43,7 @@ This in-person course will introduce participants to a range of 3D technologies,
 * 10:30 3D Printing
    * 11:30 Coffee
 * 11:45–12:30 Photogrammetry, postprocessing, and print processing
-   * _No lunch; head to V&A_
+   * _No lunch provided; head to V&A_
 * 15:00 Visit to [Victoria and Albert Museum imaging](https://goo.gl/maps/U5aa193wiGZgRU3u5): meet outside V&A at 14:50.
 * 16:00 Visit to [Natural History Museum labs](https://goo.gl/maps/pJ28sY1Lo3TXbf636)
 
@@ -52,7 +52,7 @@ This in-person course will introduce participants to a range of 3D technologies,
 * 10:30	Sketchup Make Ekklesiasterion model exercise
    * 11:30 Coffee
 * Sketchup exercise cont’d
-   * 12:30 Lunch
+   * 12:30 Lunch (provided)
 * 14:00 Sketchup build your own model
    * 15:30 Coffee
 * 16:00 Keynote lecture: **Loes Opgenhaffen**, _Innovating a fundamentally tactile archaeological specialism with digital 3D technology: Challenges and considerations_
@@ -62,7 +62,7 @@ This in-person course will introduce participants to a range of 3D technologies,
 * 10:30 Sketchup 3D modelling practice (consolidating week’s work)
    * 11:30 Coffee
 * Practice cont’d
-   * 12:30 Lunch
+   * 12:30 Lunch (provided)
 * 14:00 Discussion, what next, feedback, short presentations
    * 15:30 Coffee
 * 17:00 Digital Classicist seminar: **Alice Clinch** (Cornell) & **Jari Pakkanen** (Royal Holloway), _Documenting ancient plasters in 3D: comparing standard and focus-stacking macro photogrammetry_ ([details](https://ics.sas.ac.uk/events/documenting-ancient-plasters-3d-comparing-standard-and-focus-stacking-macro-photogrammetry))
