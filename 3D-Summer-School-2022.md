@@ -36,7 +36,7 @@ This in-person course will introduce participants to a range of 3D technologies,
    * 11:30 Coffee
 * 11:45–12:30 Photogrammetry and Sketchfab practice
    * _No lunch provided, head to St Pancras_
-14:00-16:00 Field trip: outdoor photogrammetry in [St Pancras Old Church graveyard](https://goo.gl/maps/J2eXSWUmfzp7p2Ds8): meet there at 14:00
+* 14:00-16:00 Field trip: outdoor photogrammetry in [St Pancras Old Church graveyard](https://goo.gl/maps/J2eXSWUmfzp7p2Ds8): meet there at 14:00
 
 #### Wednesday July 13
 
