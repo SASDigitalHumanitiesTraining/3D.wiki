@@ -25,7 +25,9 @@
 
 #### External videos and resources
 
-* [Youtube tutorial by Samantha Porter on stitching together two halves of a model](https://www.youtube.com/watch?v=pYE0KOa5oGk) (20 min)
+* [Samantha Porter, Aligning chunks using point-based alignment](https://youtu.be/pYE0KOa5oGk) (20 min)
+* [Sven Dännert, How to Align Chunks in Metashape](https://youtu.be/PYEBND8eTZY) (10 min)
+* [Alex Elvis Badillo, Marker based alignment in Agisoft Metashape](https://youtu.be/Xz27IA-BCcA) (10 min)
 
 ### Dissemination: 3D printing
 * [Introduction to 3D printing](https://youtu.be/o9wL1jdRk-U) (18 min) ([slides](https://docs.google.com/presentation/d/1noZjNr4IpAL_iEIU7uIkVYgEaO0wuNhaF78rSvkRcRw/present)) (Gabriel Bodard)
