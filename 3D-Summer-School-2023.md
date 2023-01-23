@@ -1,0 +1,161 @@
+## 3D Imaging and Modelling for Classics and Cultural Heritage
+
+Institute of Classical Studies, Senate House, University of London
+
+July 24–28, 2022. Room 349 and the Digital Humanities MakerSpace
+
+**Tutors**: Alicia Walsh (Recollection Heritage/University of Amsterdam) & Gabriel Bodard (University of London)
+
+This in-person course will introduce participants to a range of 3D technologies, from photogrammetry to 3D design software, for the imaging and modelling of ancient artefacts and buildings. We offer a mix of practical and theoretical sessions, including advice on imaging both portable objects and outdoor monuments. Drawing on expertise and partnerships of the Institute of Classical Studies and nearby cultural institutions, this course is suitable for students, archaeologists, teachers and anyone with an interest. No previous technical experience is required.
+
+### Before the workshop:
+
+1. Bring your laptop, ideally with a mouse (which is better than trackpad for 3D editing)
+1. Bring a camera or other photographic device (phone, tablet), and a USB cable to download photos to your computer
+   1. (NB if you use an iPhone or iPad, make sure you know how to save photographs in JPG format)
+1. Download and install the free trial version of [Agisoft Metashape](https://www.agisoft.com/downloads/installer/)
+1. Download and install [Autodesk Meshmixer (windows)](https://www.meshmixer.com/download.html); [Meshmixer (mac)](https://meshmixer.en.softonic.com/mac)
+1. Make a free account on [Sketchfab.com](https://sketchfab.com/signup)
+1. Download Sketchup Make 2017 installer (links TBA) 
+
+### Programme
+
+#### Monday July 24
+
+* 11:00 Welcome and introductions
+   * 11:30 Coffee
+* 11:45 Ehrenberg collection; photography practice
+   * 12:30 Lunch (provided)
+* 14:00 Metashape and photogrammetry practice
+   * 15:30 coffee
+* 16:00–17:00 Meshmixer and postprocessing practice
+
+#### Tuesday July 25
+
+* 10:30 Sketchfab
+   * 11:30 Coffee
+* 11:45–12:30 Photogrammetry and Sketchfab practice
+   * 12:30 Lunch (provided)
+* 14:00 TBA
+
+<!--   * _No lunch provided, head to St Pancras_
+* 14:00-16:00 Field trip: outdoor photogrammetry in [St Pancras Old Church graveyard](https://goo.gl/maps/J2eXSWUmfzp7p2Ds8): meet there at 14:00-->
+
+#### Wednesday July 26
+
+* 10:30 3D Printing
+   * 11:30 Coffee
+* 11:45–12:30 Photogrammetry, postprocessing, and print processing
+   * 12:30 Lunch (provided)
+* 14:00 TBA
+
+<!--   * _No lunch provided; head to V&A_
+* 15:00 Visit to [Victoria and Albert Museum imaging](https://goo.gl/maps/U5aa193wiGZgRU3u5): meet outside V&A at 14:50.
+* 16:00 Visit to [Natural History Museum labs](https://goo.gl/maps/pJ28sY1Lo3TXbf636)-->
+
+#### Thursday July 27
+
+* 10:30	Sketchup Make Ekklesiasterion model exercise
+   * 11:30 Coffee
+* Sketchup exercise cont’d
+   * 12:30 Lunch (provided)
+* 14:00 TBA
+   * 15:30 Coffee
+
+#### Friday July 28
+
+* 10:30 Sketchup 3D modelling practice (consolidating week’s work)
+   * 11:30 Coffee
+* Practice cont’d
+   * 12:30 Lunch (provided)
+* 14:00 Discussion, what next, feedback, short presentations
+   * 15:30 Coffee
+* 16:00 Farewells
+
+
+### Video tutorials
+
+##### Overview
+
+* [3D approaches and methods](https://youtu.be/pSJ11xjSbw4) (10 min) ([slides](https://docs.google.com/presentation/d/1gNUGx7iHSRtskTeYZ1QafxnKditchvMUU6VkdhFMT2Q/present)) (Gabriel Bodard)
+
+##### Photogrammetry
+* [Types of 3D scanning and imaging](https://youtu.be/S19IxyCDOQ8) (10 min) ([slides](https://docs.google.com/presentation/d/1Ca1Yaqdgl-dN6zT8Gs6UWq7pzPMEdKp4Z5o4BJ11Cvg/present)) (Alicia Walsh)
+* [Non-3D imaging methods](https://youtu.be/TQDae_5B3Bk) (15 min) ([slides](https://docs.google.com/presentation/d/183skt9VjdHHTwSxw0phKts38z9s3Pkfos2r_S6bnziw/present)) (Gabriel Bodard & Alicia Walsh)
+* [Types of 3D object](https://youtu.be/_i_dxiDnWNU) (20 min) ([slides](https://docs.google.com/presentation/d/1c9bzs3khI2ORxMHuBxKeu8XdWfDLhmbGkH3SSH4tD9c/present)) (Gabriel Bodard)
+* [Theory of photogrammetry](https://youtu.be/FomQoU6wDwE) (12 min) ([slides](https://docs.google.com/presentation/d/1CrU3weHWAnBRJ3zHIKSCRR24jzjB4nPYPwKSlVmRaLE/present)) (Alicia Walsh)
+* [Photogrammetry software options](https://youtu.be/yWQ306iscD8) (14 min) ([slides](https://docs.google.com/presentation/d/1T6xsxp9-4Oxx7PRx2nGvxopQ6twEMx2c7uhu9cu4P-E/present)) (Gabriel Bodard)
+* [Photography for photogrammetry](https://youtu.be/E31SS_mB1X8) (3 min) (Alicia Walsh)
+* [Walkthrough of photogrammetry with Metashape](https://youtu.be/G-il2Neh928) (11 min) (Alicia Walsh)
+* [Overview of Metashape interface](https://youtu.be/onPOBaS5fCA) (5 min) (Alicia Walsh)
+* [Introduction to outdoor photogrammetry](https://youtu.be/itSrx8HOUgI) (10 min)  ([slides](https://docs.google.com/presentation/d/1fQBgX64GwZ035BwBxytvHRwMZu-H0Dww3uKr0nxzTM0/present)) (Alicia Walsh)
+* [Outdoor photogrammetry field demo](https://youtu.be/EKcnPNSStNA) (3 min) (Valeria Vitale & Gabriel Bodard)
+
+##### Postprocessing
+* [Editing your model in Meshmixer](https://youtu.be/GcllXGPU8_M) (11 min) (Alicia Walsh)
+* [Making Monsters in Meshmixer](https://youtu.be/IPwEnNXYE68?t=3596) (EXTERNAL: presentation by Valeria Vitale 2017; start at 0:59:56)
+(cf. Vitale 2018, below)
+* [Samantha Porter, Creating Artifact Models in Agisoft Photoscan: Aligning chunks](https://www.youtube.com/watch?v=pYE0KOa5oGk) (EXTERNAL: 20 min)
+* [Sven Dännert, How to Align Chunks in Metashape](https://youtu.be/PYEBND8eTZY) (EXTERNAL: 10 min)
+* [Alex Elvis Badillo, Marker based alignment in Agisoft Metashape](https://youtu.be/Xz27IA-BCcA) (EXTERNAL: 10 min)
+
+##### 3D printing
+* [Introduction to 3D printing](https://youtu.be/o9wL1jdRk-U) (18 min) ([slides](https://docs.google.com/presentation/d/1noZjNr4IpAL_iEIU7uIkVYgEaO0wuNhaF78rSvkRcRw/present)) (Gabriel Bodard)
+* [Timelapse video of 3D printing Nefertiti bust (from Youtube)](https://youtu.be/B1DOjAYvdJQ) (EXTERNAL)
+   * More cute timelapse 3D printing videos: [Dragon](https://youtu.be/BguwZ5DvNmo); [Morgantina](https://youtu.be/tbFhyf71eiY) and [chocolate vase](https://youtu.be/Tr2obbNdCCw) 
+* [Preparing model for printing in Craftware 1.14](https://youtu.be/YOJ_kwSW_5U) (21 min) (Gabriel Bodard)
+
+##### 3D Modelling with Sketchup Make 2017
+* [3D modelling and visualisation](https://youtu.be/v-TCMtqiGVc) (22 min) ([slides](https://docs.google.com/presentation/d/1S43VqmEGYvxA08IB57ZVN6xMoAWXC-i74_cUHHQ8ZRA/present)) (Gabriel Bodard & Alicia Walsh)
+* [Introduction to Sketchup and some simple actions](https://youtu.be/7qOW0JCEto8) (19 min) (Gabriel Bodard)
+* [Sketchup walkthrough of building](https://youtu.be/9nUNZGgL2Wk) (9 min) (Alicia Walsh)
+   * **[Full handout](https://github.com/SASDigitalHumanitiesTraining/3D/raw/main/Handouts/Sketchup-Tutorial-VVitale.pdf) (by Valeria Vitale)**
+   * [Longer tutorial at SunoikisisDC](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DCH-Session-4-3D-Modelling)
+   * [PDF with photographic and other documentation for the Ekklesiasterion](https://github.com/SunoikisisDC/SunoikisisDC-2016/blob/master/SunoikisisDC2016_SummerSemester_Slides/08_handout2_documentation.pdf)
+   * [Textures for the Ekklesiasterion exercise (zip format)](https://github.com/valeriavitale/Sunoikisis3D/blob/master/EkklesiasterionTextures%20COMPLETE.zip)
+* [Sketchup walkthrough of building roof](https://youtu.be/cObddY_UrXc) (4 min) (Alicia Walsh)
+* [Sketchup walkthrough of texturing](https://youtu.be/I_pR4FhkveM) (4 min) (Alicia Walsh)
+* [Sketchup walkthrough of importing objects](https://youtu.be/woiXq3H1cHc) (4 min) (Alicia Walsh)
+* [Full walkthrough of Ekklesiasterion model in Sketchup (for reference only)](https://youtu.be/l9BsjNGmxwI) (42 min) (Coré Ferrer-Alcantud)
+
+#### 3D modelling exercises:
+
+1. [Mycaenean Tomb beneath the Middle Stoa](https://www.ascsa.edu.gr/uploads/media/hesperia/147313.pdf); see especially Figure 1 and Plate 1a as the basis for your model.
+1. [Roman Villa Gardens](https://www.cambridge.org/core/books/gardens-of-the-roman-empire/archaeology-of-gardens-in-the-roman-villa/50B1C861F1D148B9DB39056C4AC44A5E/core-reader) pick any of the figures, depending on how ambitious you want to be! (3.2, 3.5, 3.11 may be at the more manageable end of the scale.)
+
+### Other resources
+
+#### Previous keynotes
+
+* [Valeria Vitale, Missing, incomplete, biased. Priceless. The key role of documentation in the representation of historical buildings, from drawings to 3D models](https://youtu.be/DoR4v9v0_ts) (2021)
+* [Chiara Piccoli, Visualizing and experiencing past cities in 3D: Methods, opportunities and challenges](https://youtu.be/rxREyuGYJkc) (2021)
+* [Andrea Wallace, Digitisation, Intellectual Property, and Restitution: Exploring (more) equitable approaches to <s>digital</s> cultural heritage management](https://youtu.be/0R7ZwnY-k9I) (2020)
+* [Matthew Nicholls, Virtual Rome - a digital model of the ancient city](https://youtu.be/b9M89RnZ6hs) (2020)
+
+#### Other presentations and resources
+* [Dan Pett’s photogrammetry drive folder](https://drive.google.com/drive/folders/1LgHMXdZYsyGWj-Q-Qm4LmuSnfrcSghNE) (includes a lot of images and a few other resources, for playing around with photogrammetry)
+* [3D printing and intellectual property session in SunoikisisDC](https://youtu.be/wJivJmiOuME)
+* [Youtube channel: Archaeological Documentation](https://www.youtube.com/channel/UCWuap4GftKqfCSnA6kQ6QwQ)
+* [Meshroom tutorial](https://www.youtube.com/watch?v=NqwMNa7kG1w&t=11s)
+* [Blender tutorial in SunoikisisDC](https://youtu.be/eO90Qjfff2Y)
+* [Pure3D - An Infrastructure for the Publication and Preservation of 3D Scholarship](https://pure3d.eu/)
+* [Rethinking 3D Visualisation: From illustration to research tool](https://youtu.be/w0f_a3Dk-wo) (Valeria Vitale 2016)
+* [Digital Tools for Classical Archaeology & Architecture: Combining Total Station Drawing & Photogrammetry in Fieldwork Documentation](https://youtu.be/QjJuYEKnCUo) (Jari Pakkanen 2019)
+* [The Application of Photogrammetric 3D Modeling to Roman Domestic Space](https://youtu.be/IlS_SY_lbUo) (Kelly McClinton 2019)
+* [Principles and visualisation standards from 4D Labs](https://4dresearchlab.nl/3d-visualization/principles-and-visualisation-standards/)
+* [Journal of Open Humanities Data](https://openhumanitiesdata.metajnl.com/)
+
+### Further reading
+
+* A. Bentkowska-Kafel & L. MacDonald, 2017. _Digital Techniques for Documenting and Preserving Cultural Heritage_. Arc Humanities Press.
+* Denard, Hugh (2012). “A New Introduction to the London Charter.” In A. Bentkowska-Kafel, D. Baker & H. Denard (eds.) _Paradata and Transparency in Virtual Heritage_, Digital Research in the Arts and Humanities Series (Ashgate). Pp. 57-71. Available: <http://www.londoncharter.org/introduction.html>
+* Historic England, _Photogrammetric Applications for Cultural Heritage Guidance for Good Practice_. Available: <https://historicengland.org.uk/images-books/publications/photogrammetric-applications-for-cultural-heritage/heag066-photogrammetric-applications-cultural-heritage/>
+* M. Lo Brutto, D. Ebolese, and G. Dardanelli. 2018. _3d Modelling of a Historical Building Using Close-Range Photogrammetry and Remotely Piloted Aircraft System (RPAS)_. Available: <http://dx.doi.org/10.5194/isprs-archives-XLII-2-599-2018>
+* Mendis D., Nordemann J., et al. 2020. _Intellectual Property Implications of the Development of Industrial 3D Printing. European Commission._ Available: <https://op.europa.eu/en/publication-detail/-/publication/e193a586-7f8c-11ea-aea8-01aa75ed71a1>
+* Mathilde Pavis & Andrea Wallace (2019). "Response to the 2018 Sarr-Savoy Report: Statement on Intellectual Property Rights and Open Access relevant to the digitization and restitution of African Cultural Heritage and associated materials." Available: https://zenodo.org/record/2620597
+* Chiara Piccoli. 2018. “3.2.2 Procedural Modelling” (pp. 55–50) & “3.4 The scientific value of 3D reconstructions” (pp. 67-87). _Visualizing Cityscapes of Classical Antiquity: From Early Modern Reconstruction Drawings to Digital 3D Models_. Oxford: Archaeopress. Open Access at <https://bit.ly/2mmSkg4>
+* Felwine Sarr & Bénédicte Savoy (2018). "The Restitution of African Cultural Heritage: Toward a New Relational Ethics." Available: https://restitutionreport2018.com/sarr_savoy_en.pdf
+* Hannah Scates Kettler (2021). “Linked Open Data for 3D Models and Environments.” In edd. Bond, Dilley, and Horne, _Linked Open Data for the Ancient Mediterranean: Structures, Practices, Prospects_. _ISAW Papers_ 20. Available: http://dlib.nyu.edu/awdl/isaw/isaw-papers/20-5/
+* Davide Tanasi. 2019. "Best Practices for 3D Digital Recording and Global Sharing of Catacombs from Late Roman Sicily." _Studies in Digital Heritage_ 3.1. Pp. 60.82. Available: <http://dx.doi.org/10.14434/sdh.v3i1.25290>
+* Valeria Vitale. 2016. “Transparent, Multivocal, Cross-disciplinary: The Use of Linked Open Data and a Community-developed RDF Ontology to Document and Enrich 3D Visualisation for Cultural Heritage.” In: Bodard/Romanello, _Digital Classics Outside the Echo-Chamber: Teaching, Knowledge Exchange & Public Engagement_. London: Ubiquity Press. Pp. 147–168. Available: <http://dx.doi.org/10.5334/bat.i>
+* Valeria Vitale. 2018. "The Monster in Your Pocket." In ed. Bridges/al-Ayad, _Making Monsters: An anthology of classical monsters_. Futurefire.net Publishing. Pp. 107–120. Available: <https://sas-space.sas.ac.uk/9287/>
