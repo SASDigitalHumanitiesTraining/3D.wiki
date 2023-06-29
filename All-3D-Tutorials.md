@@ -7,7 +7,7 @@
 * [Non-3D imaging methods](https://youtu.be/TQDae_5B3Bk) (15 min) ([slides](https://docs.google.com/presentation/d/183skt9VjdHHTwSxw0phKts38z9s3Pkfos2r_S6bnziw/present)) (Gabriel Bodard & Alicia Walsh)
 * [Types of 3D object](https://youtu.be/_i_dxiDnWNU) (20 min) ([slides](https://docs.google.com/presentation/d/1c9bzs3khI2ORxMHuBxKeu8XdWfDLhmbGkH3SSH4tD9c/present)) (Gabriel Bodard)
 * [3D modelling and visualisation](https://youtu.be/v-TCMtqiGVc) (22 min) ([slides](https://docs.google.com/presentation/d/1S43VqmEGYvxA08IB57ZVN6xMoAWXC-i74_cUHHQ8ZRA/present)) (Gabriel Bodard & Alicia Walsh)
-* [Best Practices in 3D: documentation, sustainability and access](https://youtu.be/CeK0EspL4gw) (20 min) (Alicia Walsh)
+* [Best Practices in 3D: documentation, sustainability and access](https://youtu.be/CeK0EspL4gw) (20 min) ([slides](https://docs.google.com/presentation/d/1YRxNa38MTmwegQv2ETEjDsTsT4NNyZ6P/present)) (Alicia Walsh)
 
 ### Photogrammetry
 * [Theory of photogrammetry](https://youtu.be/FomQoU6wDwE) (12 min) ([slides](https://docs.google.com/presentation/d/1CrU3weHWAnBRJ3zHIKSCRR24jzjB4nPYPwKSlVmRaLE/present)) (Alicia Walsh)
