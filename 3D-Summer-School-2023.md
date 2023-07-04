@@ -10,13 +10,13 @@ This in-person course will introduce participants to a range of 3D technologies,
 
 ### Before the workshop:
 
-1. Bring your laptop, ideally with a mouse (which is better than trackpad for 3D editing)
+1. Bring your laptop, ideally <u>with a mouse</u> (which is better than trackpad for 3D editing)
 1. Bring a camera or other photographic device (phone, tablet), and a USB cable to download photos to your computer
    1. (NB if you use an iPhone or iPad, make sure you know how to save photographs in JPG format)
 1. Download and install the free trial version of [Agisoft Metashape](https://www.agisoft.com/downloads/installer/)
 1. Download and install [Autodesk Meshmixer (windows)](https://www.meshmixer.com/download.html); [Meshmixer (mac)](https://meshmixer.en.softonic.com/mac)
 1. Make a free account on [Sketchfab.com](https://sketchfab.com/signup)
-1. Download Sketchup Make 2017 installer (links TBA) 
+1. Make a free account on [Sketchup for Web](https://www.sketchup.com/products/sketchup-for-web)
 
 ### Programme
 
