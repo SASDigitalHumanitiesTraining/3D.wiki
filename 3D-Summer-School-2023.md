@@ -22,56 +22,52 @@ This in-person course will introduce participants to a range of 3D technologies,
 
 #### Monday July 24
 
-* 11:00 Welcome and introductions
-   * 11:30 Coffee
-* 11:45 Ehrenberg collection; photography practice
-   * 12:30 Lunch (provided)
-* 14:00 Metashape and photogrammetry practice
-   * 15:30 coffee
-* 16:00–17:00 Meshmixer and postprocessing practice
+* 10:30 Coffee available
+* 11:00	Welcome and introduction to spaces
+* 12:00 Introduction to [Ehrenberg collection](https://sketchfab.com/icsehrenberg)
+    * 12:30 lunch
+* 14:00 Photogrammetry practice
+    * 15:00 coffee
+* 16:00 Paula Rauhala, presentation of Sámi Museum digitisation project and issues, with discussion
+    * 16:30 Session ends
 
 #### Tuesday July 25
 
-* 10:30 Sketchfab
-   * 11:30 Coffee
-* 11:45–12:30 Photogrammetry and Sketchfab practice
-   * 12:30 Lunch (provided)
-* 14:00 TBA
-
-<!--   * _No lunch provided, head to St Pancras_
-* 14:00-16:00 Field trip: outdoor photogrammetry in [St Pancras Old Church graveyard](https://goo.gl/maps/J2eXSWUmfzp7p2Ds8): meet there at 14:00-->
+* 10:00	Space open for practice
+* 11:00	Sketchfab Introduction with Tom Flynn (Cultural Heritage lead at Sketchfab.com)
+* 12:00	Practice and discussion
+    * 12:30 lunch
+* 14:00	Field trip: British Museum science lab tour
+* 15:30	Photogrammetry and Sketchfab practice
+    * 16:30	Session ends
 
 #### Wednesday July 26
 
-* 10:30 3D Printing
-   * 11:30 Coffee
-* 11:45–12:30 Photogrammetry, postprocessing, and print processing
-   * 12:30 Lunch (provided)
-* 14:00 TBA
-
-<!--   * _No lunch provided; head to V&A_
-* 15:00 Visit to [Victoria and Albert Museum imaging](https://goo.gl/maps/U5aa193wiGZgRU3u5): meet outside V&A at 14:50.
-* 16:00 Visit to [Natural History Museum labs](https://goo.gl/maps/pJ28sY1Lo3TXbf636)-->
+* 11:00	Field trip: Outdoor photogrammetry St Pancras Gardens (weather permitting) ([Directions](https://goo.gl/maps/h4Fm8SPLd84aESjbA))
+* 14:00	3D modelling with SketchUp
+* 15:30	Discussion of 3D documentation
+    * 16:30	break
+* 17:00	Keynote lecture: Paola Di Giuseppantonio Di Franco (University of Essex), Embracing Playfulness and Lightness: about the Socio-political role of Digital and 3D Printed Heritage Replicas [Details](https://ics.sas.ac.uk/events/embracing-playfulness-and-lightness-about-socio-political-role-digital-and-3d-printed)
+    * 18:00 Join us for a pint with the speaker!
 
 #### Thursday July 27
 
-* 10:30	Sketchup Make Ekklesiasterion model exercise
-   * 11:30 Coffee
-* Sketchup exercise cont’d
-   * 12:30 Lunch (provided)
-* 14:00 TBA
-   * 15:30 Coffee
+* 10:00	Space open for practice
+* 11:00	Discussion of 3D imaging and modelling ethical responsibilities
+    * 12:30	lunch
+* 14:00	3D modelling practice and discussion
+    * coffee
+    * 16:30	Session ends
 
 #### Friday July 28
 
-* 10:30 Sketchup 3D modelling practice (consolidating week’s work)
-   * 11:30 Coffee
-* Practice cont’d
-   * 12:30 Lunch (provided)
-* 14:00 Discussion, what next, feedback, short presentations
-   * 15:30 Coffee
-* 16:00 Farewells
-
+* 10:00	Space open for practice
+* 11:00	3D modelling practice and discussion, project reports
+    * 12:30	lunch
+* 14:30	Closing discussion
+    * 15:30	Coffee
+* 17:00	Digital Classicist seminar. Luca Brunke (University of Exeter), Research-based 3D reconstructions of built heritage environments [Details](https://youtu.be/ZVpYDp2uUbU)
+    * 18:30	Join us for a pint with the speaker!
 
 ### Video tutorials
 
