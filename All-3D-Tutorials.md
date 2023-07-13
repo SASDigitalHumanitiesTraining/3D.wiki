@@ -11,7 +11,8 @@
 
 ### Photogrammetry
 * [Theory of photogrammetry](https://youtu.be/FomQoU6wDwE) (12 min) ([slides](https://docs.google.com/presentation/d/1CrU3weHWAnBRJ3zHIKSCRR24jzjB4nPYPwKSlVmRaLE/present)) (Alicia Walsh)
-* [Photogrammetry software options](https://youtu.be/yWQ306iscD8) (14 min) ([slides](https://docs.google.com/presentation/d/1T6xsxp9-4Oxx7PRx2nGvxopQ6twEMx2c7uhu9cu4P-E/present)) (Gabriel Bodard)
+* [Photogrammetry software options](https://youtu.be/mCqVZ6BH6jc) (8 min) ([slides](https://docs.google.com/presentation/d/1CBBmRTN_WL_mGkBqTHA2NEvdnKX0Kh1u/present)) (Alicia Walsh)
+    * _old [Photogrammetry software options](https://youtu.be/yWQ306iscD8) (14 min) ([slides](https://docs.google.com/presentation/d/1T6xsxp9-4Oxx7PRx2nGvxopQ6twEMx2c7uhu9cu4P-E/present)) (Gabriel Bodard)_
 * [Photography for photogrammetry](https://youtu.be/E31SS_mB1X8) (3 min) (Alicia Walsh)
 * [Photogrammetry Metashape basic workflow](https://youtu.be/SU8Ki7MVXkA) (11 min) (Alicia Walsh)
     * _old [Walkthrough of photogrammetry with Metashape](https://youtu.be/G-il2Neh928) (11 min) (Alicia Walsh)_
