@@ -2,7 +2,7 @@
 
 Institute of Classical Studies, Senate House, University of London
 
-July 24–28, 2022. Room 349 and the Digital Humanities MakerSpace
+July 24–28, 2022. Room 349 and the Digital Humanities MakerSpace (265)
 
 **Tutors**: Alicia Walsh (Recollection Heritage/University of Amsterdam) & Gabriel Bodard (University of London)
 
