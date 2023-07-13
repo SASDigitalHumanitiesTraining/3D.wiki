@@ -86,23 +86,20 @@ This in-person course will introduce participants to a range of 3D technologies,
 * [Photography for photogrammetry](https://youtu.be/E31SS_mB1X8) (3 min) (Alicia Walsh)
 * [Photogrammetry Metashape basic workflow](https://youtu.be/SU8Ki7MVXkA) (11 min) (Alicia Walsh)
 * [Metashape interface demo](https://youtu.be/lvcOQkCWQ0I) (10 min) (Alicia Walsh)
-* [Aligning and merging chunks](https://youtu.be/WjzQ25j7OHA) (12 min) (Alicia Walsh)
 * [Introduction to outdoor photogrammetry](https://youtu.be/itSrx8HOUgI) (10 min)  ([slides](https://docs.google.com/presentation/d/1fQBgX64GwZ035BwBxytvHRwMZu-H0Dww3uKr0nxzTM0/present)) (Alicia Walsh)
 * [Outdoor photogrammetry field demo](https://youtu.be/EKcnPNSStNA) (3 min) (Valeria Vitale & Gabriel Bodard)
 
 ##### Postprocessing (watch before Tuesday)
+* [Aligning and merging chunks](https://youtu.be/WjzQ25j7OHA) (12 min) (Alicia Walsh)
 * [Editing your model in Meshmixer](https://youtu.be/GcllXGPU8_M) (11 min) (Alicia Walsh)
 * [Making Monsters in Meshmixer](https://youtu.be/IPwEnNXYE68?t=3596) (EXTERNAL: presentation by Valeria Vitale 2017; start at 0:59:56)
 (cf. Vitale 2018, below)
-* [Samantha Porter, Creating Artifact Models in Agisoft Photoscan: Aligning chunks](https://www.youtube.com/watch?v=pYE0KOa5oGk) (EXTERNAL: 20 min)
-* [Sven Dännert, How to Align Chunks in Metashape](https://youtu.be/PYEBND8eTZY) (EXTERNAL: 10 min)
-* [Alex Elvis Badillo, Marker based alignment in Agisoft Metashape](https://youtu.be/Xz27IA-BCcA) (EXTERNAL: 10 min)
 
 ##### 3D printing (watch before Wednesday)
 * [Introduction to 3D printing](https://youtu.be/o9wL1jdRk-U) (18 min) ([slides](https://docs.google.com/presentation/d/1noZjNr4IpAL_iEIU7uIkVYgEaO0wuNhaF78rSvkRcRw/present)) (Gabriel Bodard)
 * [Timelapse video of 3D printing Nefertiti bust (from Youtube)](https://youtu.be/B1DOjAYvdJQ) (EXTERNAL)
    * More cute timelapse 3D printing videos: [Dragon](https://youtu.be/BguwZ5DvNmo); [Morgantina](https://youtu.be/tbFhyf71eiY) and [chocolate vase](https://youtu.be/Tr2obbNdCCw) 
-* [Preparing model for printing in Craftware 1.14](https://youtu.be/YOJ_kwSW_5U) (21 min) (Gabriel Bodard)
+* _optional: [Preparing model for printing in Craftware 1.14](https://youtu.be/YOJ_kwSW_5U) (21 min) (Gabriel Bodard)_
 
 ##### 3D Modelling with Sketchup Web (Watch before Wednesday/Thursday)
 
