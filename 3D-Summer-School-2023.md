@@ -71,23 +71,26 @@ This in-person course will introduce participants to a range of 3D technologies,
 
 ### Video tutorials
 
-##### Overview
+##### Overviews (watch before the summer school)
 
 * [3D approaches and methods](https://youtu.be/pSJ11xjSbw4) (10 min) ([slides](https://docs.google.com/presentation/d/1gNUGx7iHSRtskTeYZ1QafxnKditchvMUU6VkdhFMT2Q/present)) (Gabriel Bodard)
-
-##### Photogrammetry
 * [Types of 3D scanning and imaging](https://youtu.be/S19IxyCDOQ8) (10 min) ([slides](https://docs.google.com/presentation/d/1Ca1Yaqdgl-dN6zT8Gs6UWq7pzPMEdKp4Z5o4BJ11Cvg/present)) (Alicia Walsh)
 * [Non-3D imaging methods](https://youtu.be/TQDae_5B3Bk) (15 min) ([slides](https://docs.google.com/presentation/d/183skt9VjdHHTwSxw0phKts38z9s3Pkfos2r_S6bnziw/present)) (Gabriel Bodard & Alicia Walsh)
 * [Types of 3D object](https://youtu.be/_i_dxiDnWNU) (20 min) ([slides](https://docs.google.com/presentation/d/1c9bzs3khI2ORxMHuBxKeu8XdWfDLhmbGkH3SSH4tD9c/present)) (Gabriel Bodard)
+* [3D modelling and visualisation](https://youtu.be/v-TCMtqiGVc) (22 min) ([slides](https://docs.google.com/presentation/d/1S43VqmEGYvxA08IB57ZVN6xMoAWXC-i74_cUHHQ8ZRA/present)) (Gabriel Bodard & Alicia Walsh)
+
+##### Photogrammetry (watch before Monday/Tuesday)
+
 * [Theory of photogrammetry](https://youtu.be/FomQoU6wDwE) (12 min) ([slides](https://docs.google.com/presentation/d/1CrU3weHWAnBRJ3zHIKSCRR24jzjB4nPYPwKSlVmRaLE/present)) (Alicia Walsh)
-* [Photogrammetry software options](https://youtu.be/yWQ306iscD8) (14 min) ([slides](https://docs.google.com/presentation/d/1T6xsxp9-4Oxx7PRx2nGvxopQ6twEMx2c7uhu9cu4P-E/present)) (Gabriel Bodard)
+* [Photogrammetry software options](https://youtu.be/mCqVZ6BH6jc) (8 min) ([slides](https://docs.google.com/presentation/d/1CBBmRTN_WL_mGkBqTHA2NEvdnKX0Kh1u/present)) (Alicia Walsh)
 * [Photography for photogrammetry](https://youtu.be/E31SS_mB1X8) (3 min) (Alicia Walsh)
-* [Walkthrough of photogrammetry with Metashape](https://youtu.be/G-il2Neh928) (11 min) (Alicia Walsh)
-* [Overview of Metashape interface](https://youtu.be/onPOBaS5fCA) (5 min) (Alicia Walsh)
+* [Photogrammetry Metashape basic workflow](https://youtu.be/SU8Ki7MVXkA) (11 min) (Alicia Walsh)
+* [Metashape interface demo](https://youtu.be/lvcOQkCWQ0I) (10 min) (Alicia Walsh)
+* [Aligning and merging chunks](https://youtu.be/WjzQ25j7OHA) (12 min) (Alicia Walsh)
 * [Introduction to outdoor photogrammetry](https://youtu.be/itSrx8HOUgI) (10 min)  ([slides](https://docs.google.com/presentation/d/1fQBgX64GwZ035BwBxytvHRwMZu-H0Dww3uKr0nxzTM0/present)) (Alicia Walsh)
 * [Outdoor photogrammetry field demo](https://youtu.be/EKcnPNSStNA) (3 min) (Valeria Vitale & Gabriel Bodard)
 
-##### Postprocessing
+##### Postprocessing (watch before Tuesday)
 * [Editing your model in Meshmixer](https://youtu.be/GcllXGPU8_M) (11 min) (Alicia Walsh)
 * [Making Monsters in Meshmixer](https://youtu.be/IPwEnNXYE68?t=3596) (EXTERNAL: presentation by Valeria Vitale 2017; start at 0:59:56)
 (cf. Vitale 2018, below)
@@ -95,14 +98,14 @@ This in-person course will introduce participants to a range of 3D technologies,
 * [Sven Dännert, How to Align Chunks in Metashape](https://youtu.be/PYEBND8eTZY) (EXTERNAL: 10 min)
 * [Alex Elvis Badillo, Marker based alignment in Agisoft Metashape](https://youtu.be/Xz27IA-BCcA) (EXTERNAL: 10 min)
 
-##### 3D printing
+##### 3D printing (watch before Wednesday)
 * [Introduction to 3D printing](https://youtu.be/o9wL1jdRk-U) (18 min) ([slides](https://docs.google.com/presentation/d/1noZjNr4IpAL_iEIU7uIkVYgEaO0wuNhaF78rSvkRcRw/present)) (Gabriel Bodard)
 * [Timelapse video of 3D printing Nefertiti bust (from Youtube)](https://youtu.be/B1DOjAYvdJQ) (EXTERNAL)
    * More cute timelapse 3D printing videos: [Dragon](https://youtu.be/BguwZ5DvNmo); [Morgantina](https://youtu.be/tbFhyf71eiY) and [chocolate vase](https://youtu.be/Tr2obbNdCCw) 
 * [Preparing model for printing in Craftware 1.14](https://youtu.be/YOJ_kwSW_5U) (21 min) (Gabriel Bodard)
 
-##### 3D Modelling with Sketchup Make 2017
-* [3D modelling and visualisation](https://youtu.be/v-TCMtqiGVc) (22 min) ([slides](https://docs.google.com/presentation/d/1S43VqmEGYvxA08IB57ZVN6xMoAWXC-i74_cUHHQ8ZRA/present)) (Gabriel Bodard & Alicia Walsh)
+##### 3D Modelling with Sketchup Web (Watch before Wednesday/Thursday)
+
 * [Introduction to Sketchup and some simple actions](https://youtu.be/7qOW0JCEto8) (19 min) (Gabriel Bodard)
 * [Sketchup walkthrough of building](https://youtu.be/9nUNZGgL2Wk) (9 min) (Alicia Walsh)
    * **[Full handout](https://github.com/SASDigitalHumanitiesTraining/3D/raw/main/Handouts/Sketchup-Tutorial-VVitale.pdf) (by Valeria Vitale)**
