@@ -34,7 +34,7 @@ This in-person course will introduce participants to a range of 3D technologies,
 #### Tuesday July 25
 
 * 10:00	Space open for practice
-* 11:00	Sketchfab Introduction with Tom Flynn (Cultural Heritage lead at Sketchfab.com)
+* 11:00	Sketchfab Introduction with Tom Flynn (Cultural Heritage lead at Sketchfab.com) ([slides](https://docs.google.com/presentation/d/e/2PACX-1vSrNcFqcY3OJJ8zDNIFr1PWM7kPBY-YmOtyfaUjIDuLBkiNtfckQPuRdjFG1juXXgSg97nQsvI-srRj/pub))
 * 12:00	Practice and discussion
     * 12:30 lunch
 * 14:00	Field trip: British Museum science lab tour
