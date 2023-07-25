@@ -44,7 +44,8 @@ This in-person course will introduce participants to a range of 3D technologies,
 #### Wednesday July 26
 
 * 11:00	Field trip: Outdoor photogrammetry St Pancras Gardens (weather permitting) ([Directions](https://goo.gl/maps/h4Fm8SPLd84aESjbA))
-* 14:00	3D modelling with SketchUp
+* 14:00 3D printing overview ([Ultimaker Cura](https://ultimaker.com/software/ultimaker-cura/)) ([BCN3D Stratos](https://www.bcn3d.com/bcn3d-stratos/)) ([CraftWare](https://craftbot.com/craftware))
+* 14:30	3D modelling with SketchUp
 * 15:30	Discussion of 3D documentation
     * 16:30	break
 * 17:00	Keynote lecture: Paola Di Giuseppantonio Di Franco (University of Essex), Embracing Playfulness and Lightness: about the Socio-political role of Digital and 3D Printed Heritage Replicas [Details](https://ics.sas.ac.uk/events/embracing-playfulness-and-lightness-about-socio-political-role-digital-and-3d-printed)
@@ -64,7 +65,7 @@ This in-person course will introduce participants to a range of 3D technologies,
 * 10:00	Space open for practice
 * 11:00	3D modelling practice and discussion, project reports
     * 12:30	lunch
-* 14:30	Closing discussion
+* 14:00	Closing discussion
     * 15:30	Coffee
 * 17:00	Digital Classicist seminar. Luca Brunke (University of Exeter), Research-based 3D reconstructions of built heritage environments [Details](https://youtu.be/ZVpYDp2uUbU)
     * 18:30	Join us for a pint with the speaker!
