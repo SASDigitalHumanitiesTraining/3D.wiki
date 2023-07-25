@@ -134,6 +134,7 @@ This in-person course will introduce participants to a range of 3D technologies,
 #### Other presentations and resources
 * [How to Make Your Scans Look Great on Sketchfab](https://sketchfab.com/blogs/community/how-to-make-your-scans-look-great-on-sketchfab) (by Thomas Flynn)
 * [Dan Pett’s photogrammetry drive folder](https://drive.google.com/drive/folders/1LgHMXdZYsyGWj-Q-Qm4LmuSnfrcSghNE) (includes a lot of images and a few other resources, for playing around with photogrammetry)
+* [Digital Lab Notebook](https://culturalheritageimaging.org/What_We_Offer/Downloads/DLN/) (from Cultural Heritage Imaging)
 * [3D printing and intellectual property session in SunoikisisDC](https://youtu.be/wJivJmiOuME)
 * [Youtube channel: Archaeological Documentation](https://www.youtube.com/channel/UCWuap4GftKqfCSnA6kQ6QwQ)
 * [Meshroom tutorial](https://www.youtube.com/watch?v=NqwMNa7kG1w&t=11s)
@@ -143,7 +144,7 @@ This in-person course will introduce participants to a range of 3D technologies,
 * [Digital Tools for Classical Archaeology & Architecture: Combining Total Station Drawing & Photogrammetry in Fieldwork Documentation](https://youtu.be/QjJuYEKnCUo) (Jari Pakkanen 2019)
 * [The Application of Photogrammetric 3D Modeling to Roman Domestic Space](https://youtu.be/IlS_SY_lbUo) (Kelly McClinton 2019)
 * [Principles and visualisation standards from 4D Labs](https://4dresearchlab.nl/3d-visualization/principles-and-visualisation-standards/)
-* [Journal of Open Humanities Data](https://openhumanitiesdata.metajnl.com/)
+
 
 ### Further reading
 
