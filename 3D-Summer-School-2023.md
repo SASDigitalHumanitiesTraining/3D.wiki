@@ -34,7 +34,7 @@ This in-person course will introduce participants to a range of 3D technologies,
 #### Tuesday July 25
 
 * 10:00	Space open for practice
-* 11:00	Sketchfab Introduction with Tom Flynn (Cultural Heritage lead at Sketchfab.com) ([slides](https://docs.google.com/presentation/d/e/2PACX-1vSrNcFqcY3OJJ8zDNIFr1PWM7kPBY-YmOtyfaUjIDuLBkiNtfckQPuRdjFG1juXXgSg97nQsvI-srRj/pub))
+* 11:00	Sketchfab Introduction with Thomas Flynn (Cultural Heritage lead at Sketchfab.com) ([slides](https://docs.google.com/presentation/d/e/2PACX-1vSrNcFqcY3OJJ8zDNIFr1PWM7kPBY-YmOtyfaUjIDuLBkiNtfckQPuRdjFG1juXXgSg97nQsvI-srRj/pub))
 * 12:00	Practice and discussion
     * 12:30 lunch
 * 14:00	Field trip: British Museum science lab tour
@@ -132,6 +132,7 @@ This in-person course will introduce participants to a range of 3D technologies,
 * [Matthew Nicholls, Virtual Rome - a digital model of the ancient city](https://youtu.be/b9M89RnZ6hs) (2020)
 
 #### Other presentations and resources
+* [How to Make Your Scans Look Great on Sketchfab](https://sketchfab.com/blogs/community/how-to-make-your-scans-look-great-on-sketchfab) (by Thomas Flynn)
 * [Dan Pett’s photogrammetry drive folder](https://drive.google.com/drive/folders/1LgHMXdZYsyGWj-Q-Qm4LmuSnfrcSghNE) (includes a lot of images and a few other resources, for playing around with photogrammetry)
 * [3D printing and intellectual property session in SunoikisisDC](https://youtu.be/wJivJmiOuME)
 * [Youtube channel: Archaeological Documentation](https://www.youtube.com/channel/UCWuap4GftKqfCSnA6kQ6QwQ)
