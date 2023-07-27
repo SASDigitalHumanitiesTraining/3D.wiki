@@ -55,6 +55,7 @@ This in-person course will introduce participants to a range of 3D technologies,
 
 * 10:00	Space open for practice
 * 11:00	Discussion of 3D imaging and modelling ethical responsibilities
+* 12:15 Archaeological site modelling and geophysics (Emlyn Dodd)
     * 12:30	lunch
 * 14:00	3D modelling practice and discussion
     * coffee
