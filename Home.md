@@ -22,7 +22,7 @@
 * Thu, Jan 21, 2021 : [3D imaging and scanning](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/CH1-3D-Imaging), including photogrammetry tutorial (Gabriel Bodard, Kelly McClinton, Alicia Walsh)
 * Thu, Mar 4, 2021 : [Publishing 3D models and intellectual property](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/CH7-Publishing-3D), including Sketchfab introduction (Tom Flynn, Dinusha Mendis)
 * Thu, Mar 18, 2021 : [3D modelling](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/CH9-3D-Modelling), including Blender tutorial (Vasiliki Lagari, Chiara Piccoli, Alicia Walsh)
-* *Thurs Oct 10, 2019: [3D Imaging and Photogrammetry](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DCH-Session-2-3D-Imaging) (Gabriel Bodard, Emma Payne, Valeria Vitale, Alicia Walsh)
+* Thurs Oct 10, 2019: [3D Imaging and Photogrammetry](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DCH-Session-2-3D-Imaging) (Gabriel Bodard, Emma Payne, Valeria Vitale, Alicia Walsh)
 * Thurs Oct 24, 2019: [3D Modelling for Cultural Heritage](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DCH-Session-4-3D-Modelling), including Sketchup Make tutorial (Chiara Piccoli, Martina Polig, Valeria Vitale)
 
 ### Other activities
