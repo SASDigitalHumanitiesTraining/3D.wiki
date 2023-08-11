@@ -2,6 +2,7 @@
 
 ### Summer Schools and Workshop programmes
 
+* [3D Imaging and Modelling for Classics and Cultural Heritage](https://github.com/SASDigitalHumanitiesTraining/3D/wiki/3D-Summer-School-2023), Institute of Classical Studies, July 24–28, 2023
 * [3D Imaging and Modelling for Classics and Cultural Heritage](3D-Summer-School-2022), Institute of Classical Studies, July 11–15, 2022
 * [Gentle introduction to 3D modelling for classicists](3D-modelling-2022), Institute of Classical Studies, May 10–12, 2022
 * [3D Imaging the Ehrenberg Collection](Ehrenberg-2021), Institute of Classical Studies/Hellenic and Roman Library, November 29, 2021
@@ -14,6 +15,7 @@
 
 ### Sunoikisis Digital Classics seminars
 
+* Thu, Mar 2, 2023: [3D Modelling and Reconstruction](https://github.com/SunoikisisDC/SunoikisisDC-2022-2023/wiki/Ch-7-3D-Modelling) (Gabriel Bodard, Orly Lewis)
 * Thu, Jan 27, 2022 : [3D imaging in museum research](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/wiki/3-3D-imaging), with photogrammetry tutorial (Gabriel Bodard, Daniel O'Flynn, Daniel Pett)
 * Thu, Feb 10, 2022 : [3D modelling and reconstruction](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/wiki/5-3D-modelling), with Sketchup exercise (Orly Lewis, Tosca Lynch, Gabriel Bodard)
 * Thu, Mar 10, 2022 : [Archaeology, VR and other gaming technologies](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/wiki/9-VR-and-archaeology) (Coré Ferrer-Alcantud, Andrew Reinhard)
@@ -25,9 +27,9 @@
 
 ### Other activities
 
-* [ICS 3D Lab](https://ics.sas.ac.uk/about-us/ics-digital/ics-3d-lab)
-* [SAS 3D Centre](https://www.sas.ac.uk/projects-and-initiatives/3d-centre)
-* [ICS Ehrenberg Collection digitisation (on Sketchfab)](https://sketchfab.com/harlehrenberg)
+* [ICS Digital 3D activities](https://ics.sas.ac.uk/ics-digital/3d-imaging-and-modelling)
+* [Senate House MakerSpace](https://www.sas.ac.uk/about-us-6/institutes-and-centres/digital-humanities-research-hub/makerspace)
+* [ICS Ehrenberg Collection digitisation (on Sketchfab)](https://sketchfab.com/icsehrenberg)
 
 ### Other resources and companies
 
