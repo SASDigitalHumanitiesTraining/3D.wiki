@@ -15,7 +15,7 @@ In advance of the workshop, (1) Make a free “Basic” account on the [Sketchfa
 1. [Craftware Legacy 1.23](https://craftbot.com/software#craftware-legacy) - free software (there is a more recent version for Windows, but so we’re all using the same version please stick to the older version 1.23 whether you’re using PC or Mac).
 
 ### Programme
-(All times UK/BST/UTC+1)
+All times UK (BST/UTC+1)
 
 ##### Monday July 5
 - 14:00 Live session: Introductions and overview
