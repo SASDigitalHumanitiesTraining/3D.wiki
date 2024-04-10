@@ -1,13 +1,19 @@
 ## 3D training activities at the School of Advanced Study, University of London
 
-### Summer Schools and Workshop programmes
+### Summer Schools
 
 * [3D Imaging and Modelling for Classics and Cultural Heritage](https://github.com/SASDigitalHumanitiesTraining/3D/wiki/3D-Summer-School-2023), Institute of Classical Studies, July 24–28, 2023
 * [3D Imaging and Modelling for Classics and Cultural Heritage](3D-Summer-School-2022), Institute of Classical Studies, July 11–15, 2022
-* [Gentle introduction to 3D modelling for classicists](3D-modelling-2022), Institute of Classical Studies, May 10–12, 2022
-* [3D Imaging the Ehrenberg Collection](Ehrenberg-2021), Institute of Classical Studies/Hellenic and Roman Library, November 29, 2021
 * [3D Imaging and Modelling for Classics and Cultural Heritage](3D-Summer-School-2021), July 5–9, 2021 (online)
 * 2020 3D Imaging and Modelling Summer School cancelled. Guest lectures: [Andrea Wallace](https://youtu.be/0R7ZwnY-k9I) & [Matthew Nicholls](https://youtu.be/b9M89RnZ6hs).
+
+### Short Courses
+
+* [3D modelling and printing for historical research (online)](3D-modelling-June-2024) (June 2024)
+* [3D modelling and printing for historical research (in person)](3D-modelling-April-2024) (April 2024)
+* [Gentle introduction to 3D modelling for classicists](3D-modelling-2022), Institute of Classical Studies, May 10–12, 2022
+* [3D Imaging the Ehrenberg Collection](Ehrenberg-2021), Institute of Classical Studies/Hellenic and Roman Library, November 29, 2021
+
 
 ### All 3D video tutorials
 
