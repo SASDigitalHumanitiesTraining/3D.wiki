@@ -26,7 +26,7 @@ Watch the following tutorial videos to introduce the topic of 3D modelling and S
 * [3D modelling and visualisation](https://youtu.be/v-TCMtqiGVc) (22 min) ([slides](https://docs.google.com/presentation/d/1S43VqmEGYvxA08IB57ZVN6xMoAWXC-i74_cUHHQ8ZRA/present)) (Gabriel Bodard & Alicia Walsh)
 * [Introduction to Sketchup and some simple actions](https://youtu.be/7qOW0JCEto8) (19 min) (Gabriel Bodard)
 * [Sketchup walkthrough of Ekklesiasterion (first steps)](https://youtu.be/9nUNZGgL2Wk) (9 min) (Alicia Walsh)
-* Intro to 3D printing and Tinkercad (Michael Donnay). Printing starting at [53:32](https://www.youtube.com/live/ivDhSfuEiws?si=_UsGVaJMlQhTSxch&t=3212); TinkerCad demo starting at [1:10:10](https://www.youtube.com/live/ivDhSfuEiws?si=pjH_htM8DHJ8tO0z).
+* Intro to 3D printing and Tinkercad (Michael Donnay). Printing starting at [53:32](https://www.youtube.com/live/ivDhSfuEiws?si=_UsGVaJMlQhTSxch&t=3212); TinkerCad demo starting at [1:10:10](https://www.youtube.com/live/ivDhSfuEiws?si=pjH_htM8DHJ8tO0z). (c. 20 minutes)
 
 Optional: Additional SketchUp Resources
 
