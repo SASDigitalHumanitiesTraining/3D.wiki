@@ -33,7 +33,7 @@ Optional: Additional SketchUp Resources
 * [Overview of the SketchUp interface for Mac](https://github.com/SAS-DHRH/makerspace-taster-sessions/blob/main/SketchUp%20Resources%20to%20Upload/SU%20INTERFACE%20MAC.pdf)
 * [Overview of the SketchUp interface for Windows](https://github.com/SAS-DHRH/makerspace-taster-sessions/blob/main/SketchUp%20Resources%20to%20Upload/SU%20INTERFACE%20PC.pdf)
 * [Tips & Tricks for working in SketchUp](https://github.com/SAS-DHRH/makerspace-taster-sessions/blob/main/SketchUp%20Resources%20to%20Upload/SKETCHUP%20FOUNDATION.pdf) (Max Coppoletta)
-* [Additional exercises (page 5 onwards)](https://github.com/SAS-DHRH/makerspace-taster-sessions/blob/main/SketchUp%20Resources%20to%20Upload/EXCERCISES.pdf) (Max Coppoletta)
+* [Additional exercises (page 5 onwards)](https://github.com/SAS-DHRH/makerspace-taster-sessions/blob/main/SketchUp%20Resources/EXCERCISES.pdf) (Max Coppoletta)
 
 The Sketchup exercise we will work through in the workshop (although feel free to make a start on this in your own time if you like), Valeria Vitale’s model of the Ekklesiasterion of the Temple of Isis in Pompeii, is based on the following materials:
 
