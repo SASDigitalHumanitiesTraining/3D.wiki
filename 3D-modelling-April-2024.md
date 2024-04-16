@@ -45,7 +45,7 @@ The Sketchup exercise we will work through in the workshop (although feel free t
 
 Advanced option
 
-* tba
+* Choose one of the buildings listed in the [Inventory of the Ancient Monuments in Essex](https://www.british-history.ac.uk/rchme/essex/vol3/pp20-74) and try to create a model using the resources available. 
 
 ### Programme
 
