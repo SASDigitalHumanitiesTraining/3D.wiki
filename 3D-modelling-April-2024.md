@@ -49,4 +49,9 @@ Advanced option
 
 ### Programme
 
-…
+14:00	Introductions and opening discussion
+14:30	Supervised exercise
+15:20   Short break
+15:30	3D Printing & TinkerCAD Intro
+16:00	Time to work on SketchUp or TinkerCAD exercises, own project or 3D printing (as interested)
+16:45   Wrap up and final discussion
