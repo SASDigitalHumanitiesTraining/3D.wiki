@@ -28,7 +28,7 @@ Watch the following tutorial videos to introduce the topic of 3D modelling and S
 * [Sketchup walkthrough of Ekklesiasterion (first steps)](https://youtu.be/9nUNZGgL2Wk) (9 min) (Alicia Walsh)
 * Intro to 3D printing and Tinkercad (Michael Donnay). Printing starting at [53:32](https://www.youtube.com/live/ivDhSfuEiws?si=_UsGVaJMlQhTSxch&t=3212); TinkerCad demo starting at [1:10:10](https://www.youtube.com/live/ivDhSfuEiws?si=pjH_htM8DHJ8tO0z). (c. 20 minutes)
 
-Optional: Additional SketchUp Resources
+Optional: SketchUp Resources
 
 * [Overview of the SketchUp interface for Mac](https://github.com/SAS-DHRH/makerspace-taster-sessions/blob/main/SketchUp%20Resources%20to%20Upload/SU%20INTERFACE%20MAC.pdf)
 * [Overview of the SketchUp interface for Windows](https://github.com/SAS-DHRH/makerspace-taster-sessions/blob/main/SketchUp%20Resources%20to%20Upload/SU%20INTERFACE%20PC.pdf)
