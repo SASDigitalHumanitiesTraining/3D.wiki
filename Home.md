@@ -21,6 +21,9 @@
 
 ### Sunoikisis Digital Classics seminars
 
+* Thurs, Feb 15, 2024  [Ethical Responsibilites and 3D Methods in Cultural Heritage](https://github.com/SunoikisisDC/SunoikisisDC-2023-2024/wiki/5.-Ethics) (Gabriel Bodard, Paula Granados García, Tala Rahal, Andrea Wallace)
+* Thurs, Mar 7, 2024   [3D Modelling: Archaeological reconstruction and 3D printing](https://github.com/SunoikisisDC/SunoikisisDC-2023-2024/wiki/8.-3D-Modelling) (Gabriel Bodard, Michael Donnay, Orly Lewis)
+* Thurs, Jan 18, 2024  [3D Imaging: From remote sensing to photogrammetry](https://github.com/SunoikisisDC/SunoikisisDC-2023-2024/wiki/2.-3D-Imaging) (Gabriel Bodard, Emlyn Dodd, Stephen Kay, Vera Moitinho de Almeida)
 * Thu, Mar 2, 2023: [3D Modelling and Reconstruction](https://github.com/SunoikisisDC/SunoikisisDC-2022-2023/wiki/Ch-7-3D-Modelling) (Gabriel Bodard, Orly Lewis)
 * Thu, Jan 27, 2022 : [3D imaging in museum research](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/wiki/3-3D-imaging), with photogrammetry tutorial (Gabriel Bodard, Daniel O'Flynn, Daniel Pett)
 * Thu, Feb 10, 2022 : [3D modelling and reconstruction](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/wiki/5-3D-modelling), with Sketchup exercise (Orly Lewis, Tosca Lynch, Gabriel Bodard)
