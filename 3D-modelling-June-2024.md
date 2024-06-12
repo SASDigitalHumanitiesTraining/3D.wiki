@@ -29,8 +29,8 @@ Optional: Additional SketchUp Resources
 
 The Sketchup exercise we will work through in the workshop, Valeria Vitale’s model of the Ekklesiasterion of the Temple of Isis in Pompeii, is based on the following materials. **Please spend some time (at least an hour) to make a start on this before coming to the first Zoom session.**
 * [Full handout](https://github.com/SASDigitalHumanitiesTraining/3D/raw/main/Handouts/Sketchup-Tutorial-VVitale.pdf) (by Valeria Vitale)
-* [PDF with photographic and other documentation for the Ekklesiasterion](https://github.com/SunoikisisDC/SunoikisisDC-2016/blob/master/SunoikisisDC2016_SummerSemester_Slides/08_handout2_documentation.pdf)
-* [Textures for the Ekklesiasterion exercise (zip format)](https://github.com/valeriavitale/Sunoikisis3D/blob/master/EkklesiasterionTextures%20COMPLETE.zip)
+* [PDF with photographic and other documentation for the Ekklesiasterion](https://github.com/SunoikisisDC/SunoikisisDC-2016/raw/master/SunoikisisDC2016_SummerSemester_Slides/08_handout2_documentation.pdf)
+* [Textures for the Ekklesiasterion exercise (zip format)](https://github.com/valeriavitale/Sunoikisis3D/raw/master/EkklesiasterionTextures%20COMPLETE.zip)
 * [Longer tutorial at SunoikisisDC](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DCH-Session-4-3D-Modelling) (20 min, start at[ 51:29](https://youtu.be/eEmTyIj38mo?t=3089)) (Valeria Vitale)
 * [Full walkthrough of Ekklesiasterion model in Sketchup](https://youtu.be/l9BsjNGmxwI) (42 min) (Coré Ferrer-Alcantud)
 
