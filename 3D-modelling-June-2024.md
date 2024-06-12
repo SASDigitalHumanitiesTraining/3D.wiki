@@ -22,10 +22,10 @@ Watch the following tutorial videos to introduce the topic of 3D modelling, Sket
 * [Sketchup walkthrough of Ekklesiasterion (first steps)](https://youtu.be/9nUNZGgL2Wk) (9 min) (Alicia Walsh)
 
 Optional: Additional SketchUp Resources
-* [Overview of the SketchUp interface for Mac](https://github.com/SAS-DHRH/makerspace-taster-sessions/blob/main/SketchUp%20Resources%20to%20Upload/SU%20INTERFACE%20MAC.pdf)
-* [Overview of the SketchUp interface for Windows](https://github.com/SAS-DHRH/makerspace-taster-sessions/blob/main/SketchUp%20Resources%20to%20Upload/SU%20INTERFACE%20PC.pdf)
-* [Tips & Tricks for working in SketchUp](https://github.com/SAS-DHRH/makerspace-taster-sessions/blob/main/SketchUp%20Resources%20to%20Upload/SKETCHUP%20FOUNDATION.pdf) (Max Coppoletta)
-* [Additional exercises (page 5 onwards)](https://github.com/SAS-DHRH/makerspace-taster-sessions/blob/main/SketchUp%20Resources/EXCERCISES.pdf) (Max Coppoletta)
+* [Overview of the SketchUp interface for Mac](https://github.com/SAS-DHRH/makerspace-taster-sessions/raw/main/SketchUp%20Resources%20to%20Upload/SU%20INTERFACE%20MAC.pdf)
+* [Overview of the SketchUp interface for Windows](https://github.com/SAS-DHRH/makerspace-taster-sessions/raw/main/SketchUp%20Resources%20to%20Upload/SU%20INTERFACE%20PC.pdf)
+* [Tips & Tricks for working in SketchUp](https://github.com/SAS-DHRH/makerspace-taster-sessions/raw/main/SketchUp%20Resources%20to%20Upload/SKETCHUP%20FOUNDATION.pdf) (Max Coppoletta)
+* [Additional exercises (page 5 onwards)](https://github.com/SAS-DHRH/makerspace-taster-sessions/raw/main/SketchUp%20Resources/EXCERCISES.pdf) (Max Coppoletta)
 
 The Sketchup exercise we will work through in the workshop, Valeria Vitale’s model of the Ekklesiasterion of the Temple of Isis in Pompeii, is based on the following materials. **Please spend some time (at least an hour) to make a start on this before coming to the first Zoom session.**
 * [Full handout](https://github.com/SASDigitalHumanitiesTraining/3D/raw/main/Handouts/Sketchup-Tutorial-VVitale.pdf) (by Valeria Vitale)
