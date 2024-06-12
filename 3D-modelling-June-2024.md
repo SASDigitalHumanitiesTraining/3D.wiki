@@ -35,8 +35,10 @@ The Sketchup exercise we will work through in the workshop, Valeria Vitale’s m
 * [Full walkthrough of Ekklesiasterion model in Sketchup](https://youtu.be/l9BsjNGmxwI) (42 min) (Coré Ferrer-Alcantud)
 
 If you would like to try a more advanced exercise without detailed walk-through you could start with:
-* [Inventory of the Historical Monuments in Essex|Colchester](https://www.british-history.ac.uk/rchme/essex/vol3/pp20-74) (from British History Online)
-* A Google image search for [Ancient Building Plan](https://www.google.com/search?q=ancient+building+plan&udm=2)
+* Choose one of the buildings listed in the [Inventory of the Ancient Monuments in Essex | Colchester](https://www.british-history.ac.uk/rchme/essex/vol3/pp20-74) (from British History Online) and try to create a model using the resources available.
+* [Mycaenean Tomb beneath the Middle Stoa](https://www.ascsa.edu.gr/uploads/media/hesperia/147313.pdf); see especially Figure 1 and Plate 1a as the basis for your model.
+* Try one of the buildings listed in [Vitruvius - The 10 Books on Architecture](https://www.gutenberg.org/files/20239/20239-h/20239-h.htm) (e.g. [Temples](https://www.gutenberg.org/files/20239/20239-h/20239-h.htm#Page_77); [Villas](https://www.gutenberg.org/files/20239/20239-h/20239-h.htm#Page_176); “[the Greek House](https://www.gutenberg.org/files/20239/20239-h/20239-h.htm#Page_186)”; [ambitious!] [Roman Theatre](https://www.gutenberg.org/files/20239/20239-h/20239-h.htm#Page_147))
+* A Google image search for (e.g.) [Ancient Building Plan](https://www.google.com/search?q=ancient+building+plan&udm=2)
 
 ### Programme
 
