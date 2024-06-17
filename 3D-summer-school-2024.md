@@ -94,7 +94,7 @@ This in-person course will introduce participants to a range of 3D technologies,
 * [MeshLab. Intro to 3D analysis of 3D models](https://doi.org/10.5281/zenodo.11508739) (slides) (Vera Moitinho de Almeida)
 * [Editing your model in Meshmixer](https://youtu.be/GcllXGPU8_M) (11 min) (Alicia Walsh)
 * [Making Monsters in Meshmixer](https://youtu.be/IPwEnNXYE68?t=3596) (EXTERNAL: presentation by Valeria Vitale 2017; start at 0:59:56)
-  * (cf. Vitale 2018, below)
+  * (cf. Vitale 2018, [below](https://github.com/SASDigitalHumanitiesTraining/3D/wiki/3D-summer-school-2024#further-reading))
 
 #### 3D printing (watch before Wednesday)
 * [Introduction to 3D printing](https://youtu.be/o9wL1jdRk-U) (18 min) ([slides](https://docs.google.com/presentation/d/1noZjNr4IpAL_iEIU7uIkVYgEaO0wuNhaF78rSvkRcRw/present)) (Gabriel Bodard)
