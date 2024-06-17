@@ -4,7 +4,7 @@ Institute of Classical Studies, Senate House, University of London
 
 July 1–5, 2024. Senate House MakerSpace
 
-Tutors: Vera Moitinho de Almeida (CODA, University of Porto) & Gabriel Bodard (University of London)
+**Tutors**: Vera Moitinho de Almeida (CODA, University of Porto) & Gabriel Bodard (University of London)
 
 This in-person course will introduce participants to a range of 3D technologies, from photogrammetry to 3D design software, for the imaging, modelling and analysis of ancient artefacts and buildings. We offer a mix of practical and theoretical sessions, including advice on imaging both portable objects and outdoor monuments. Drawing on expertise and partnerships of the Institute of Classical Studies and nearby cultural institutions, this course is suitable for students, archaeologists, teachers and anyone with an interest. No previous technical experience is required.
 
