@@ -102,9 +102,12 @@ This in-person course will introduce participants to a range of 3D technologies,
   * More cute timelapse 3D printing videos:[ Dragon](https://youtu.be/BguwZ5DvNmo);[ Morgantina](https://youtu.be/tbFhyf71eiY) and [chocolate vase](https://youtu.be/Tr2obbNdCCw)
 
 #### 3D Modelling with Sketchup Web (Watch before Wednesday/Thursday)
+
+_NB the tutorials and materials below were designed for the free SketchUp Make 2017, which has recently been discontinued. They should work fine, with only occasional, minor adaptation with SketchUp Web._
+
 * [Introduction to Sketchup and some simple actions](https://youtu.be/7qOW0JCEto8) (19 min) (Gabriel Bodard)
 * [Sketchup walkthrough of building](https://youtu.be/9nUNZGgL2Wk) (9 min) (Alicia Walsh)
-  * **[Full handout](https://github.com/SASDigitalHumanitiesTraining/3D/raw/main/Handouts/Sketchup-Tutorial-VVitale.pdf) (by Valeria Vitale)** (to be added)
+  * **[Full handout](https://github.com/SASDigitalHumanitiesTraining/3D/raw/main/Handouts/Sketchup-Tutorial-VVitale.pdf) (by Valeria Vitale)**
   * [PDF with photographic and other documentation for the Ekklesiasterion](https://github.com/SunoikisisDC/SunoikisisDC-2016/raw/master/SunoikisisDC2016_SummerSemester_Slides/08_handout2_documentation.pdf)
   * [Textures for the Ekklesiasterion exercise (zip format)](https://github.com/valeriavitale/Sunoikisis3D/raw/master/EkklesiasterionTextures%20COMPLETE.zip)
 * [Sketchup walkthrough of building roof](https://youtu.be/cObddY_UrXc) (4 min) (Alicia Walsh)
