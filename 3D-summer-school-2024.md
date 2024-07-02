@@ -36,16 +36,17 @@ This in-person course will introduce participants to a range of 3D technologies,
 * 10:00	Space open for practice
 * 11:00	Sketchfab Introduction
 * 11:30	Photogrammetry practice 
-  * 12:30 lunch break
+  * 12:30 break for lunch
 * 14:00	MeshLab demo and exercise
 * 15:00	Photogrammetry, Sketchfab or Meshlab practice
   * 16:30	Session ends
 
 #### Wednesday July 3
 * 11:00	Field trip: Outdoor photogrammetry St Pancras Gardens (weather permitting) ([Directions](https://goo.gl/maps/h4Fm8SPLd84aESjbA))
-  * 12:30 lunch break
+  * 12:30 break for lunch
 * 14:00	3D modelling with SketchUp
 * 15:30	Discussion of 3D documentation and metadata
+* 16:00 Archaeological site modelling and geophysics (Emlyn Dodd)
   * 16:30	Session ends
 
 #### Thursday July 4
@@ -54,8 +55,7 @@ This in-person course will introduce participants to a range of 3D technologies,
 * 11:30 Tinkercad exercise
 * 12:00	3D modelling practice
   * 12:30 lunch break
-* 14:00	Archaeological site modelling and geophysics (Emlyn Dodd)
-* 14:15	3D modelling practice 
+* 14:00	3D modelling practice 
 * 15:00	Discussion of 3D imaging and modelling ethical responsibilities
 * 15:30	3D modelling practice 
   * 16:30 Session ends
@@ -147,15 +147,17 @@ _NB the tutorials and materials below were designed for the free SketchUp Make 2
 * [Pure3D - An Infrastructure for the Publication and Preservation of 3D Scholarship](https://pure3d.eu/)
 * [ArchAIDE project](https://archaide-desktop.inera.it/home) aimed to create a new system for the automatic recognition of archaeological pottery from excavations around the world.
 * [Principles and visualisation standards from 4D Labs](https://4dresearchlab.nl/3d-visualization/principles-and-visualisation-standards/)
+* [Image Matcher](https://github.com/K-Meech/image-matcher) - Blender add-on by Kimberly Meecham
 
 ### Further reading
 * Julie Anderson & Daniel Antoine. 2019. “Scanning Sobek - Mummy of the Crocodile God.” In Porcier, Ikram & Pasquali (ed.), Creatures of Earth, Water and Sky - Essays on Animals in Ancient Egypt And Nubia. Sidestone Press. Pp. 31–37. Available: https://www.researchgate.net/publication/338014932_Scanning_Sobek_-_Mummy_of_the_Crocodile_God
 * Anna Bentkowska-Kafel & Lindsay MacDonald. 2017. Digital Techniques for Documenting and Preserving Cultural Heritage. Arc Humanities Press.
 * Bodard G., Granados García P., Mathur D., Rahal T., Wallace A., et al. 2024. "Ethical Responsibilities and 3D Methods in Cultural Heritage." White paper. REQUEST FOR COMMENTS. Available: [https://github.com/SAS-DHRH/EthicalResponsibilities3D/raw/main/drafts/Ethical-Responsibilities-3D-Approaches-to-Cultural-Heritage-0.5-RFC.pdf](https://github.com/SAS-DHRH/EthicalResponsibilities3D/raw/main/drafts/Ethical-Responsibilities-3D-Approaches-to-Cultural-Heritage-0.5-RFC.pdf)
-* Hugh Denard. 2012. “A New Introduction to the London Charter.” In A. Bentkowska-Kafel, D. Baker & H. Denard (eds.) Paradata and Transparency in Virtual Heritage, Digital Research in the Arts and Humanities Series (Ashgate). Pp. 57-71. Available: [http://www.londoncharter.org/introduction.html](http://www.londoncharter.org/introduction.html)
+* Francien G. Bossema. 2023. "Inside out: Fusing 3D imaging modalities for the internal and external investigation of multi-material museum objects." _Digital Applications in Archaeology and Cultural Heritage_ 31 (December 2023). DOI: https://doi.org/10.1016/j.daach.2023.e00296
+* Hugh Denard. 2012. “A New Introduction to the London Charter.” In A. Bentkowska-Kafel, D. Baker & H. Denard (eds.) Paradata and Transparency in Virtual Heritage, Digital Research in the Arts and Humanities Series (Ashgate). Pp. 57-71. Available: http://www.londoncharter.org/introduction.html
 * Historic England. 2017. Photogrammetric Applications for Cultural Heritage Guidance for Good Practice. Available: [https://historicengland.org.uk/images-books/publications/photogrammetric-applications-for-cultural-heritage/heag066-photogrammetric-applications-cultural-heritage/](https://historicengland.org.uk/images-books/publications/photogrammetric-applications-for-cultural-heritage/heag066-photogrammetric-applications-cultural-heritage/)
 * Historic England. 2018. 3D Laser Scanning for Heritage: Advice and Guidance on the Use of Laser Scanning in Archaeology and Architecture. Available: [https://historicengland.org.uk/images-books/publications/3d-laser-scanning-heritage/](https://historicengland.org.uk/images-books/publications/3d-laser-scanning-heritage/)
-* M. Lo Brutto, D. Ebolese, and G. Dardanelli. 2018. 3d Modelling of a Historical Building Using Close-Range Photogrammetry and Remotely Piloted Aircraft System (RPAS). Available: [http://dx.doi.org/10.5194/isprs-archives-XLII-2-599-2018](http://dx.doi.org/10.5194/isprs-archives-XLII-2-599-2018)
+* M. Lo Brutto, D. Ebolese, and G. Dardanelli. 2018. 3d Modelling of a Historical Building Using Close-Range Photogrammetry and Remotely Piloted Aircraft System (RPAS). DOI: [http://dx.doi.org/10.5194/isprs-archives-XLII-2-599-2018](http://dx.doi.org/10.5194/isprs-archives-XLII-2-599-2018)
 * Dinusha Mendis, Nordemann J., et al. 2020. Intellectual Property Implications of the Development of Industrial 3D Printing. European Commission. Available: [https://op.europa.eu/en/publication-detail/-/publication/e193a586-7f8c-11ea-aea8-01aa75ed71a1](https://op.europa.eu/en/publication-detail/-/publication/e193a586-7f8c-11ea-aea8-01aa75ed71a1)
 * Vera Moitinho de Almeida. 2023. “Contributions of 3D digital methods and techniques to the study of ancient pottery”. In Myths, Gods, and Heroes. Greek vase collections in Portugal / Mitos, Deuses e Heróis. As coleções de vasos gregos em Portugal (vol.2). R. Morais, R. Centeno, D. Ferreira (eds.). Câmara Municipal de Santa Maria da Feira - Museu Convento dos Lóios; Reitoria da Universidade do Porto; Faculdade de Letras da Universidade do Porto; Imprensa da Universidade de Coimbra. Pp.269-291. https://drive.google.com/file/d/1pz0eiaRKZl77lcDFC7EjbAKgHPqZWUg7/view?usp=drive_link
 * Mathilde Pavis & Andrea Wallace. 2019. "Response to the 2018 Sarr-Savoy Report: Statement on Intellectual Property Rights and Open Access relevant to the digitization and restitution of African Cultural Heritage and associated materials." Available: [https://zenodo.org/record/2620597](https://zenodo.org/record/2620597)
