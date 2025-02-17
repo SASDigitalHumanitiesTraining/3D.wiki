@@ -20,7 +20,50 @@ This in-person course will introduce participants to a range of 3D technologies,
 
 ### Programme
 
-#### tba
+**Monday April 7**
+
+- 11:00 Welcome and introductions (incl assessment)  
+- 12:00 The Ehrenberg collection  
+  - *12:30 lunch break (not provided)*  
+- 14:00 Photogrammetry practice  
+  - *16:30 Private study*
+
+**Tuesday April 8**
+
+- 10:00 MakerSpace open for practice  
+- 11:00 Photogrammetry practice  
+  - *12:30 lunch break (not provided)*  
+- 14:00 3D archiving discussion and more practice (sketchfab future)  
+- 17:00 Keynote lecture: Dr Paula Granados García (Endangered Material Knowledge Programme, British Museum), *Experimental and Collaborative 3D Imaging for Material Culture Documentation: A case study from the Endangered Material Knowledge Programme*  
+  - *18:30 Join us for a drink with the speaker*
+
+**Wednesday April 9**
+
+- 10:00 MakerSpace open for practice  
+- 11:00 3D Visualisation practice  
+  - *12:30 lunch break (not provided)*  
+- 14:00 Discussion: documentation and paradata  
+- 15:00 British Museum Science Department visit  
+  - *16:30 Private study*
+
+**Thursday April 10**
+
+- 10:00 MakerSpace open for practice  
+- 11:00 Discussion: 3D and ethics  
+- 12:00 3D Visualisation practice  
+  - *12:30 lunch break (not provided)*  
+- 14:00 3D Visualisation practice  
+  - *16:30 Private study*
+
+**Friday April 11**
+
+- 10:00 MakerSpace open for practice  
+- 11:00 3D Visualisation and/or Photogrammetry practice  
+  - *12:30 lunch break (not provided)*  
+- 14:00 Presentations of project work  
+- 15:30 Closing discussion and feedback  
+- 16:00 Keynote lecture: Dr Despoina Sampatakou (School of Computing Science, University of Glasgow), *Creating & evaluating digital media for archaeological storytelling: immersion and interaction*  
+  - *17:30 Join us for a drink with the speaker*
 
 ### Video tutorials
 #### Overviews (watch before the summer school)
