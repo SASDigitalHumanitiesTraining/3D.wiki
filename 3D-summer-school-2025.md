@@ -9,7 +9,7 @@ This in-person course will introduce participants to a range of 3D technologies,
 
 ### Before the workshop:
 
-1. **Watch at least the first batch of [pre-recorded video tutorials](https://github.com/SASDigitalHumanitiesTraining/3D/wiki/3D-summer-school-2024#video-tutorials) prior to the start of the summer school**
+1. **Watch at least the first batch of [pre-recorded videos or slideshows](https://github.com/SASDigitalHumanitiesTraining/3D/wiki/3D-summer-school-2024#video-tutorials) prior to the start of the summer school**
 1. Bring your laptop, ideally with a mouse (which is better than trackpad for 3D editing)
 1. Bring a camera or other photographic device (phone, tablet), and a USB cable to download photos to your computer
    1. (NB if you use an iPhone or iPad, make sure you know how to save photographs in JPG format. See e.g. [WikiHow](https://www.wikihow.com/Convert-iPhone-Photos-to-JPG); [Lifewire](https://www.lifewire.com/convert-heic-to-jpg-on-iphone-5295695).)
