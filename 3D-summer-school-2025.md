@@ -34,7 +34,7 @@ This in-person course will introduce participants to a range of 3D technologies,
 - 11:00 Photogrammetry practice  
   - *12:30 lunch break (not provided)*  
 - 14:00 3D archiving discussion and more practice (sketchfab future)  
-- 17:00 Keynote lecture: Dr Paula Granados García (Endangered Material Knowledge Programme, British Museum), *Experimental and Collaborative 3D Imaging for Material Culture Documentation: A case study from the Endangered Material Knowledge Programme*  
+- 17:00 Keynote lecture: Dr Paula Granados García (Head, Endangered Material Knowledge Programme), *Experimental and Collaborative 3D Imaging for Material Culture Documentation: A case study from the Endangered Material Knowledge Programme*  
   - *18:30 Join us for a drink with the speaker*
 
 **Wednesday April 9**
