@@ -16,7 +16,6 @@ This in-person course will introduce participants to a range of 3D technologies,
 1. Download and install the free trial version of [Agisoft Metashape Pro](https://www.agisoft.com/downloads/installer/) (**NB** select the "Professional Edition")
 1. Make a free account on [Sketchfab.com](https://sketchfab.com/signup)
 1. Make a free account on [Sketchup for Web](https://www.sketchup.com/products/sketchup-for-web)
-<!-- 1. _Optional:_ Download and install [MeshLab (windows)](https://github.com/cnr-isti-vclab/meshlab/releases/download/MeshLab-2023.12/MeshLab2023.12-windows.exe) or [MeshLab (mac)](https://github.com/cnr-isti-vclab/meshlab/releases/download/MeshLab-2023.12/MeshLab2023.12-macos.dmg)-->
 1. _Optional:_ Make a free account on [Tinkercad](https://www.tinkercad.com/)
 
 ### Programme
