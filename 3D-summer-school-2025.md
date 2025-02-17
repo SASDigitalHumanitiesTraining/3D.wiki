@@ -119,6 +119,8 @@ _NB the tutorials and materials below were designed for the free SketchUp Make 2
 
 ### Other resources
 #### Previous keynotes
+* [Luca Brunke,  Research-based 3D reconstructions of built heritage environments](https://youtu.be/ZVpYDp2uUbU) (2023)
+* [ Loes Opgenhaffen, Innovating a tactile archaeological specialism with digital 3D technology](https://youtu.be/uE_Taq1GAPM) (2022)
 * [Valeria Vitale, Missing, incomplete, biased. Priceless. The key role of documentation in the representation of historical buildings, from drawings to 3D models](https://youtu.be/DoR4v9v0_ts) (2021)
 * [Chiara Piccoli, Visualizing and experiencing past cities in 3D: Methods, opportunities and challenges](https://youtu.be/rxREyuGYJkc) (2021)
 * [Andrea Wallace, Digitisation, Intellectual Property, and Restitution: Exploring (more) equitable approaches to digital cultural heritage management](https://youtu.be/0R7ZwnY-k9I) (2020)
