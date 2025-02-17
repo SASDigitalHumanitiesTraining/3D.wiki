@@ -2,7 +2,7 @@
 
 ### Summer Schools
 
-* **3D Imaging and Modelling for Cultural Heritage**, Institute of Classical Studies, London, April 7–11, 2025
+* [3D Imaging and Modelling for Cultural Heritage](3D-summer-school-2025), Institute of Classical Studies, London, April 7–11, 2025
 * [3D Imaging and Modelling for Cultural Heritage](3D-summer-school-2024), Institute of Classical Studies, July 1–5, 2024
 * [3D Imaging and Modelling for Classics and Cultural Heritage](3D-Summer-School-2023), Institute of Classical Studies, July 24–28, 2023
 * [3D Imaging and Modelling for Classics and Cultural Heritage](3D-Summer-School-2022), Institute of Classical Studies, July 11–15, 2022
