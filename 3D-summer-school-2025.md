@@ -95,6 +95,8 @@ This in-person course will introduce participants to a range of 3D technologies,
 
 #### 3D printing (watch before Wednesday)
 * [Introduction to 3D printing](https://youtu.be/o9wL1jdRk-U) (18 min) ([slides](https://docs.google.com/presentation/d/1noZjNr4IpAL_iEIU7uIkVYgEaO0wuNhaF78rSvkRcRw/present)) (Gabriel Bodard)
+* [Preparing a 3D model with TinkerCAD](https://www.youtube.com/watch?v=5qr3K25kPRI) (16 min) (Gabriel Bodard)
+* [Setting up 3D printer using Ultimaker Cura](https://www.youtube.com/watch?v=ytV0wcXxwCA) (12 min) (Gabriel Bodard) 
 * [Timelapse video of 3D printing Nefertiti bust (from Youtube)](https://youtu.be/B1DOjAYvdJQ) (EXTERNAL)
   * More cute timelapse 3D printing videos: [Dragon](https://youtu.be/BguwZ5DvNmo); [Morgantina](https://youtu.be/tbFhyf71eiY) and [chocolate vase](https://youtu.be/Tr2obbNdCCw)
 
