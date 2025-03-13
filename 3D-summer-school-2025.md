@@ -78,7 +78,7 @@ This in-person course will introduce participants to a range of 3D technologies,
 
 #### Photogrammetry (watch before Monday/Tuesday)
 * [Theory of photogrammetry](https://youtu.be/FomQoU6wDwE) (12 min) ([slides](https://docs.google.com/presentation/d/1CrU3weHWAnBRJ3zHIKSCRR24jzjB4nPYPwKSlVmRaLE/present)) (Alicia Walsh)
-* [Photogrammetry software options](https://youtu.be/mCqVZ6BH6jc) (8 min) ([slides](https://docs.google.com/presentation/d/1CBBmRTN_WL_mGkBqTHA2NEvdnKX0Kh1u/present)) (Alicia Walsh)
+* [Photogrammetry software options -slides] (https://docs.google.com/presentation/d/1ymYDL--QLL6WHWcMZVSFxV9t_X2os1NO/present)
 * [Photography for photogrammetry](https://youtu.be/E31SS_mB1X8) (3 min) (Alicia Walsh)
 * [Agisoft Metashape Pro interface demo](https://youtu.be/lvcOQkCWQ0I) (10 min) (Alicia Walsh)
 * [Photogrammetry Metashape Pro basic workflow](https://www.youtube.com/watch?v=Vy6qc64zN2g&t=244s) (19 min) (Alicia Walsh)
