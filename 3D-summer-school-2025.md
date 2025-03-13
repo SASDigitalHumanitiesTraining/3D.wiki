@@ -1,7 +1,7 @@
 ## 3D Imaging and Modelling for Cultural Heritage
 
 Institute of Classical Studies, Senate House, University of London
-April 7–11, 2024. Senate House MakerSpace
+April 7–11, 2025. Senate House MakerSpace
 
 **Tutors**: Alicia Walsh (Leiden University) & Gabriel Bodard (University of London)
 
@@ -13,7 +13,7 @@ This in-person course will introduce participants to a range of 3D technologies,
 1. Bring your laptop, ideally with a mouse (which is better than trackpad for 3D editing)
 1. Bring a camera or other photographic device (phone, tablet), and a USB cable to download photos to your computer
    1. (NB if you use an iPhone or iPad, make sure you know how to save photographs in JPG format. See e.g. [WikiHow](https://www.wikihow.com/Convert-iPhone-Photos-to-JPG); [Lifewire](https://www.lifewire.com/convert-heic-to-jpg-on-iphone-5295695).)
-1. Download and install the free trial version of [Agisoft Metashape Pro](https://www.agisoft.com/downloads/installer/) (**NB** select the "Professional Edition")
+1. Download and install the free trial version of [Agisoft Metashape Pro](https://www.agisoft.com/downloads/installer/) (**NB** select the "Professional Edition". This trial is for 30 days so please do not download too far in advance of the workshop.)
 1. Make a free account on [Sketchfab.com](https://sketchfab.com/signup)
 1. Make a free account on [Sketchup for Web](https://www.sketchup.com/products/sketchup-for-web)
 1. _Optional:_ Make a free account on [Tinkercad](https://www.tinkercad.com/)
@@ -151,8 +151,6 @@ _NB the tutorials and materials below were designed for the free SketchUp Make 2
 * [Image Matcher](https://github.com/K-Meech/image-matcher) - Blender add-on by Kimberly Meecham
 
 ### Further reading
-* Julie Anderson & Daniel Antoine. 2019. “Scanning Sobek - Mummy of the Crocodile God.” In Porcier, Ikram & Pasquali (ed.), Creatures of Earth, Water and Sky - Essays on Animals in Ancient Egypt And Nubia. Sidestone Press. Pp. 31–37. Available: https://www.researchgate.net/publication/338014932_Scanning_Sobek_-_Mummy_of_the_Crocodile_God
-* Anna Bentkowska-Kafel & Lindsay MacDonald. 2017. Digital Techniques for Documenting and Preserving Cultural Heritage. Arc Humanities Press.
 * Bodard G., Granados García P., Mathur D., Rahal T., Wallace A., et al. 2024. "Ethical Responsibilities and 3D Methods in Cultural Heritage." White paper. REQUEST FOR COMMENTS. Available: [https://github.com/SAS-DHRH/EthicalResponsibilities3D/raw/main/drafts/Ethical-Responsibilities-3D-Approaches-to-Cultural-Heritage-0.5-RFC.pdf](https://github.com/SAS-DHRH/EthicalResponsibilities3D/raw/main/drafts/Ethical-Responsibilities-3D-Approaches-to-Cultural-Heritage-0.5-RFC.pdf)
 * Francien G. Bossema. 2023. "Inside out: Fusing 3D imaging modalities for the internal and external investigation of multi-material museum objects." _Digital Applications in Archaeology and Cultural Heritage_ 31 (December 2023). DOI: https://doi.org/10.1016/j.daach.2023.e00296
 * Hugh Denard. 2012. “A New Introduction to the London Charter.” In A. Bentkowska-Kafel, D. Baker & H. Denard (eds.) Paradata and Transparency in Virtual Heritage, Digital Research in the Arts and Humanities Series (Ashgate). Pp. 57-71. Available: http://www.londoncharter.org/introduction.html
