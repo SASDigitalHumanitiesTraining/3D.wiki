@@ -82,7 +82,7 @@ This in-person course will introduce participants to a range of 3D technologies,
 * [Photography for photogrammetry](https://youtu.be/E31SS_mB1X8) (3 min) (Alicia Walsh)
 * [Agisoft Metashape Pro interface demo](https://youtu.be/lvcOQkCWQ0I) (10 min) (Alicia Walsh)
 * [Photogrammetry Metashape Pro basic workflow](https://www.youtube.com/watch?v=Vy6qc64zN2g&t=244s) (19 min) (Alicia Walsh)
-* [Photogrammetry Metashape Pro basic workflow - previous edition 1.8](https://youtu.be/SU8Ki7MVXkA) (11 min) (Alicia Walsh)
+* [Photogrammetry Metashape Pro basic workflow - previous edition 1.8](https://youtu.be/SU8Ki7MVXkA) (optional) (11 min) (Alicia Walsh)
 * [Introduction to outdoor photogrammetry](https://youtu.be/itSrx8HOUgI) (10 min) ([slides](https://docs.google.com/presentation/d/1fQBgX64GwZ035BwBxytvHRwMZu-H0Dww3uKr0nxzTM0/present)) (Alicia Walsh)
 * [Outdoor photogrammetry field demo](https://youtu.be/EKcnPNSStNA) (3 min) (Valeria Vitale & Gabriel Bodard)
 
