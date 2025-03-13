@@ -132,6 +132,7 @@ _NB the tutorials and materials below were designed for the free SketchUp Make 2
 #### Other presentations
 * [How to Make Your Scans Look Great on Sketchfab](https://sketchfab.com/blogs/community/how-to-make-your-scans-look-great-on-sketchfab) (by Thomas Flynn)
 * [3D printing and intellectual property session in SunoikisisDC](https://youtu.be/wJivJmiOuME) (Tom Flynn, Dinusha Mendis, Alicia Walsh, 2021)
+* [Blender tutorials- Methods and Techniques for Historical 3D Reconstruction](https://www.youtube.com/playlist?list=PLXdwpVfTMr3daLrOxo6pGFYsqWXcq2iBy) (4D Research Lab, 2023)
 * [Blender tutorial in SunoikisisDC](https://youtu.be/eO90Qjfff2Y) (Vasiliki Lagari, Chiara Piccoli, Alicia Walsh, 2021)
 * [Rethinking 3D Visualisation: From illustration to research tool](https://youtu.be/w0f_a3Dk-wo) (Valeria Vitale 2016)
 * [Digital Tools for Classical Archaeology & Architecture: Combining Total Station Drawing & Photogrammetry in Fieldwork Documentation](https://youtu.be/QjJuYEKnCUo) (Jari Pakkanen 2019)
