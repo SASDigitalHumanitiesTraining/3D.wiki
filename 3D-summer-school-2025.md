@@ -13,7 +13,7 @@ This in-person course will introduce participants to a range of 3D technologies,
 1. Bring your laptop, ideally with a mouse (which is better than trackpad for 3D editing)
 1. Bring a camera or other photographic device (phone, tablet), and a USB cable to download photos to your computer
    1. (NB if you use an iPhone or iPad, make sure you know how to save photographs in JPG format. See e.g. [WikiHow](https://www.wikihow.com/Convert-iPhone-Photos-to-JPG); [Lifewire](https://www.lifewire.com/convert-heic-to-jpg-on-iphone-5295695).)
-1. Download and install [Agisoft Metashape Pro](https://www.agisoft.com/downloads/installer/) (**NB** select the "Professional Edition"). The first time you run the software, you will need to activate the free trial license. This trial is for 30 days so please do not activate the trial too far in advance of the workshop.
+1. Download and install [Agisoft Metashape Pro](https://www.agisoft.com/downloads/installer/) (**NB** select the "Professional Edition"). The first time you run the software, you should select [start a free 30-day trial](https://agisoft.freshdesk.com/support/solutions/articles/31000135259-how-to-try-full-metashape-functionality-before-buying). This trial is for 30 days so please do not activate the trial too far in advance of the workshop.
 1. Make a free account on [Sketchfab.com](https://sketchfab.com/signup)
 1. Make a free account on [Sketchup for Web](https://www.sketchup.com/products/sketchup-for-web)
 1. _Optional:_ Make a free account on [Tinkercad](https://www.tinkercad.com/)
