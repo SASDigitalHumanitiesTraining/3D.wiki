@@ -86,18 +86,20 @@ This in-person course will introduce participants to a range of 3D technologies,
 * [Introduction to outdoor photogrammetry](https://youtu.be/itSrx8HOUgI) (10 min) ([slides](https://docs.google.com/presentation/d/1fQBgX64GwZ035BwBxytvHRwMZu-H0Dww3uKr0nxzTM0/present)) (Alicia Walsh)
 * [Outdoor photogrammetry field demo](https://youtu.be/EKcnPNSStNA) (3 min) (Valeria Vitale & Gabriel Bodard)
 
+For practice with photogrammatric processing of existing photos taken by a museum expert, see [Dan Pett’s photogrammetry drive folder](https://drive.google.com/drive/folders/1LgHMXdZYsyGWj-Q-Qm4LmuSnfrcSghNE) (includes a lot of images and a few other resources, free to re-use)
+
 #### Postprocessing and Analysis (watch before Tuesday)
 * [Aligning and merging chunks](https://youtu.be/WjzQ25j7OHA) (12 min) (Alicia Walsh)
 * [MeshLab. Intro to 3D analysis of 3D models](https://doi.org/10.5281/zenodo.11508739) (slides) (Vera Moitinho de Almeida)
 * [Editing your model in Meshmixer](https://youtu.be/GcllXGPU8_M) (11 min) (Alicia Walsh)
-* [Making Monsters in Meshmixer](https://youtu.be/IPwEnNXYE68?t=3596) (EXTERNAL: presentation by Valeria Vitale 2017; start at 0:59:56)
+* [Optional] [Making Monsters in Meshmixer](https://youtu.be/IPwEnNXYE68?t=3596) (EXTERNAL: presentation by Valeria Vitale 2017; start at 0:59:56)
   * (cf. Vitale 2018, [below](https://github.com/SASDigitalHumanitiesTraining/3D/wiki/3D-summer-school-2024#further-reading))
 
 #### 3D printing (watch before Wednesday)
 * [Introduction to 3D printing](https://youtu.be/o9wL1jdRk-U) (18 min) ([slides](https://docs.google.com/presentation/d/1noZjNr4IpAL_iEIU7uIkVYgEaO0wuNhaF78rSvkRcRw/present)) (Gabriel Bodard)
 * [Preparing a 3D model with TinkerCAD](https://www.youtube.com/watch?v=5qr3K25kPRI) (16 min) (Gabriel Bodard)
 * [Setting up 3D printer using Ultimaker Cura](https://www.youtube.com/watch?v=ytV0wcXxwCA) (12 min) (Gabriel Bodard) 
-* [Timelapse video of 3D printing Nefertiti bust (from Youtube)](https://youtu.be/B1DOjAYvdJQ) (EXTERNAL)
+* [Optional] [Timelapse video of 3D printing Nefertiti bust (from Youtube)](https://youtu.be/B1DOjAYvdJQ) (EXTERNAL)
   * More cute timelapse 3D printing videos: [Dragon](https://youtu.be/BguwZ5DvNmo); [Morgantina](https://youtu.be/tbFhyf71eiY) and [chocolate vase](https://youtu.be/Tr2obbNdCCw)
 
 #### 3D Modelling with Sketchup Web (Watch before Wednesday/Thursday)
@@ -113,7 +115,7 @@ _NB the tutorials and materials below were designed for the free SketchUp Make 2
 * [Sketchup walkthrough of texturing](https://youtu.be/I_pR4FhkveM) (4 min) (Alicia Walsh)
 * [Sketchup walkthrough of importing objects](https://youtu.be/woiXq3H1cHc) (4 min) (Alicia Walsh)
 * [Longer tutorial at SunoikisisDC](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DCH-Session-4-3D-Modelling)
-* (for reference only) [Full walkthrough of Ekklesiasterion model in Sketchup (for reference only)](https://youtu.be/l9BsjNGmxwI) (42 min) (Coré Ferrer-Alcantud)
+* (Optional: for reference only) [Full walkthrough of Ekklesiasterion model in Sketchup (for reference only)](https://youtu.be/l9BsjNGmxwI) (42 min) (Coré Ferrer-Alcantud)
 
 #### Advanced 3D modelling exercises (optional)
 * Choose one of the buildings listed in the [Inventory of the Ancient Monuments in Essex](https://www.british-history.ac.uk/rchme/essex/vol3/pp20-74) and try to create a model using the resources available.
@@ -141,7 +143,6 @@ _NB the tutorials and materials below were designed for the free SketchUp Make 2
 * [3D Imaging: From remote sensing to photogrammetry](https://github.com/SunoikisisDC/SunoikisisDC-2023-2024/wiki/2.-3D-Imaging) (Emlyn Dodd, Stephen Kay, Vera Moitinho de Almeida, 2024)
 
 #### Tutorials and resources
-* [Dan Pett’s photogrammetry drive folder](https://drive.google.com/drive/folders/1LgHMXdZYsyGWj-Q-Qm4LmuSnfrcSghNE) (includes a lot of images and a few other resources, for playing around with photogrammetry)
 * [Digital Lab Notebook](https://culturalheritageimaging.org/What_We_Offer/Downloads/DLN/) (from Cultural Heritage Imaging)
 * [Youtube channel: Archaeological Documentation](https://www.youtube.com/channel/UCWuap4GftKqfCSnA6kQ6QwQ)
 * [Meshroom tutorial](https://www.youtube.com/watch?v=NqwMNa7kG1w&t=11s)
