@@ -109,8 +109,8 @@ _NB the tutorials and materials below were designed for the free SketchUp Make 2
 * [Introduction to Sketchup and some simple actions](https://youtu.be/7qOW0JCEto8) (19 min) (Gabriel Bodard)
 * [Sketchup walkthrough of building](https://youtu.be/9nUNZGgL2Wk) (9 min) (Alicia Walsh)
   * **[Full handout](https://github.com/SASDigitalHumanitiesTraining/3D/raw/main/Handouts/Ekklesiasterion-tutorial.pdf) (by Valeria Vitale)**
-  * [PDF with photographic and other documentation for the Ekklesiasterion](https://github.com/SunoikisisDC/SunoikisisDC-2016/raw/master/SunoikisisDC2016_SummerSemester_Slides/08_handout2_documentation.pdf)
-  * [Textures for the Ekklesiasterion exercise (zip format)](https://github.com/valeriavitale/Sunoikisis3D/raw/master/EkklesiasterionTextures%20COMPLETE.zip)
+  * [PDF with photographic and other documentation for the Ekklesiasterion](https://github.com/SASDigitalHumanitiesTraining/3D/raw/main/Handouts/Ekklesiasterion_handout2_documentation.pdf)
+  * [Textures for the Ekklesiasterion exercise (zip format)](https://github.com/SASDigitalHumanitiesTraining/3D/raw/refs/heads/main/Handouts/EkklesiasterionTextures%20COMPLETE.zip)
 * [Sketchup walkthrough of building roof](https://youtu.be/cObddY_UrXc) (4 min) (Alicia Walsh)
 * [Sketchup walkthrough of texturing](https://youtu.be/I_pR4FhkveM) (4 min) (Alicia Walsh)
 * [Sketchup walkthrough of importing objects](https://youtu.be/woiXq3H1cHc) (4 min) (Alicia Walsh)
