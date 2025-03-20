@@ -1,7 +1,7 @@
 ## 3D Imaging and Modelling for Cultural Heritage
 
 Institute of Classical Studies, Senate House, University of London
-April 7–11, 2025. Senate House MakerSpace
+April 7–11, 2025. Senate House MakerSpace (room 265)
 
 **Tutors**: Alicia Walsh (Leiden University) & Gabriel Bodard (University of London)
 
