@@ -23,7 +23,7 @@ This in-person course will introduce participants to a range of 3D technologies,
 **Monday April 7**
 
 - 11:00 Welcome and introductions  
-- 12:00 The Ehrenberg collection  
+- 12:00 The Ehrenberg collection ([catalogue](https://docs.google.com/spreadsheets/d/1KyZoGr_VlaiSBi_6aAAJJl9fXM-f7kYX_51E_PcaDGI/))
   - *12:30 lunch break (not provided)*  
 - 14:00 Photogrammetry practice  
   - *16:30 Private study*
