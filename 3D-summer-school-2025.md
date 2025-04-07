@@ -33,7 +33,7 @@ This in-person course will introduce participants to a range of 3D technologies,
 - 10:00 MakerSpace open for practice  
 - 11:00 Photogrammetry practice  
   - *12:30 lunch break (not provided)*  
-- 14:00 3D archiving discussion and more practice (sketchfab future)  
+- 14:00 3D archiving discussion and more practice
 - 17:00 Keynote lecture: Dr Paula Granados García (Head, Endangered Material Knowledge Programme), *Experimental and Collaborative 3D Imaging for Material Culture Documentation: A case study from the Endangered Material Knowledge Programme*  
   - *18:30 Join us for a drink with the speaker*
 
