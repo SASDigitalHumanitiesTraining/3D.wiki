@@ -23,7 +23,7 @@ This in-person course will introduce participants to a range of 3D technologies,
 **Monday April 7**
 
 - 11:00 Welcome and introductions  
-- 12:00 The Ehrenberg collection ([catalogue](https://docs.google.com/spreadsheets/d/1KyZoGr_VlaiSBi_6aAAJJl9fXM-f7kYX_51E_PcaDGI/))
+- 12:00 The Ehrenberg collection (**[catalogue](https://docs.google.com/spreadsheets/d/1KyZoGr_VlaiSBi_6aAAJJl9fXM-f7kYX_51E_PcaDGI/**))
   - *12:30 lunch break (not provided)*  
 - 14:00 Photogrammetry practice  
   - *16:30 Private study*
@@ -42,7 +42,7 @@ This in-person course will introduce participants to a range of 3D technologies,
 - 10:00 MakerSpace open for practice  
 - 11:00 3D Visualisation practice  
   - *12:30 lunch break (not provided)*  
-- 14:00 Discussion: documentation and paradata  
+- 14:00 Discussion: documentation and paradata (**[Ehrenberg Workflow documentation](https://docs.google.com/document/d/1vXP5j9qbT44Ob_gAWZyvmpcF0ZmUjlQaWivPGRhi6BQ/)**)
 - 15:00 British Museum Science Department visit  
   - *16:30 Private study*
 
@@ -143,7 +143,8 @@ _NB the tutorials and materials below were designed for the free SketchUp Make 2
 * [3D Imaging: From remote sensing to photogrammetry](https://github.com/SunoikisisDC/SunoikisisDC-2023-2024/wiki/2.-3D-Imaging) (Emlyn Dodd, Stephen Kay, Vera Moitinho de Almeida, 2024)
 
 #### Tutorials and resources
-* [Digital Lab Notebook](https://culturalheritageimaging.org/What_We_Offer/Downloads/DLN/) (from Cultural Heritage Imaging)
+* **[Digital Lab Notebook](https://culturalheritageimaging.org/Technologies/Digital_Lab_Notebook/) (from Cultural Heritage Imaging)**
+* **[NASA Astromaterials](https://science.nasa.gov/astromaterials/)**
 * [Youtube channel: Archaeological Documentation](https://www.youtube.com/channel/UCWuap4GftKqfCSnA6kQ6QwQ)
 * [Meshroom tutorial](https://www.youtube.com/watch?v=NqwMNa7kG1w&t=11s)
 * [MeshLab](https://www.meshlab.net/#description) (from Visual Computing Lab, ISTI-CNR)
