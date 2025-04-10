@@ -60,7 +60,10 @@ This in-person course will introduce participants to a range of 3D technologies,
 - 10:00 MakerSpace open for practice  
 - 11:00 3D Visualisation and/or Photogrammetry practice  
   - *12:30 lunch break (not provided)*  
-- 14:00 Presentations of project work  
+- 14:00 Presentations of project work
+    - [Assessment instructions](https://tinyurl.com/DigiClass-assessment)
+    - Sample report: [Ugarit iAligner](https://blog.stoa.org/archives/4182)
+    - Sample report: [Papyri.info](https://blog.stoa.org/archives/4163)
 - 15:30 Closing discussion and feedback  
 - 16:00 Keynote lecture: Dr Despoina Sampatakou (School of Computing Science, University of Glasgow), *Creating & evaluating digital media for archaeological storytelling: immersion and interaction*  
   - *17:30 Join us for a drink with the speaker*
