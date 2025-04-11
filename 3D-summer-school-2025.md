@@ -145,7 +145,8 @@ _NB the tutorials and materials below were designed for the free SketchUp Make 2
 * [Research-based 3D reconstructions of built heritage environments](https://www.youtube.com/watch?v=ZVpYDp2uUbU) (Luca Brunke, 2023)
 * [3D Imaging: From remote sensing to photogrammetry](https://github.com/SunoikisisDC/SunoikisisDC-2023-2024/wiki/2.-3D-Imaging) (Emlyn Dodd, Stephen Kay, Vera Moitinho de Almeida, 2024)
 
-#### Tutorials and resources
+#### Further tools and materials
+* **[[RTI Viewer]](https://culturalheritageimaging.org/What_We_Offer/Downloads/View/index.html)**
 * **[Digital Lab Notebook](https://culturalheritageimaging.org/Technologies/Digital_Lab_Notebook/) (from Cultural Heritage Imaging)**
 * **[NASA Astromaterials](https://science.nasa.gov/astromaterials/)**
 * [Youtube channel: Archaeological Documentation](https://www.youtube.com/channel/UCWuap4GftKqfCSnA6kQ6QwQ)
