@@ -155,7 +155,7 @@ _NB the tutorials and materials below were designed for the free SketchUp Make 2
 * [Pure3D - An Infrastructure for the Publication and Preservation of 3D Scholarship](https://pure3d.eu/)
 * [ArchAIDE project](https://archaide-desktop.inera.it/home) aimed to create a new system for the automatic recognition of archaeological pottery from excavations around the world.
 * [Principles and visualisation standards from 4D Labs](https://4dresearchlab.nl/3d-visualization/principles-and-visualisation-standards/)
-* [Image Matcher](https://github.com/K-Meech/image-matcher) - Blender add-on by Kimberly Meecham
+* [Image Matcher](https://github.com/K-Meech/image-matcher) - Blender add-on by Kimberly Meechan
 
 ### Further reading
 * Bodard G., Granados García P., Mathur D., Rahal T., Wallace A., et al. 2024. "Ethical Responsibilities and 3D Methods in Cultural Heritage." White paper. REQUEST FOR COMMENTS. Available: [https://github.com/SAS-DHRH/EthicalResponsibilities3D/raw/main/drafts/Ethical-Responsibilities-3D-Approaches-to-Cultural-Heritage-0.5-RFC.pdf](https://github.com/SAS-DHRH/EthicalResponsibilities3D/raw/main/drafts/Ethical-Responsibilities-3D-Approaches-to-Cultural-Heritage-0.5-RFC.pdf)
