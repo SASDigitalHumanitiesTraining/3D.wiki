@@ -32,6 +32,7 @@ This session will introduce the practice of photogrammetry, a 3D method suitable
    1. Sketchfab demo (cf. https://sketchfab.com/icsehrenberg)
 4. Questions and discussion
    1. Keep in touch! <gabriel.bodard@sas.ac.uk>
+   1. Visit or use the MakerSpace: <makerspace@sas.ac.uk>
 
 ### Questions
 
