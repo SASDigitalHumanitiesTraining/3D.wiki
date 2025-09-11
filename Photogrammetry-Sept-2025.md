@@ -29,3 +29,9 @@ This session will introduce the practice of photogrammetry, a 3D method suitable
    1. 3D printing demo
    1. Sketchfab demo
 4. Questions and discussion
+
+### Questions
+
+* Where do I go if I have more questions after this workshop is over?
+* Where can I find a 3D printer?
+* What are my options if I have an object that is not suitable for photogrammetric imaging, according to your advice?
