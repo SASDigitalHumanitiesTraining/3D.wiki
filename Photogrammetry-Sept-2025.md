@@ -25,7 +25,7 @@ This session will introduce the practice of photogrammetry, a 3D method suitable
    1. Photography demo
    1. Agisoft Metashape demo
    1. Group work
-2. 15-minute break (café in basement or van in west quad)
+2. 15-minute break (café in basement)
 3. Post-processing
    1. Aligning chunks demo
    1. 3D printing demo
