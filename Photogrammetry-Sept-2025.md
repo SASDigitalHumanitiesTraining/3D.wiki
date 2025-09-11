@@ -29,8 +29,9 @@ This session will introduce the practice of photogrammetry, a 3D method suitable
 3. Post-processing
    1. Aligning chunks demo
    1. 3D printing demo
-   1. Sketchfab demo
+   1. Sketchfab demo (cf. https://sketchfab.com/icsehrenberg)
 4. Questions and discussion
+   1. Keep in touch! <gabriel.bodard@sas.ac.uk>
 
 ### Questions
 
