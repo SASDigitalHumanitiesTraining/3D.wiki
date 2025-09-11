@@ -16,3 +16,16 @@ This session will introduce the practice of photogrammetry, a 3D method suitable
 * [Photogrammetry basic workflow in Metashape](https://www.youtube.com/watch?v=Vy6qc64zN2g&t=244s) (19 min) (Alicia Walsh)
 * [Aligning and merging chunks](https://youtu.be/WjzQ25j7OHA) (12 min) (Alicia Walsh)
 * [How to Make Your Scans Look Great on Sketchfab](https://sketchfab.com/blogs/community/how-to-make-your-scans-look-great-on-sketchfab) (by Thomas Flynn)
+
+### Programme
+
+1. Photogrammetry practice
+   1. Photography demo
+   1. Agisoft Metashape demo
+   1. Group work
+2. 15-minute break (café in basement or van in west quad)
+3. Post-processing
+   1. Aligning chunks demo
+   1. 3D printing demo
+   1. Sketchfab demo
+4. Questions and discussion
