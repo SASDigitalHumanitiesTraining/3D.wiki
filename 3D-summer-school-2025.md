@@ -3,6 +3,8 @@
 Institute of Classical Studies, Senate House, University of London
 April 7–11, 2025. Senate House MakerSpace (room 265)
 
+Booking: https://ics.sas.ac.uk/ics-digital/3d-summer-school
+
 **Tutors**: Alicia Walsh (Leiden University) & Gabriel Bodard (University of London)
 
 This in-person course will introduce participants to a range of 3D technologies, from photogrammetry to 3D design software, for the imaging, modelling and analysis of ancient artefacts and buildings. We offer a mix of practical and theoretical sessions, including advice on imaging both portable objects and outdoor monuments. Drawing on expertise and partnerships of the Institute of Classical Studies and nearby cultural institutions, this course is suitable for students, archaeologists, teachers and anyone with an interest. No previous technical experience is required.
