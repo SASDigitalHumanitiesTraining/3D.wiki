@@ -79,6 +79,7 @@ This in-person course will introduce participants to a range of 3D technologies,
 * [3D modelling and visualisation - slides](https://docs.google.com/presentation/d/1P-LWwd7kt5beYU7c9CnMcoRFXV5bEEb5/present) (Gabriel Bodard & Alicia Walsh)
 * [Best Practices in 3D: documentation, sustainability and access](https://youtu.be/CeK0EspL4gw) (20 min) ([slides](https://docs.google.com/presentation/d/1YRxNa38MTmwegQv2ETEjDsTsT4NNyZ6P/present)) (Alicia Walsh)
 * [Ethical considerations in 3D practice (Part I)](https://youtu.be/zA0XxmyKGOU) (27 min) ([slides](https://docs.google.com/presentation/d/1nUIvS5S9mR4MK02kgLceYA6b9Y_k5l8G/present)) (Alicia Walsh)
+* [Ethical considerations in 3D practice (Part II)](https://youtu.be/MZVZTDzKWxE?si=h3SjNNdqisy29LGP) (20 min) ([slides](https://docs.google.com/presentation/d/1vKdulLQoog6Ksf9R801A0mj_IjLmDB5h/present)) (Alicia Walsh)
 * [Optional] [Ethical Responsibilities and 3D Methods in Cultural Heritage](https://github.com/SunoikisisDC/SunoikisisDC-2023-2024/wiki/5.-Ethics) (90 min) (Gabriel Bodard, Paula Granados García, Tala Rahal, Andrea Wallace)
 
 #### Photogrammetry (watch before Monday/Tuesday)
