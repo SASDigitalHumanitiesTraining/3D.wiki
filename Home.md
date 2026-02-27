@@ -2,6 +2,7 @@
 
 ### Summer Schools
 
+* [3D Imaging and Modelling for Cultural Heritage](3D-summer-school-2026), Institute of Classical Studies, London, April 13–17, 2026 ([registration](https://ics.sas.ac.uk/news-events/events/3d-imaging-modelling-cultural-heritage-1))
 * [3D Imaging and Modelling for Cultural Heritage](3D-summer-school-2025), Institute of Classical Studies, London, April 7–11, 2025
 * [3D Imaging and Modelling for Cultural Heritage](3D-summer-school-2024), Institute of Classical Studies, July 1–5, 2024
 * [3D Imaging and Modelling for Classics and Cultural Heritage](3D-Summer-School-2023), Institute of Classical Studies, July 24–28, 2023
