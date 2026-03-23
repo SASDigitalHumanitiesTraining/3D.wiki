@@ -33,7 +33,6 @@ This in-person course will introduce participants to a range of 3D technologies,
 * [Best Practices in 3D: documentation, sustainability and access](https://youtu.be/CeK0EspL4gw) (20 min) ([slides](https://docs.google.com/presentation/d/1YRxNa38MTmwegQv2ETEjDsTsT4NNyZ6P/present)) (Alicia Walsh)
 * [Ethical considerations in 3D practice (Part I)](https://youtu.be/zA0XxmyKGOU) (27 min) ([slides](https://docs.google.com/presentation/d/1nUIvS5S9mR4MK02kgLceYA6b9Y_k5l8G/present)) (Alicia Walsh)
 * [Ethical considerations in 3D practice (Part II)](https://youtu.be/MZVZTDzKWxE) (20 min) ([slides](https://docs.google.com/presentation/d/1vKdulLQoog6Ksf9R801A0mj_IjLmDB5h/present)) (Alicia Walsh)
-* [Optional] [Ethical Responsibilities and 3D Methods in Cultural Heritage](https://github.com/SunoikisisDC/SunoikisisDC-2023-2024/wiki/5.-Ethics) (90 min) (Gabriel Bodard, Paula Granados García, Tala Rahal, Andrea Wallace)
 
 #### Photogrammetry (watch before Monday/Tuesday)
 * [Theory of photogrammetry](https://youtu.be/FomQoU6wDwE) (12 min) ([slides](https://docs.google.com/presentation/d/1CrU3weHWAnBRJ3zHIKSCRR24jzjB4nPYPwKSlVmRaLE/present)) (Alicia Walsh)
@@ -90,19 +89,20 @@ _NB Some of the tutorials and materials below were designed for the free SketchU
 
 #### Other presentations
 * [How to Make Your Scans Look Great on Sketchfab](https://sketchfab.com/blogs/community/how-to-make-your-scans-look-great-on-sketchfab) (by Thomas Flynn)
+* [3D Imaging: From remote sensing to photogrammetry](https://github.com/SunoikisisDC/SunoikisisDC-2023-2024/wiki/2.-3D-Imaging) (Emlyn Dodd, Stephen Kay, Vera Moitinho de Almeida, 2024)
+* [Ethical Responsibilities and 3D Methods in Cultural Heritage in SunoikisisDC](https://github.com/SunoikisisDC/SunoikisisDC-2023-2024/wiki/5.-Ethics) (90 min) (Gabriel Bodard, Paula Granados García, Tala Rahal, Andrea Wallace)
 * [3D printing and intellectual property session in SunoikisisDC](https://youtu.be/wJivJmiOuME) (Tom Flynn, Dinusha Mendis, Alicia Walsh, 2021)
 * [Blender tutorials- Methods and Techniques for Historical 3D Reconstruction](https://www.youtube.com/playlist?list=PLXdwpVfTMr3daLrOxo6pGFYsqWXcq2iBy) (4D Research Lab, 2023)
 * [Blender tutorial in SunoikisisDC](https://youtu.be/eO90Qjfff2Y) (Vasiliki Lagari, Chiara Piccoli, Alicia Walsh, 2021)
 * [Rethinking 3D Visualisation: From illustration to research tool](https://youtu.be/w0f_a3Dk-wo) (Valeria Vitale 2016)
 * [Digital Tools for Classical Archaeology & Architecture: Combining Total Station Drawing & Photogrammetry in Fieldwork Documentation](https://youtu.be/QjJuYEKnCUo) (Jari Pakkanen 2019)
 * [The Application of Photogrammetric 3D Modeling to Roman Domestic Space](https://youtu.be/IlS_SY_lbUo) (Kelly McClinton 2019)
-* [Research-based 3D reconstructions of built heritage environments](https://www.youtube.com/watch?v=ZVpYDp2uUbU) (Luca Brunke, 2023)
-* [3D Imaging: From remote sensing to photogrammetry](https://github.com/SunoikisisDC/SunoikisisDC-2023-2024/wiki/2.-3D-Imaging) (Emlyn Dodd, Stephen Kay, Vera Moitinho de Almeida, 2024)
 
 #### Further tools and materials
+* **[RelightLab]()**
 * **[[RTI Viewer]](https://culturalheritageimaging.org/What_We_Offer/Downloads/View/index.html)**
 * **[Digital Lab Notebook](https://culturalheritageimaging.org/Technologies/Digital_Lab_Notebook/) (from Cultural Heritage Imaging)**
-* **[NASA Astromaterials](https://science.nasa.gov/astromaterials/)**
+* [NASA Astromaterials](https://science.nasa.gov/astromaterials/)
 * [Youtube channel: Archaeological Documentation](https://www.youtube.com/channel/UCWuap4GftKqfCSnA6kQ6QwQ)
 * [Meshroom tutorial](https://www.youtube.com/watch?v=NqwMNa7kG1w&t=11s)
 * [MeshLab](https://www.meshlab.net/#description) (from Visual Computing Lab, ISTI-CNR)
@@ -117,10 +117,11 @@ _NB Some of the tutorials and materials below were designed for the free SketchU
 * Hugh Denard. 2012. “A New Introduction to the London Charter.” In A. Bentkowska-Kafel, D. Baker & H. Denard (eds.) Paradata and Transparency in Virtual Heritage, Digital Research in the Arts and Humanities Series (Ashgate). Pp. 57-71. Available: http://www.londoncharter.org/introduction.html
 * Historic England. 2017. Photogrammetric Applications for Cultural Heritage Guidance for Good Practice. Available: [https://historicengland.org.uk/images-books/publications/photogrammetric-applications-for-cultural-heritage/heag066-photogrammetric-applications-cultural-heritage/](https://historicengland.org.uk/images-books/publications/photogrammetric-applications-for-cultural-heritage/heag066-photogrammetric-applications-cultural-heritage/)
 * M. Lo Brutto, D. Ebolese, and G. Dardanelli. 2018. 3d Modelling of a Historical Building Using Close-Range Photogrammetry and Remotely Piloted Aircraft System (RPAS). DOI: [http://dx.doi.org/10.5194/isprs-archives-XLII-2-599-2018](http://dx.doi.org/10.5194/isprs-archives-XLII-2-599-2018)
-* Papadopolous, C. K. Gillikin Schoueri, and S. Schreibman. 2024. And Now What? Three-Dimensional Scholarship and 
-Infrastructures in the Post-Sketchfab Era. DOI: https://doi.org/10.3390/heritage8030099
+* Lucarelli, Rita. 2023. ‘From Virtual Reality to virtual restitution: How 3D-Egyptology can contribute to decolonizing the field and the question of digital copies vs the original’, in C. Palladino and G. Bodard (eds) _Can’t Touch This_. Ubiquity Press. DOI: https://doi.org/10.5334/bcv.i.
+* Papadopolous, C., K. Gillikin Schoueri, and S. Schreibman. 2024. "And Now What? Three-Dimensional Scholarship and 
+Infrastructures in the Post-Sketchfab Era." _Heritage_ 8.3. DOI: https://doi.org/10.3390/heritage8030099
 * Chiara Piccoli. 2018. _Visualizing Cityscapes of Classical Antiquity: From Early Modern Reconstruction Drawings to Digital 3D Models._ Oxford: Archaeopress. Available: https://www.archaeopress.com/Archaeopress/download/9781784918897
-* Hannah Scates Kettler. 2021. “Linked Open Data for 3D Models and Environments.” In edd. Bond, Dilley, and Horne, Linked Open Data for the Ancient Mediterranean: Structures, Practices, Prospects. ISAW Papers 20. Available: [http://dlib.nyu.edu/awdl/isaw/isaw-papers/20-5/](http://dlib.nyu.edu/awdl/isaw/isaw-papers/20-5/)
+* Hannah Scates Kettler. 2021. “Linked Open Data for 3D Models and Environments.” In edd. Bond, Dilley, and Horne, _Linked Open Data for the Ancient Mediterranean_. ISAW Papers 20. Available: http://dlib.nyu.edu/awdl/isaw/isaw-papers/20-5/.
 * Valeria Vitale. 2016. “Transparent, Multivocal, Cross-disciplinary: The Use of Linked Open Data and a Community-developed RDF Ontology to Document and Enrich 3D Visualisation for Cultural Heritage.” In: Bodard/Romanello, Digital Classics Outside the Echo-Chamber: Teaching, Knowledge Exchange & Public Engagement. London: Ubiquity Press. Pp. 147–168. Available: [http://dx.doi.org/10.5334/bat.i](http://dx.doi.org/10.5334/bat.i)
 * Valeria Vitale. 2023. “Ceci n’est pas un temple. Visual secondary sources between representation and documentation.” In: Palladino C. & Bodard G (eds.), Can’t Touch This. London: Ubiquity Press. Available: https://doi.org/10.5334/bcv.b
 * Walsh, Alicia and Tijm Lanjouw. 2024. "Two sides of the same coin: Digitizing the Allard Pierson’s Roman coin collection using cross-polarisation photogrammetry and RTI." _4DRL Report Series 7_. DOI: https://doi.org/10.21942/uva.25483624.v1
