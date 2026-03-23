@@ -53,7 +53,7 @@ This in-person course will introduce participants to a range of 3D technologies,
 * 11:45 Discussion: 3D and ethics
    * 12:30 _lunch break (not provided)_
 * 14:00 3D Reconstruction practice
-* 17:00 Keynote lecture: Dr Sara Perry (UCL), Exploring Human Values through Social Virtual Reality for Cultural Heritage.
+* 17:00 Keynote lecture: Dr Sara Perry (UCL), _Exploring Human Values through Social Virtual Reality for Cultural Heritage_.
    * 18:30 _Join us for a drink with the speaker_
 
 ### Friday 17th April
