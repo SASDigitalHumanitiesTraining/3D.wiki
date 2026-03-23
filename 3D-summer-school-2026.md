@@ -21,7 +21,7 @@ This in-person course will introduce participants to a range of 3D technologies,
 
 ### Programme
 
-### Monday 13th April
+#### Monday 13th April
 * 11:00 Welcome and introductions
 * 12:00 The Ehrenberg Collection (Amelia Andrews)
    * 12:30 _lunch break (not provided)_
@@ -29,7 +29,7 @@ This in-person course will introduce participants to a range of 3D technologies,
 * 16:00 Sketchfab demo
    * 16:30 _Private study_
 
-### Tuesday 14th April
+#### Tuesday 14th April
 * 10:00 MakerSpace open for practice
 * 11:30 Field trip: British Museum Science Department
    * 12:30 _lunch break (not provided)_
@@ -38,7 +38,7 @@ This in-person course will introduce participants to a range of 3D technologies,
 * 16:00 3D printing intro?
    * 16:30 _Private study_
 
-### Wednesday 15th April
+#### Wednesday 15th April
 * 10:00 MakerSpace open for practice (and 3D printing)
 * 11:00 3D Reconstruction practice
 * 12:00 VR demo (Juliette)
@@ -47,7 +47,7 @@ This in-person course will introduce participants to a range of 3D technologies,
 * 15:00 3D Reconstruction practice
    * 16:30 _Private study_
 
-### Thursday 16th April
+#### Thursday 16th April
 * 10:00 MakerSpace open for practice (and 3D printing)
 * 11:00 3D Reconstruction practice
 * 11:45 Discussion: 3D and ethics
@@ -56,7 +56,7 @@ This in-person course will introduce participants to a range of 3D technologies,
 * 17:00 Keynote lecture: Dr Sara Perry (UCL), _Exploring Human Values through Social Virtual Reality for Cultural Heritage_.
    * 18:30 _Join us for a drink with the speaker_
 
-### Friday 17th April
+#### Friday 17th April
 * 10:00 MakerSpace open for practice
 * 11:00 3D Reconstruction and/or Photogrammetry practice
    * 12:30 _lunch break (not provided)_
