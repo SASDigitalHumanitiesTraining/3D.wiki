@@ -140,8 +140,8 @@ _NB Some of the tutorials and materials below were designed for the free SketchU
 
 #### Further tools and materials
 * **[RelightLab](http://vcg.isti.cnr.it/software_apps/relightlab/)**
-* **[[RTI Viewer]](https://culturalheritageimaging.org/What_We_Offer/Downloads/View/index.html)**
-* **[Digital Lab Notebook](https://culturalheritageimaging.org/Technologies/Digital_Lab_Notebook/) (from Cultural Heritage Imaging)**
+* **[RTI Viewer](https://culturalheritageimaging.org/What_We_Offer/Downloads/View/index.html)**
+* [Digital Lab Notebook](https://culturalheritageimaging.org/Technologies/Digital_Lab_Notebook/) (from Cultural Heritage Imaging)
 * [NASA Astromaterials](https://science.nasa.gov/astromaterials/)
 * [Youtube channel: Archaeological Documentation](https://www.youtube.com/channel/UCWuap4GftKqfCSnA6kQ6QwQ)
 * [Meshroom tutorial](https://www.youtube.com/watch?v=NqwMNa7kG1w&t=11s)
