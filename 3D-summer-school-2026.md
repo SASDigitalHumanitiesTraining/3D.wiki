@@ -64,6 +64,14 @@ This in-person course will introduce participants to a range of 3D technologies,
 * 16:00 Closing discussion and feedback
    * 17:00 _Join us for a drink/dinner nearby_
 
+### Keynote lecture
+
+**Dr Sara Perry (UCL), Exploring Human Values through Social Virtual Reality for Cultural Heritage**
+
+Thursday 16th April, 17:00 BST. Senate House MakerSpace (and streamed online). (Booking not required for summer school participants.)
+
+To what extent can virtual reality (VR) for cultural heritage support contemporary audiences in enacting unfamiliar human values and complicated socio-economic contexts? In this talk, I discuss a multi-user VR design, collaboratively developed with partners on the EMOTIVE project (https://www.emotiveproject.eu/), which prioritizes values-led engagement through social interaction. Our aim is to foster more complex outcomes for individuals engaging with the past. We validate this approach through ÇVR, an immersive experience in which pairs of collocated participants explore a reconstruction of a Neolithic heritage site. Through guided tasks and conversations, participants enact social practices inspired by archaeological evidence of egalitarian ways of living. Our research finds that such interactions prompt affective reactions, facilitate perspective-taking, and elicit overt care for people in the past, but especially for pairs in the present. Ultimately, I present a novel theoretical framework for social heritage VR and empirical insights into designing care and collaborative meaning-making into VR, with the wider intent of enabling audiences to rethink normative value systems.
+
 ### Video tutorials
 #### Overviews (watch before the summer school)
 * [3D approaches and methods](https://youtu.be/pSJ11xjSbw4) (10 min) ([slides](https://docs.google.com/presentation/d/1gNUGx7iHSRtskTeYZ1QafxnKditchvMUU6VkdhFMT2Q/present)) (Gabriel Bodard)
