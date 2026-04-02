@@ -41,7 +41,6 @@ This in-person course will introduce participants to a range of 3D technologies,
 #### Wednesday 15th April
 * 10:00 MakerSpace open for practice (and 3D printing)
 * 11:00 3D Reconstruction practice
-* 12:00 VR demo (Juliette)
    * 12:30 _lunch break (not provided)_
 * 14:00 Discussion: documentation and paradata
 * 15:00 3D Reconstruction practice
@@ -49,8 +48,8 @@ This in-person course will introduce participants to a range of 3D technologies,
 
 #### Thursday 16th April
 * 10:00 MakerSpace open for practice (and 3D printing)
-* 11:00 3D Reconstruction practice
-* 11:45 Discussion: 3D and ethics
+* 11:00 Discussion: 3D and ethics
+* 12:00 VR demo (Juliette)
    * 12:30 _lunch break (not provided)_
 * 14:00 3D Reconstruction practice
 * 17:00 Keynote lecture: Dr Sara Perry (UCL), _Exploring Human Values through Social Virtual Reality for Cultural Heritage_.
