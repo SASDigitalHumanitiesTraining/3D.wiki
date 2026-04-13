@@ -35,11 +35,11 @@ This in-person course will introduce participants to a range of 3D technologies,
    * 12:30 _lunch break (not provided)_
 * 14:00 RTI demo
 * 14:30 Photogrammetry/RTI practice
-* 16:00 3D printing intro?
+* 16:00 3D printing intro
    * 16:30 _Private study_
 
 #### Wednesday 15th April
-* 10:00 MakerSpace open for practice (and 3D printing)
+* 10:00 MakerSpace open for practice
 * 11:00 3D Reconstruction practice
    * 12:30 _lunch break (not provided)_
 * 14:00 Discussion: documentation and paradata
@@ -47,7 +47,7 @@ This in-person course will introduce participants to a range of 3D technologies,
    * 16:30 _Private study_
 
 #### Thursday 16th April
-* 10:00 MakerSpace open for practice (and 3D printing)
+* 10:00 MakerSpace open for practice
 * 11:00 Discussion: 3D and ethics
 * 12:00 VR demo (Juliette)
    * 12:30 _lunch break (not provided)_
