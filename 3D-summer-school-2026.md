@@ -23,7 +23,7 @@ This in-person course will introduce participants to a range of 3D technologies,
 
 #### Monday 13th April
 * 11:00 Welcome and introductions
-* 12:00 The Ehrenberg Collection (Amelia Andrews)
+* 12:00 The Ehrenberg Collection (Amelia Andrews) (**[catalogue](https://docs.google.com/spreadsheets/d/1KyZoGr_VlaiSBi_6aAAJJl9fXM-f7kYX_51E_PcaDGI/)**)
    * 12:30 _lunch break (not provided)_
 * 14:00 Photogrammetry practice
 * 16:00 Sketchfab demo
