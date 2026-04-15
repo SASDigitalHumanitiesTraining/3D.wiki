@@ -52,6 +52,7 @@ This in-person course will introduce participants to a range of 3D technologies,
 * 12:00 VR demo (Juliette Quatre)
    * 12:30 _lunch break (not provided)_
 * 14:00 3D Reconstruction practice
+   * 16:30 _coffee break_
 * 17:00 Keynote lecture: Dr Sara Perry (UCL), _Exploring Human Values through Social Virtual Reality for Cultural Heritage_.
    * 18:30 _Join us for a drink with the speaker_
 
