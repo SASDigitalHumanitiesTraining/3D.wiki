@@ -108,6 +108,13 @@ For practice with photogrammatric processing of existing photos taken by a museu
 * [Optional] [Timelapse video of 3D printing Nefertiti bust (from Youtube)](https://youtu.be/B1DOjAYvdJQ) (EXTERNAL)
   * More cute timelapse 3D printing videos: [Dragon](https://youtu.be/BguwZ5DvNmo); [Morgantina](https://youtu.be/tbFhyf71eiY) and [chocolate vase](https://youtu.be/Tr2obbNdCCw)
 
+#### Reflectance Transformation Imaging/Polynomial Texture Maps
+
+* [RelightLab](http://vcg.isti.cnr.it/software_apps/relightlab/)
+* [RTI Viewer](https://culturalheritageimaging.org/What_We_Offer/Downloads/View/index.html)
+* [RelightLab Cheatsheet](RelightLab-Cheatsheet)
+
+
 #### 3D Modelling with Sketchup Web (Watch before Wednesday/Thursday)
 
 _NB Some of the tutorials and materials below were designed for the free SketchUp Make 2017, which has since been discontinued. They should work fine, with only occasional, minor adaptation with SketchUp Web._
@@ -147,8 +154,6 @@ _NB Some of the tutorials and materials below were designed for the free SketchU
 * [The Application of Photogrammetric 3D Modeling to Roman Domestic Space](https://youtu.be/IlS_SY_lbUo) (Kelly McClinton 2019)
 
 #### Further tools and materials
-* **[RelightLab](http://vcg.isti.cnr.it/software_apps/relightlab/)**
-* **[RTI Viewer](https://culturalheritageimaging.org/What_We_Offer/Downloads/View/index.html)**
 * [Digital Lab Notebook](https://culturalheritageimaging.org/Technologies/Digital_Lab_Notebook/) (from Cultural Heritage Imaging)
 * [NASA Astromaterials](https://science.nasa.gov/astromaterials/)
 * [Youtube channel: Archaeological Documentation](https://www.youtube.com/channel/UCWuap4GftKqfCSnA6kQ6QwQ)
