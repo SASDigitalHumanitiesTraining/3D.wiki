@@ -49,6 +49,10 @@ This in-person course will introduce participants to a range of 3D technologies,
 #### Thursday 16th April
 * 10:00 MakerSpace open for practice
 * 11:00 Discussion: 3D and ethics
+   * [3D Ethical Responsibilities paper](https://github.com/SAS-DHRH/EthicalResponsibilities3D/raw/main/drafts/Ethical-Responsibilities-3D-Approaches-to-Cultural-Heritage-0.5-RFC.pdf)
+   * [Etruscan Krater](https://sketchfab.com/3d-models/etruscan-column-krater-08fed18a76df4b88a0967592b64a322c)
+   * [Female cranium with annotations](https://sketchfab.com/3d-models/female-cranium-with-annotations-016582b6ee254694aad117613d4e88e0)
+   * [Statue of A'a](https://sketchfab.com/3d-models/statue-of-aa-static-e4dd6d342fa044b99732b484985797b6)
 * 12:00 VR demo (Juliette Quatre)
    * 12:30 _lunch break (not provided)_
 * 14:00 3D Reconstruction practice
