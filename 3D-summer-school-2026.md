@@ -150,6 +150,8 @@ _NB Some of the tutorials and materials below were designed for the free SketchU
 
 #### Other presentations
 * [How to Make Your Scans Look Great on Sketchfab](https://sketchfab.com/blogs/community/how-to-make-your-scans-look-great-on-sketchfab) (by Thomas Flynn)
+* [Ethics, Sustainability & Paradata in 3D Heritage](https://github.com/SunoikisisDC/SunoikisisDC-2025-2026/wiki/8-Ethical-3D) (Thomas Flynn, Alicia Walsh, 2026)
+* [VR and Virtual Environments](https://github.com/SunoikisisDC/SunoikisisDC-2025-2026/wiki/9-VR) (Juliette Quatre, Lynn Verschuren, 2026)
 * [3D Imaging: From remote sensing to photogrammetry](https://github.com/SunoikisisDC/SunoikisisDC-2023-2024/wiki/2.-3D-Imaging) (Emlyn Dodd, Stephen Kay, Vera Moitinho de Almeida, 2024)
 * [Ethical Responsibilities and 3D Methods in Cultural Heritage in SunoikisisDC](https://github.com/SunoikisisDC/SunoikisisDC-2023-2024/wiki/5.-Ethics) (90 min) (Gabriel Bodard, Paula Granados García, Tala Rahal, Andrea Wallace)
 * [3D printing and intellectual property session in SunoikisisDC](https://youtu.be/wJivJmiOuME) (Tom Flynn, Dinusha Mendis, Alicia Walsh, 2021)
