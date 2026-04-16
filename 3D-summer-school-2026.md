@@ -3,7 +3,9 @@
 Institute of Classical Studies, Senate House, University of London
 13th–17th April 2026. Senate House MakerSpace (room 265)
 
-Booking: https://ics.sas.ac.uk/ics-digital/3d-summer-school
+Booking (closed): https://ics.sas.ac.uk/ics-digital/3d-summer-school
+
+**Feedback form: https://forms.gle/dPYzuZKcA51NmFVZ8**
 
 **Tutors**: Alicia Walsh (Leiden University) & Gabriel Bodard (University of London)
 
