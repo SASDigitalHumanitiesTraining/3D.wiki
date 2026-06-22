@@ -1,4 +1,4 @@
-## 3D Imaging for Cultural Heritage
+## 3D Imaging for Endangered Material Knowledge
 
 Wednesday 9th September, 2025. 14:00–17:00. Senate House MakerSpace.
 
