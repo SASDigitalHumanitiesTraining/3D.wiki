@@ -12,6 +12,7 @@
 
 ### Short Courses
 
+* [3D Imaging for Endangered Material Knowledge](Photogrammetry-Sept-2026) (September 2026)
 * [Photogrammetry for material cultural heritage (workshop)](Photogrammetry-Sept-2025) (September 2025)
 * [3D modelling and printing for historical research (online)](3D-modelling-June-2024) (June 2024)
 * [3D modelling and printing for historical research (in person)](3D-modelling-April-2024) (April 2024)
