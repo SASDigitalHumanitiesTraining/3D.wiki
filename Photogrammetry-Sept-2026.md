@@ -2,6 +2,8 @@
 
 Wednesday 9th September, 2026. 14:00–17:00. Senate House MakerSpace.
 
+Gabriel Bodard (Digital Humanities Research Hub) & Juliette Quatre (Institute of Classical Studies)
+
 This session will introduce the practice of photogrammetry, a 3D method suitable for capturing full 3D geometry and photographic surface colour using any digital camera (including a phone camera). Participants will have the opportunity to practice the photographic techniques required to model an object in the round, and to try out processing the photographs using Agisoft Metashape Professional software. We will also give you pointers toward some more advanced features such as aligning two partial 3D scans to make a complete model, editing and post-processing your model, preparing your model for 3D printing, and uploading to a 3D viewing platform such as Sketchfab.
 
 ### Limitations of photogrammetry
